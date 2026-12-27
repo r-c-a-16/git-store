@@ -1,5 +1,5 @@
 {
- "run": 7,
+ "run": 8,
  "skipped": [
   "affaan-m/ecc",
   "remotion-dev/remotion",
@@ -186,6 +186,30 @@
   "andresgongora/synth-shell",
   "corsairdev/corsair",
   "hybridgroup/gocv",
-  "tombadash/mouser"
+  "tombadash/mouser",
+  "srid/neuron",
+  "marialetta/free-gophers-pack",
+  "pshenok/server-survival",
+  "teampiped/piped",
+  "brootware/awesome-cyber-security-university",
+  "provenance-emu/provenance",
+  "maomao1996/vue-mmplayer",
+  "lissy93/awesome-privacy",
+  "twibiral/obsidian-execute-code",
+  "dialogic-godot/dialogic",
+  "openmined/pysyft",
+  "ebtech/rust-algorithms",
+  "berty/berty",
+  "pimterry/notes",
+  "antonio-morales/fuzzing101",
+  "unitytechnologies/open-project-1",
+  "mendel5/alternative-front-ends",
+  "journiv/journiv-app",
+  "0atman/noboilerplate",
+  "hiloteam/hilo",
+  "jkbrzt/cloudtunes",
+  "yhzhang0128/egos-2000",
+  "tmodloader/tmodloader",
+  "rathena/rathena"
  ]
 }

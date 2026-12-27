@@ -1045,5 +1045,183 @@
    "android"
   ],
   "auto": true
+ },
+ {
+  "repo": "fooyin/fooyin",
+  "name": "fooyin",
+  "cat": "وسائط",
+  "desc": "A customisable music player",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "PurpleDoubleD/locally-uncensored",
+  "name": "locally-uncensored",
+  "cat": "أمان",
+  "desc": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+  "platforms": [
+   "android",
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "sozercan/kaset",
+  "name": "kaset",
+  "cat": "وسائط",
+  "desc": "📼 The missing YouTube and YouTube Music macOS app",
+  "platforms": [
+   "mac"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "bholmesdev/hubble.md",
+  "name": "hubble.md",
+  "cat": "إنتاجية",
+  "desc": "The best notepad for you and your agents",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "ob-f/OpenBot",
+  "name": "OpenBot",
+  "cat": "تعليم",
+  "desc": "OpenBot leverages smartphones as brains for low-cost robots. We have designed a small electric vehicle that costs about $50 and serves as a robot body. Our software stack for Android smartphones supports advanced robotics workloads such as person following and real-time autonomous navigation.",
+  "platforms": [
+   "android"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "SimoHypers/limusic",
+  "name": "limusic",
+  "cat": "وسائط",
+  "desc": "Feature rich, native desktop, YouTube Music client.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "Demizo/Daily_You",
+  "name": "Daily_You",
+  "cat": "إنتاجية",
+  "desc": "Private diary & mood journal",
+  "platforms": [
+   "android"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "vcmi/vcmi",
+  "name": "vcmi",
+  "cat": "ألعاب",
+  "desc": "Open-source engine for Heroes of Might and Magic III",
+  "platforms": [
+   "android",
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "kota-zo/Orpheon",
+  "name": "Orpheon",
+  "cat": "وسائط",
+  "desc": "",
+  "platforms": [
+   "android"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "digimezzo/dopamine",
+  "name": "dopamine",
+  "cat": "وسائط",
+  "desc": "The audio player that keeps it simple",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "anyproto/anytype-ts",
+  "name": "anytype-ts",
+  "cat": "أمان",
+  "desc": "Official Anytype client for MacOS, Linux, and Windows",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "mudkipme/MoeMemosAndroid",
+  "name": "MoeMemosAndroid",
+  "cat": "إنتاجية",
+  "desc": "An app to help you capture thoughts and ideas",
+  "platforms": [
+   "android"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "FoedusProgramme/Gramophone",
+  "name": "Gramophone",
+  "cat": "وسائط",
+  "desc": "A sane music player built with media3 and material design library that is following android's standard strictly.",
+  "platforms": [
+   "android"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "momenbasel/PureMac",
+  "name": "PureMac",
+  "cat": "أمان",
+  "desc": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
+  "platforms": [
+   "mac"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "tllovesxs/wandao",
+  "name": "wandao",
+  "cat": "إنتاجية",
+  "desc": "万能导:多平台知识库 Markdown 全项目一键导入导出工具(导入导出效果最好),用自动化代替手动复制粘贴(有道云,飞书,语雀,阿里云知识库,知识星球,印象笔记,ima,onenote,为知笔记,csdn,知乎,微信公众号导出导入).(可保留目录结构,图片,项目格式) 关键词:微信公众号导出,语雀导出导入,飞书导出导入,ima导出导入.阿里云文档导出,印象笔记导出导入,有道云导出,知识星球导出,为知笔记导出,onenote导出,钉钉文档,息流导出,Obsidian 导出,wps导出,知乎导出",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "The-Powder-Toy/The-Powder-Toy",
+  "name": "The-Powder-Toy",
+  "cat": "ألعاب",
+  "desc": "Written in C++ and using SDL, The Powder Toy is a desktop version of the classic 'falling sand' physics sandbox, it simulates air pressure and velocity as well as heat.",
+  "platforms": [
+   "android",
+   "mac",
+   "windows"
+  ],
+  "auto": true
  }
 ]
