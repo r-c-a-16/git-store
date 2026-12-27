@@ -2,48 +2,51 @@
 
 # Git Store
 
-**متجر تطبيقات مفتوحة المصدر، واجهته موقع وملفاته من GitHub**
+**Open-source apps, one tap away**
 
-An app store for GitHub Releases · Une boutique d'applications basée sur GitHub Releases
+A clean, simple app store for software published on GitHub.
 
-### [🌐 افتح المتجر · Open the store · Ouvrir](https://r-c-a-16.github.io/git-store/)
+[![Open Git Store](https://img.shields.io/badge/Open%20Git%20Store-000000?style=for-the-badge&logo=github&logoColor=white)](https://r-c-a-16.github.io/git-store/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-000000?style=for-the-badge)](LICENSE)
 
-<img src="docs/home.png" width="32%" alt="الصفحة الرئيسية"> <img src="docs/app.png" width="32%" alt="صفحة التطبيق"> <img src="docs/dark.png" width="32%" alt="الوضع الداكن">
+<img src="docs/home.png" width="32%" alt="Home page"> <img src="docs/app.png" width="32%" alt="App page"> <img src="docs/dark.png" width="32%" alt="Dark mode">
 
 </div>
 
-## المميزات
-- تطبيقات ويندوز وماك ولينكس وأندرويد، تُحمَّل مباشرة من GitHub
-- العربية والإنجليزية والفرنسية، مع وضع فاتح وداكن
-- بحث وتصنيفات ومفضلة
-- اكتشاف تطبيقات جديدة كل 6 ساعات، ولوحة تحكم للإضافة والحذف
-- بدون سيرفر وبدون قاعدة بيانات
+## Features
 
-## English
-Browse, search and download open-source apps from GitHub Releases. Static site, updated by GitHub Actions. Auto-discovered apps are marked and **not reviewed**.
+<table>
+<tr>
+<td align="center" width="33%"><img src="docs/icons/platforms.svg" width="32" alt=""><br><b>Cross-platform</b><br><sub>Windows, macOS, Linux and Android</sub></td>
+<td align="center" width="33%"><img src="docs/icons/download.svg" width="32" alt=""><br><b>Direct downloads</b><br><sub>Files come straight from GitHub Releases</sub></td>
+<td align="center" width="33%"><img src="docs/icons/search.svg" width="32" alt=""><br><b>Fast discovery</b><br><sub>Search, categories and platform filters</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="docs/icons/languages.svg" width="32" alt=""><br><b>Three languages</b><br><sub>Arabic, English and French</sub></td>
+<td align="center" width="33%"><img src="docs/icons/star.svg" width="32" alt=""><br><b>Favorites</b><br><sub>Keep the apps you like one tap away</sub></td>
+<td align="center" width="33%"><img src="docs/icons/theme.svg" width="32" alt=""><br><b>Light and dark</b><br><sub>A clean black and white design</sub></td>
+</tr>
+</table>
 
-## Français
-Parcourez et téléchargez des applications open source depuis GitHub Releases. Site statique mis à jour par GitHub Actions. Les applications ajoutées automatiquement **ne sont pas vérifiées**.
+## How it works
 
-## أنشئ متجرك
-1. اعمل Fork للمستودع.
-2. من Settings ثم Pages اختر Source: GitHub Actions.
-3. من تبويب Actions فعّل سير العمل وشغّله.
-4. عدّل `apps.json`، واحذف محتوى `found.json` و `state.json` إن أردت البدء من جديد.
-5. غيّر روابط المطور في `index.html`، واسم المستودع في `admin.html`.
+| Step | What you do |
+|:---:|---|
+| **1** | Open the [store](https://r-c-a-16.github.io/git-store/) on your phone or computer |
+| **2** | Search, or filter by platform and category |
+| **3** | Open an app to see its version and available files. Files for your device are listed first |
+| **4** | Tap a file and it downloads directly from GitHub |
 
-## الملفات
-| الملف | وظيفته |
-|---|---|
-| `index.html` | المتجر |
-| `admin.html` | لوحة التحكم |
-| `apps.json` | التطبيقات المضافة يدوياً |
-| `discover.py` | البحث الآلي |
-| `update.py` | جلب آخر الإصدارات |
-| `blocked.json` | التطبيقات المحظورة |
+No account and no installation needed. Always check the source of an app before installing it.
 
-## المطور · Developer
-**Ricardo** — [Telegram](https://t.me/r_c_a16) · [X](https://x.com/r_c_a_16) · [Facebook](https://www.facebook.com/share/1A414X3Rw9/)
+## Developer
 
-## الرخصة
-[MIT](LICENSE). كل تطبيق في المتجر يخضع لرخصة أصحابه.
+**Ricardo**
+
+[![Telegram](https://img.shields.io/badge/Telegram-000000?style=flat-square&logo=telegram&logoColor=white)](https://t.me/r_c_a16)
+[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/r_c_a_16)
+[![Facebook](https://img.shields.io/badge/Facebook-000000?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/share/1A414X3Rw9/)
+
+## License
+
+Released under the [MIT License](LICENSE). Each app listed in the store belongs to its authors and follows their license.
