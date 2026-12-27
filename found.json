@@ -1426,5 +1426,159 @@
    "android"
   ],
   "auto": true
+ },
+ {
+  "repo": "claudiodangelis/qrcp",
+  "name": "qrcp",
+  "cat": "أدوات",
+  "desc": ":zap: Transfer files over wifi from your computer to your mobile device by scanning a QR code without leaving the terminal.",
+  "platforms": [
+   "linux"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "sxyazi/yazi",
+  "name": "yazi",
+  "cat": "إنتاجية",
+  "desc": "💥 Blazing fast terminal file manager written in Rust, based on async I/O.",
+  "platforms": [
+   "linux"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "Mortennn/Dozer",
+  "name": "Dozer",
+  "cat": "أدوات",
+  "desc": "Hide menu bar icons on macOS",
+  "platforms": [
+   "mac"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "aliasvault/aliasvault",
+  "name": "aliasvault",
+  "cat": "أمان",
+  "desc": "Privacy-first password manager with built-in email aliasing. Fully encrypted and self-hostable.",
+  "platforms": [
+   "android"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "Wox-launcher/Wox",
+  "name": "Wox",
+  "cat": "إنتاجية",
+  "desc": "A cross-platform launcher that simply works",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "CleverRaven/Cataclysm-DDA",
+  "name": "Cataclysm-DDA",
+  "cat": "ألعاب",
+  "desc": "Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.",
+  "platforms": [
+   "android",
+   "mac"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "nxtrace/NTrace-core",
+  "name": "NTrace-core",
+  "cat": "أدوات",
+  "desc": "NextTrace, an open source visual route tracking CLI tool",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "padloc/padloc",
+  "name": "padloc",
+  "cat": "أمان",
+  "desc": "A modern, open source password manager for individuals and teams.",
+  "platforms": [
+   "android",
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "authpass/authpass",
+  "name": "authpass",
+  "cat": "أمان",
+  "desc": "AuthPass - Password Manager based on Flutter for all platforms. Keepass 2.x (KDBX 3 and KDBX 4) compatible.",
+  "platforms": [
+   "android",
+   "linux",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "super-productivity/super-productivity",
+  "name": "super-productivity",
+  "cat": "إنتاجية",
+  "desc": "A to-do list, time tracker and daily planner for focused personal work. Private, offline-first and open source.",
+  "platforms": [
+   "android",
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "mapeditor/tiled",
+  "name": "tiled",
+  "cat": "ألعاب",
+  "desc": "Flexible level editor",
+  "platforms": [
+   "linux",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "linearmouse/linearmouse",
+  "name": "linearmouse",
+  "cat": "أدوات",
+  "desc": "The mouse and trackpad utility for Mac.",
+  "platforms": [
+   "mac"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "usebruno/bruno",
+  "name": "bruno",
+  "cat": "برمجة",
+  "desc": "Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia)",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "NickeManarin/ScreenToGif",
+  "name": "ScreenToGif",
+  "cat": "وسائط",
+  "desc": "🎬 ScreenToGif allows you to record a selected area of your screen, edit and save it as a gif or video.",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true
  }
 ]

@@ -1,5 +1,5 @@
 {
- "run": 10,
+ "run": 11,
  "skipped": [
   "affaan-m/ecc",
   "remotion-dev/remotion",
@@ -272,6 +272,32 @@
   "miaotofu01/study-mate",
   "opengaming/osgameclones",
   "renzorlive/vimmaster",
-  "umputun/remark42"
+  "umputun/remark42",
+  "composiohq/awesome-claude-skills",
+  "hypit-ai/hypit",
+  "shuaiplus/nodewarden",
+  "processing/p5.js",
+  "heroiclabs/nakama",
+  "darrylmorley/whatcable",
+  "hoppscotch/hoppscotch",
+  "bilibili/ijkplayer",
+  "volmarg/personal-management-system",
+  "khoj-ai/khoj",
+  "thealgorithms/c",
+  "hajimehoshi/ebiten",
+  "herdrdev/herdr",
+  "iawia002/lux",
+  "hemanth/functional-programming-jargon",
+  "sickn33/agentic-awesome-skills",
+  "jitsi/jitsi-meet",
+  "lissy93/dashy",
+  "getify/functional-light-js",
+  "gabrielecirulli/2048",
+  "donnemartin/gitsome",
+  "deusdata/codebase-memory-mcp",
+  "ossrs/srs",
+  "hacker0x01/hacker101",
+  "keepassxreboot/keepassxc-browser",
+  "plotly/dash"
  ]
 }
