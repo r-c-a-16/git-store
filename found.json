@@ -345,5 +345,109 @@
    "android"
   ],
   "auto": true
+ },
+ {
+  "repo": "jhspetersson/fselect",
+  "name": "fselect",
+  "cat": "أدوات",
+  "desc": "Find files with SQL-like queries",
+  "platforms": [
+   "linux"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "CarGuo/GSYVideoPlayer",
+  "name": "GSYVideoPlayer",
+  "cat": "وسائط",
+  "desc": "Video players (IJKplayer, ExoPlayer, MediaPlayer), HTTPS, 16k page size, danmaku (bullet chat) support, external subtitles, support for filters, watermarks, and GIF screenshots, pre-roll and mid-roll ads, multiple simultaneous playback, basic seeking/dragging, volume and brightness adjustment, play-while-cache support",
+  "platforms": [
+   "android"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "Monica-Pass/Monica",
+  "name": "Monica",
+  "cat": "أمان",
+  "desc": " Monica Pass，Password Management, 2FA Generator",
+  "platforms": [
+   "android"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "rowboatlabs/rowboat",
+  "name": "rowboat",
+  "cat": "إنتاجية",
+  "desc": "Your agent team, in one group chat.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "storytold/filmcraft",
+  "name": "filmcraft",
+  "cat": "وسائط",
+  "desc": "FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "DamascenoRafael/reminders-menubar",
+  "name": "reminders-menubar",
+  "cat": "أدوات",
+  "desc": "Simple macOS menu bar application to view and interact with reminders. Developed with SwiftUI and using Apple Reminders as a source.",
+  "platforms": [
+   "mac"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "codewhale-hq/Codewhale",
+  "name": "Codewhale",
+  "cat": "برمجة",
+  "desc": "Open-source agent for terminal, web, and desktop. Contributions always welcome!",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "omnivore-app/omnivore",
+  "name": "omnivore",
+  "cat": "إنتاجية",
+  "desc": "Omnivore is a complete, open source read-it-later solution for people who like reading.",
+  "platforms": [
+   "android"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "00-Evan/shattered-pixel-dungeon",
+  "name": "shattered-pixel-dungeon",
+  "cat": "ألعاب",
+  "desc": "Shattered Pixel Dungeon is an open-source traditional roguelike dungeon crawler with randomized levels and enemies, and hundreds of items to collect and use. It's based on the source code of Pixel Dungeon, by Watabou.",
+  "platforms": [
+   "android"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "Flow-Launcher/Flow.Launcher",
+  "name": "Flow.Launcher",
+  "cat": "إنتاجية",
+  "desc": ":mag: Quick file search & app launcher for Windows with community-made plugins",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true
  }
 ]
