@@ -1,0 +1,121 @@
+[
+ {
+  "repo": "GyulyVGC/sniffnet",
+  "name": "sniffnet",
+  "cat": "أدوات",
+  "desc": "Comfortably monitor your network traffic 🕵️‍♂️",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "keeweb/keeweb",
+  "name": "keeweb",
+  "cat": "أمان",
+  "desc": "Free cross-platform password manager compatible with KeePass",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "Kunzisoft/KeePassDX",
+  "name": "KeePassDX",
+  "cat": "أمان",
+  "desc": "Lightweight vault and password manager for Android, KeePassDX allows editing encrypted data in a single file in KeePass format and fill in the forms in a secure way.",
+  "platforms": [
+   "android"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "gopasspw/gopass",
+  "name": "gopass",
+  "cat": "أمان",
+  "desc": "The slightly more awesome standard unix password manager for teams",
+  "platforms": [
+   "linux",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "4ian/GDevelop",
+  "name": "GDevelop",
+  "cat": "ألعاب",
+  "desc": "🎮 Open-source, cross-platform 2D/3D/multiplayer game engine designed for everyone.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "thaw-app/Thaw",
+  "name": "Thaw",
+  "cat": "أدوات",
+  "desc": "The open source menu bar manager. Home of Thaw and Punkto",
+  "platforms": [
+   "mac"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "iina/iina",
+  "name": "iina",
+  "cat": "وسائط",
+  "desc": "The modern video player for macOS.",
+  "platforms": [
+   "mac"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "rtk-ai/rtk",
+  "name": "rtk",
+  "cat": "إنتاجية",
+  "desc": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
+  "platforms": [
+   "linux"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "OpenHands/OpenHands",
+  "name": "OpenHands",
+  "cat": "برمجة",
+  "desc": "🙌 OpenHands: AI-Driven Development",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "PhilippC/keepass2android",
+  "name": "keepass2android",
+  "cat": "أمان",
+  "desc": "Password manager app for Android",
+  "platforms": [
+   "android"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "ronitsingh10/FineTune",
+  "name": "FineTune",
+  "cat": "أدوات",
+  "desc": "FineTune, a macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. Free and open-source alternative to SoundSource.",
+  "platforms": [
+   "mac"
+  ],
+  "auto": true
+ }
+]
