@@ -21,7 +21,7 @@ button{background:#2ea043;border:0;font-weight:700;cursor:pointer}
 <body>
 <h2>لوحة تحكم Git Store</h2>
 <div id="login">
-  <input id="repo" placeholder="اسم المستودع: user/git-store" dir="ltr">
+  <input id="repo" value="r-c-a-16/git-store" placeholder="اسم المستودع: user/git-store" dir="ltr">
   <input id="token" type="password" placeholder="التوكن (لا يُحفظ)" dir="ltr" autocomplete="off">
   <button id="enter">دخول</button>
 </div>
@@ -112,9 +112,11 @@ async function act(fn,done){
   busy=false;
 }
 $("enter").onclick=async()=>{
-  repo=$("repo").value.trim();token=$("token").value.trim();say("انتظر...");
+  repo=$("repo").value.trim().replace(/^https?:\/\/github\.com\//,"").replace(/\/+$/,"");
+  if(repo&&!repo.includes("/")&&location.hostname.endsWith(".github.io"))repo=location.hostname.split(".")[0]+"/"+repo;
+  $("repo").value=repo;token=$("token").value.trim();say("انتظر...");
   try{await gh("repos/"+repo);await load();$("token").value="";$("login").hidden=true;$("panel").hidden=false;say("")}
-  catch(e){say(e.message)}
+  catch(e){say(e.status===401?"التوكن غير صحيح أو منتهي.":e.status===404?"المستودع غير موجود، أو التوكن لا يصل إليه.":e instanceof TypeError?"تعذر الاتصال بـ GitHub. تأكد من اسم المستودع (user/git-store) ومن الإنترنت، وأعد لصق التوكن.":e.message)}
 };
 $("q").oninput=draw;
 $("add").onclick=()=>act(add,"تمت الإضافة، ويظهر في الموقع بعد دقائق");
