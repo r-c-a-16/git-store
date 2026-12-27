@@ -67,16 +67,33 @@ body.feed main{flex:1;min-height:0;width:100%;overflow-y:auto;scroll-snap-type:y
 .note{text-align:center;padding-top:40px}
 @media(max-width:420px){.bar{flex-wrap:nowrap}h1{font-size:1.05rem}.social,.tools{gap:3px}.social a{width:28px;height:28px}.tools button{min-width:30px;padding:2px 5px}.bar{gap:4px}}
 @media(max-height:620px){.stage .ic{width:64px;height:64px}.stage p{-webkit-line-clamp:2}.stage .tag{display:none}}
+
+.ico{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.on>.ico,.ico.full{fill:currentColor}
+.end{display:flex;align-items:center;gap:10px}
+.set{position:relative}
+#gear{width:36px;height:36px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--text);cursor:pointer}
+#menu{position:absolute;top:44px;inset-inline-end:0;z-index:10;width:220px;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:12px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+#menu .label{font-size:.75rem;color:var(--mute);margin:6px 0 4px}
+.seg{display:flex;gap:6px}
+.seg button{flex:1;padding:5px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--text);font:inherit;font-size:.85rem;cursor:pointer}
+.seg button.on{background:var(--text);border-color:var(--text);color:var(--bg)}
+.more{margin-top:10px;font-size:.85rem;text-decoration:underline}
+.readme{width:100%;height:70vh;border:1px solid var(--line);border-radius:12px;margin-top:12px;background:var(--bg)}
 </style>
 </head>
 <body>
 <header>
   <div class="bar">
     <a href="#"><h1>Git<span>Store</span></h1></a>
+    <div class="end">
     <div class="social"><a href="https://t.me/r_c_a16" target="_blank" rel="noopener" aria-label="Telegram" title="Telegram"><svg viewBox="0 0 24 24"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.1l-4.800-1.500c-1-.3-1.100-1 .2-1.5l18.900-7.300c.9-.3 1.600.2 1.400 1.500z"/></svg></a><a href="https://x.com/r_c_a_16" target="_blank" rel="noopener" aria-label="X" title="X"><svg viewBox="0 0 24 24"><path d="M18.200 2.250h3.300l-7.200 8.250 8.500 11.250h-6.700l-5.200-6.850-6 6.850H1.700l7.700-8.800L1.250 2.250h6.800l4.700 6.250zm-1.200 17.500h1.800L7.100 4.100H5.100z"/></svg></a><a href="https://www.facebook.com/share/1A414X3Rw9/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8V6.500c0-.7.5-1 1-1h2V2h-3c-3 0-4.5 1.800-4.500 4.500V8H7v4h2.500v10H14V12h3l.5-4z"/></svg></a></div>
-    <div class="tools">
-      <button data-lang="ar">ع</button><button data-lang="en">EN</button><button data-lang="fr">FR</button>
-      <button id="theme" aria-label="theme">◐</button>
+    <div class="set"><button type="button" id="gear" aria-label="settings" aria-expanded="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h2M10 12h10M4 18h10M18 18h2"/><circle cx="16" cy="6" r="2"/><circle cx="8" cy="12" r="2"/><circle cx="16" cy="18" r="2"/></svg></button>
+      <div id="menu" hidden>
+        <div class="label" data-t="mLang"></div><div class="seg"><button type="button" data-lang="ar">ع</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="fr">FR</button></div>
+        <div class="label" data-t="mTheme"></div><div class="seg"><button type="button" data-theme-set="light" data-t="light"></button><button type="button" data-theme-set="dark" data-t="dark"></button></div>
+        <div class="label" data-t="mView"></div><div class="seg"><button type="button" data-view="reels" data-t="reels"></button><button type="button" data-view="list" data-t="list"></button></div>
+      </div></div>
     </div>
   </div>
   <div id="controls">
@@ -98,12 +115,14 @@ body.feed main{flex:1;min-height:0;width:100%;overflow-y:auto;scroll-snap-type:y
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const I={
-ar:{get:"التحميل",share:"مشاركة",hero:"تطبيقات مفتوحة المصدر، بضغطة واحدة",search:"ابحث عن تطبيق...",all:"الكل",allOs:"كل الأنظمة",fav:"★ المفضلة",sStars:"الأكثر نجوماً",sCount:"الأكثر تحميلاً (آخر إصدار)",sDate:"الأحدث",sName:"الاسم",count:"عدد التطبيقات",none:"لا توجد نتائج.",back:"→ رجوع",ver:"الإصدار",you:"جهازك",favAdd:"☆ أضف إلى المفضلة",favDel:"★ إزالة من المفضلة",releases:"كل الإصدارات في GitHub",err:"تعذر جلب الملفات الآن، استعمل صفحة الإصدارات.",empty:"لا توجد ملفات تثبيت في آخر إصدار، راجع صفحة الإصدارات.",wait:"جار جلب الملفات...",auto:"آلي",warn:"⚠ أضيف آلياً ولم تتم مراجعته. تأكد من المصدر قبل التثبيت.",fail:"تعذر تحميل قائمة التطبيقات.",dev:"المطور",note:"الملفات تُحمَّل مباشرة من GitHub، وكل تطبيق ملك لأصحابه.",os:["ويندوز","ماك","لينكس","أندرويد"],cats:["أدوات","برمجة","وسائط","أمان","إنتاجية","تعليم","ألعاب"]},
-en:{get:"Download",share:"Share",hero:"Open-source apps, one tap away",search:"Search apps...",all:"All",allOs:"All platforms",fav:"★ Favorites",sStars:"Most starred",sCount:"Most downloaded (latest release)",sDate:"Newest",sName:"Name",count:"Apps",none:"No results.",back:"← Back",ver:"Version",you:"your device",favAdd:"☆ Add to favorites",favDel:"★ Remove from favorites",releases:"All releases on GitHub",err:"Could not fetch files now, use the releases page.",empty:"No installers in the latest release, check the releases page.",wait:"Fetching files...",auto:"Auto",warn:"⚠ Added automatically and not reviewed. Check the source before installing.",fail:"Could not load the app list.",dev:"Developer",note:"Files download directly from GitHub. Each app belongs to its authors.",os:["Windows","macOS","Linux","Android"],cats:["Tools","Coding","Media","Security","Productivity","Education","Games"]},
-fr:{get:"Télécharger",share:"Partager",hero:"Des applications open source en un clic",search:"Rechercher une application...",all:"Tout",allOs:"Tous les systèmes",fav:"★ Favoris",sStars:"Les plus étoilées",sCount:"Les plus téléchargées (dernière version)",sDate:"Les plus récentes",sName:"Nom",count:"Applications",none:"Aucun résultat.",back:"← Retour",ver:"Version",you:"votre appareil",favAdd:"☆ Ajouter aux favoris",favDel:"★ Retirer des favoris",releases:"Toutes les versions sur GitHub",err:"Impossible de récupérer les fichiers, utilisez la page des versions.",empty:"Aucun installateur dans la dernière version, voyez la page des versions.",wait:"Récupération des fichiers...",auto:"Auto",warn:"⚠ Ajoutée automatiquement, non vérifiée. Vérifiez la source avant d'installer.",fail:"Impossible de charger la liste.",dev:"Développeur",note:"Les fichiers viennent directement de GitHub. Chaque application appartient à ses auteurs.",os:["Windows","macOS","Linux","Android"],cats:["Outils","Code","Médias","Sécurité","Productivité","Éducation","Jeux"]}};
+ar:{mLang:"اللغة",mTheme:"المظهر",mView:"طريقة التصفح",light:"فاتح",dark:"داكن",reels:"ريلز",list:"قائمة",more:"المزيد من التفاصيل",readme:"عرض الوصف الكامل",noreadme:"تعذر تحميل الوصف الآن.",get:"التحميل",share:"مشاركة",hero:"تطبيقات مفتوحة المصدر، بضغطة واحدة",search:"ابحث عن تطبيق...",all:"الكل",allOs:"كل الأنظمة",fav:"المفضلة",sStars:"الأكثر نجوماً",sCount:"الأكثر تحميلاً (آخر إصدار)",sDate:"الأحدث",sName:"الاسم",count:"عدد التطبيقات",none:"لا توجد نتائج.",back:"→ رجوع",ver:"الإصدار",you:"جهازك",favAdd:"أضف إلى المفضلة",favDel:"إزالة من المفضلة",releases:"كل الإصدارات في GitHub",err:"تعذر جلب الملفات الآن، استعمل صفحة الإصدارات.",empty:"لا توجد ملفات تثبيت في آخر إصدار، راجع صفحة الإصدارات.",wait:"جار جلب الملفات...",auto:"آلي",warn:"⚠ أضيف آلياً ولم تتم مراجعته. تأكد من المصدر قبل التثبيت.",fail:"تعذر تحميل قائمة التطبيقات.",dev:"المطور",note:"الملفات تُحمَّل مباشرة من GitHub، وكل تطبيق ملك لأصحابه.",os:["ويندوز","ماك","لينكس","أندرويد"],cats:["أدوات","برمجة","وسائط","أمان","إنتاجية","تعليم","ألعاب"]},
+en:{mLang:"Language",mTheme:"Theme",mView:"Browsing",light:"Light",dark:"Dark",reels:"Reels",list:"List",more:"More details",readme:"Show full description",noreadme:"Could not load the description now.",get:"Download",share:"Share",hero:"Open-source apps, one tap away",search:"Search apps...",all:"All",allOs:"All platforms",fav:"Favorites",sStars:"Most starred",sCount:"Most downloaded (latest release)",sDate:"Newest",sName:"Name",count:"Apps",none:"No results.",back:"← Back",ver:"Version",you:"your device",favAdd:"Add to favorites",favDel:"Remove from favorites",releases:"All releases on GitHub",err:"Could not fetch files now, use the releases page.",empty:"No installers in the latest release, check the releases page.",wait:"Fetching files...",auto:"Auto",warn:"⚠ Added automatically and not reviewed. Check the source before installing.",fail:"Could not load the app list.",dev:"Developer",note:"Files download directly from GitHub. Each app belongs to its authors.",os:["Windows","macOS","Linux","Android"],cats:["Tools","Coding","Media","Security","Productivity","Education","Games"]},
+fr:{mLang:"Langue",mTheme:"Thème",mView:"Navigation",light:"Clair",dark:"Sombre",reels:"Reels",list:"Liste",more:"Plus de détails",readme:"Voir la description complète",noreadme:"Impossible de charger la description.",get:"Télécharger",share:"Partager",hero:"Des applications open source en un clic",search:"Rechercher une application...",all:"Tout",allOs:"Tous les systèmes",fav:"Favoris",sStars:"Les plus étoilées",sCount:"Les plus téléchargées (dernière version)",sDate:"Les plus récentes",sName:"Nom",count:"Applications",none:"Aucun résultat.",back:"← Retour",ver:"Version",you:"votre appareil",favAdd:"Ajouter aux favoris",favDel:"Retirer des favoris",releases:"Toutes les versions sur GitHub",err:"Impossible de récupérer les fichiers, utilisez la page des versions.",empty:"Aucun installateur dans la dernière version, voyez la page des versions.",wait:"Récupération des fichiers...",auto:"Auto",warn:"⚠ Ajoutée automatiquement, non vérifiée. Vérifiez la source avant d'installer.",fail:"Impossible de charger la liste.",dev:"Développeur",note:"Les fichiers viennent directement de GitHub. Chaque application appartient à ses auteurs.",os:["Windows","macOS","Linux","Android"],cats:["Outils","Code","Médias","Sécurité","Productivité","Éducation","Jeux"]}};
+const STAR='<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-2.9-5.4 2.9 1.1-6-4.5-4.2 6.1-.8z"/></svg>',SHARE='<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.2 10.8 7.6-4.6M8.2 13.2l7.6 4.6"/></svg>',CODE='<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>';
+const FULL=STAR.replace('class="ico"','class="ico full"');
 const OSK=["windows","mac","linux","android"];
-let lang="ar",theme="light";
-try{lang=localStorage.getItem("gs-lang")||((navigator.language||"").slice(0,2));theme=localStorage.getItem("gs-theme")||theme}catch(e){}
+let lang="ar",theme="light",view="reels";
+try{lang=localStorage.getItem("gs-lang")||((navigator.language||"").slice(0,2));theme=localStorage.getItem("gs-theme")||theme;view=localStorage.getItem("gs-view")||view}catch(e){}
 if(!I[lang])lang="ar";
 let t=I[lang];
 const OS={};
@@ -114,9 +133,11 @@ function apply(){
   const r=document.documentElement;r.lang=lang;r.dir=lang==="ar"?"rtl":"ltr";r.dataset.theme=theme;
   document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t[e.dataset.t]);
   document.querySelectorAll("[data-lang]").forEach(e=>e.classList.toggle("on",e.dataset.lang===lang));
+  document.querySelectorAll("[data-theme-set]").forEach(e=>e.classList.toggle("on",e.dataset.themeSet===theme));
+  document.querySelectorAll("[data-view]").forEach(e=>e.classList.toggle("on",e.dataset.view===view));
   $("q").placeholder=t.search;$("q").setAttribute("aria-label",t.search);
 }
-const save=()=>{try{localStorage.setItem("gs-lang",lang);localStorage.setItem("gs-theme",theme)}catch(e){}};
+const save=()=>{try{localStorage.setItem("gs-lang",lang);localStorage.setItem("gs-theme",theme);localStorage.setItem("gs-view",view)}catch(e){}};
 let apps=[],os="",cat="",favs=[];
 try{favs=JSON.parse(localStorage.getItem("gs-fav"))||[]}catch(e){}
 
@@ -169,13 +190,17 @@ function list(){
     &&(!cat||(cat==="fav"?favs.includes(a.repo):a.cat===cat))
     &&(a.name+a.desc+(a.en||"")+(a.fr||"")+a.repo).toLowerCase().includes(q));
   out.sort((a,b)=>s==="name"?a.name.localeCompare(b.name):s==="date"?String(b.date||"").localeCompare(String(a.date||"")):s==="count"?total(b)-total(a):(b.stars||0)-(a.stars||0));
+  if(view==="list"){
+    $("view").innerHTML=out.length?`<div class="grid">${out.map(a=>`<a class="card" href="#${esc(a.repo)}">${icon(a)}<div><b>${esc(a.name)}</b><div class="mute" dir="auto">${esc(about(a))}</div>${tags(a)}${a.auto?`<span class="tag">${t.auto}</span>`:""}</div></a>`).join("")}</div>`:`<p class="mute note">${t.none}</p>`;
+    return;
+  }
   $("view").innerHTML=out.length?out.map(a=>`<section class="slide" data-repo="${esc(a.repo)}">
     <div class="stage">${icon(a)}<h2 dir="auto">${esc(a.name)}</h2><p class="mute clamp" dir="auto">${esc(about(a))}</p><div>${tags(a)}${a.auto?`<span class="tag">${t.auto}</span>`:""}</div>
-      <a class="btn" href="#${esc(a.repo)}">⬇ ${t.get}</a></div>
+      <a class="btn" href="#${esc(a.repo)}">⬇ ${t.get}</a><a class="more" href="#${esc(a.repo)}">${t.more}</a></div>
     <div class="rail">
-      <button type="button" data-fav aria-label="${t.fav}">${favs.includes(a.repo)?"★":"☆"}</button>
-      <button type="button" data-share aria-label="${t.share}">↗</button>
-      <a href="https://github.com/${esc(a.repo)}" target="_blank" rel="noopener" aria-label="GitHub">&lt;/&gt;</a>
+      <button type="button" data-fav class="${favs.includes(a.repo)?"on":""}" aria-label="${t.fav}">${favs.includes(a.repo)?FULL:STAR}</button>
+      <button type="button" data-share aria-label="${t.share}">${SHARE}</button>
+      <a href="https://github.com/${esc(a.repo)}" target="_blank" rel="noopener" aria-label="GitHub">${CODE}</a>
     </div></section>`).join(""):`<p class="mute note">${t.none}</p>`;
   $("view").scrollTop=0;
 }
@@ -209,30 +234,46 @@ function page(a){
   <div class="head">${icon(a)}<div><h2>${esc(a.name)}</h2><div class="mute" dir="ltr">${esc(a.repo)}</div></div></div>
   <p dir="auto">${esc(about(a))}</p>${tags(a)}${a.auto?'<p class="mute">${t.warn}</p>':""}
   <p class="mute">${a.version?t.ver+": "+esc(a.version):""} ${a.date?" · "+esc(a.date.slice(0,10)):""} ${a.stars?" · ★ "+a.stars.toLocaleString("en"):""}</p>
-  <button class="btn ghost" id="fav">${favs.includes(a.repo)?t.favDel:t.favAdd}</button>
+  <button class="btn ghost" id="fav">${favs.includes(a.repo)?FULL+" "+t.favDel:STAR+" "+t.favAdd}</button>
   ${body}
+  <button type="button" class="btn ghost" id="readme">${t.readme}</button>
   <a class="btn ghost" href="https://github.com/${esc(a.repo)}/releases" rel="noopener">${t.releases}</a>`;
+  $("readme").onclick=()=>readme(a);
   $("fav").onclick=()=>{toggleFav(a.repo);page(a)};
 }
 let feedTop=0,onPage=false;
+async function readme(a){
+  const b=$("readme");b.disabled=true;
+  try{
+    const r=await fetch(`https://api.github.com/repos/${a.repo}/readme`,{headers:{Accept:"application/vnd.github.html+json"}});
+    if(!r.ok)throw 0;
+    const html=await r.text(),css=getComputedStyle(document.body);
+    // محتوى من طرف ثالث: يُعرض في إطار معزول بدون تشغيل أي سكريبت
+    const f=document.createElement("iframe");f.className="readme";f.title=a.name;
+    f.setAttribute("sandbox","allow-popups allow-popups-to-escape-sandbox");
+    f.srcdoc=`<meta charset="utf-8"><base href="https://github.com/${esc(a.repo)}/raw/HEAD/" target="_blank"><style>body{font-family:system-ui,sans-serif;line-height:1.6;padding:8px;overflow-wrap:anywhere;color:${css.color};background:${css.backgroundColor}}a{color:inherit}img{max-width:100%;height:auto}pre{overflow:auto}table{display:block;overflow:auto}</style>${html}`;
+    b.after(f);b.hidden=true;
+  }catch(e){b.textContent=t.noreadme}
+  b.disabled=false;
+}
 function render(){
   const a=apps.find(x=>"#"+x.repo===location.hash);
-  if(a&&!onPage)feedTop=$("view").scrollTop;
+  if(a&&!onPage)feedTop=view==="reels"?$("view").scrollTop:scrollY;
   const back=!a&&onPage;onPage=!!a;
-  document.body.classList.toggle("feed",!a);
+  document.body.classList.toggle("feed",!a&&view==="reels");
   $("controls").hidden=!!a;
   if(a){page(a);live(a);$("view").scrollTop=0;scrollTo(0,0)}
-  else{list();if(back)$("view").scrollTop=feedTop}
+  else{list();if(back){if(view==="reels")$("view").scrollTop=feedTop;else scrollTo(0,feedTop)}}
 }
 $("view").onclick=async e=>{
   const b=e.target.closest("button[data-fav],button[data-share]");
   if(!b)return;
   const repo=b.closest(".slide").dataset.repo;
-  if(b.hasAttribute("data-fav")){toggleFav(repo);b.textContent=favs.includes(repo)?"★":"☆";return}
+  if(b.hasAttribute("data-fav")){toggleFav(repo);const on=favs.includes(repo);b.classList.toggle("on",on);b.innerHTML=on?FULL:STAR;return}
   const url=location.origin+location.pathname+"#"+repo;
   try{
     if(navigator.share)await navigator.share({url});
-    else{await navigator.clipboard.writeText(url);b.textContent="✓";setTimeout(()=>b.textContent="↗",1500)}
+    else{await navigator.clipboard.writeText(url);b.textContent="✓";setTimeout(()=>b.innerHTML=SHARE,1500)}
   }catch(x){}
 };
 $("more").onclick=()=>{const f=$("filters");f.hidden=!f.hidden;$("more").setAttribute("aria-expanded",!f.hidden)};
@@ -242,7 +283,12 @@ async function load(file){
   return r.json();
 }
 document.querySelectorAll("[data-lang]").forEach(b=>b.onclick=()=>{lang=b.dataset.lang;save();apply();render()});
-$("theme").onclick=()=>{theme=theme==="dark"?"light":"dark";save();apply()};
+const menu=open=>{$("menu").hidden=!open;$("gear").setAttribute("aria-expanded",open)};
+$("gear").onclick=()=>menu($("menu").hidden);
+document.addEventListener("click",e=>{if(!e.target.closest(".set"))menu(false)});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")menu(false)});
+document.querySelectorAll("[data-theme-set]").forEach(b=>b.onclick=()=>{theme=b.dataset.themeSet;save();apply();const f=document.querySelector(".readme");if(f){f.remove();$("readme").hidden=false}});
+document.querySelectorAll("[data-view]").forEach(b=>b.onclick=()=>{view=b.dataset.view;save();apply();render()});
 apply();
 $("q").oninput=list;
 $("sort").onchange=list;
