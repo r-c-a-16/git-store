@@ -1,5 +1,5 @@
 {
- "run": 3,
+ "run": 4,
  "skipped": [
   "affaan-m/ecc",
   "remotion-dev/remotion",
@@ -79,6 +79,29 @@
   "sakurity/securelogin",
   "yishentu/claudian",
   "grantjenks/free-python-games",
-  "gonglei007/gamedevmind"
+  "gonglei007/gamedevmind",
+  "rejetto/hfs",
+  "aome510/spotify-player",
+  "mikeroyal/self-hosting-guide",
+  "frankwxu/digital-forensics-lab",
+  "diced/zipline",
+  "lissy93/personal-security-checklist",
+  "aaryan1524/visualize",
+  "ggez/ggez",
+  "sc0tfree/updog",
+  "rosemoe/sora-editor",
+  "noob-hackers/infect",
+  "focus-creative-games/luban",
+  "kalcaddle/kodbox",
+  "bobbylight/rsyntaxtextarea",
+  "screenpipe/screenpipe",
+  "pglombardo/passwordpusher",
+  "avaloniaui/avaloniaedit",
+  "freetubeapp/freetube",
+  "mitmath/computational-thinking",
+  "killop/anything_about_game",
+  "miroslavpejic85/mirotalksfu",
+  "judge0/ide",
+  "drduh/macos-security-and-privacy-guide"
  ]
 }

@@ -449,5 +449,198 @@
    "windows"
   ],
   "auto": true
+ },
+ {
+  "repo": "SpartanJ/ecode",
+  "name": "ecode",
+  "cat": "برمجة",
+  "desc": "Lightweight multi-platform code editor designed for modern hardware with a focus on responsiveness and performance.",
+  "platforms": [
+   "linux",
+   "mac"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "standardnotes/app",
+  "name": "app",
+  "cat": "إنتاجية",
+  "desc": "Think fearlessly with end-to-end encrypted notes and files. For issues, visit https://standardnotes.com/forum or https://standardnotes.com/help.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "CorsixTH/CorsixTH",
+  "name": "CorsixTH",
+  "cat": "ألعاب",
+  "desc": "Open source clone of Theme Hospital",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "eugenioenko/ttt",
+  "name": "ttt",
+  "cat": "برمجة",
+  "desc": "TTT Editor (Terminal Text Tool): A real alternative to VS Code, Zed, and Sublime that runs in your terminal. A TUI that feels like GUI. Single binary, zero config.",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "namidaco/namida",
+  "name": "namida",
+  "cat": "وسائط",
+  "desc": "A Beautiful and Feature-rich Music & Video Player with Youtube Support, Built in Flutter",
+  "platforms": [
+   "android",
+   "linux",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "pbek/QOwnNotes",
+  "name": "QOwnNotes",
+  "cat": "إنتاجية",
+  "desc": "QOwnNotes is a plain-text file notepad and todo-list manager with Markdown support and Nextcloud / ownCloud integration.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "naman14/Timber",
+  "name": "Timber",
+  "cat": "وسائط",
+  "desc": "Material Design Music Player",
+  "platforms": [
+   "android"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "Atlas-OS/Atlas",
+  "name": "Atlas",
+  "cat": "أمان",
+  "desc": "An open and lightweight modification to Windows, designed to optimise performance, privacy and usability.",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "Achilng/floral-notepaper",
+  "name": "floral-notepaper",
+  "cat": "إنتاجية",
+  "desc": "花笺，轻量优雅的跨平台桌面便签工具，支持 Markdown 编辑与预览",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "ytmdesktop/ytmdesktop",
+  "name": "ytmdesktop",
+  "cat": "وسائط",
+  "desc": "A Desktop App for YouTube Music",
+  "platforms": [
+   "linux",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "tagspaces/tagspaces",
+  "name": "tagspaces",
+  "cat": "إنتاجية",
+  "desc": "TagSpaces is an offline, open source, document manager with tagging support",
+  "platforms": [
+   "android",
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "ClassIsland/ClassIsland",
+  "name": "ClassIsland",
+  "cat": "تعليم",
+  "desc": "一款功能强、可定制、跨平台，适用于班级多媒体屏幕的课表信息显示工具，可以一目了然地显示各种信息。",
+  "platforms": [
+   "linux",
+   "mac"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "Shrey113/Android-Dex",
+  "name": "Android-Dex",
+  "cat": "ألعاب",
+  "desc": "Universal Samsung DeX alternative for all Android devices. Run Android apps on Windows, Linux & macOS with resizable windows, advanced FPS gaming controls, and high-performance wireless ADB mirroring.",
+  "platforms": [
+   "android"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "grapedjuice/aeri",
+  "name": "aeri",
+  "cat": "وسائط",
+  "desc": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "heyman/heynote",
+  "name": "heynote",
+  "cat": "إنتاجية",
+  "desc": "A dedicated scratchpad for power users",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "z-huang/InnerTune",
+  "name": "InnerTune",
+  "cat": "وسائط",
+  "desc": "A Material 3 YouTube Music client for Android",
+  "platforms": [
+   "android"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "tianma-if/edgeever",
+  "name": "edgeever",
+  "cat": "إنتاجية",
+  "desc": "AI-native note-taking app & Notion/Obsidian/Evernote alternative. Instant all-platform sync, rich notes (tables, whiteboards, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker.",
+  "platforms": [
+   "android",
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
  }
 ]
