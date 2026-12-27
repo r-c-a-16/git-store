@@ -1,5 +1,5 @@
 {
- "run": 13,
+ "run": 14,
  "skipped": [
   "affaan-m/ecc",
   "remotion-dev/remotion",
@@ -357,6 +357,34 @@
   "ther1d/shell_gpt",
   "mtrajk/coding-problems",
   "almasb/fxgl",
-  "twitter/util"
+  "twitter/util",
+  "onlyoffice/communityserver",
+  "kazzkiq/codeflask",
+  "any-listen/any-listen",
+  "matomo-org/matomo",
+  "dreambigou/eli5",
+  "movingblocks/terasology",
+  "allinurl/goaccess",
+  "jieyab89/osint-cheat-sheet",
+  "funkincrew/funkin",
+  "sismics/docs",
+  "0x192/universal-android-debloater",
+  "smaug6739/alexandrie",
+  "the-turing-way/the-turing-way",
+  "ahmadhassan-bted/eqai",
+  "kyantech/palmr",
+  "pluja/awesome-privacy",
+  "samuraigpt/llm-wiki-agent",
+  "gpiozero/gpiozero",
+  "gmh5225/awesome-game-security",
+  "ggerganov/wave-share",
+  "soundnode/soundnode-app",
+  "caviraoss/pagelm",
+  "pixelguys/cubyz",
+  "kgretzky/pwndrop",
+  "iiab/iiab",
+  "facepunch/facepunch.steamworks",
+  "owncloud/ocis",
+  "leon-ai/leon"
  ]
 }

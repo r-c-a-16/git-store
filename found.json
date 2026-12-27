@@ -1819,5 +1819,149 @@
    "windows"
   ],
   "auto": true
+ },
+ {
+  "repo": "freeplane/freeplane",
+  "name": "freeplane",
+  "cat": "إنتاجية",
+  "desc": "Application for Mind Mapping, Knowledge Management, Project Management. Develop, organize and communicate your ideas and knowledge in the most effective way.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-27"
+ },
+ {
+  "repo": "denislupookov/altersend",
+  "name": "altersend",
+  "cat": "أدوات",
+  "desc": "Send files directly between devices over the internet - no cloud storage, no size limits.",
+  "platforms": [
+   "android",
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-27"
+ },
+ {
+  "repo": "mpvnet-player/mpv.net",
+  "name": "mpv.net",
+  "cat": "وسائط",
+  "desc": "🎞 mpv.net is a media player for Windows with a modern GUI.",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-27"
+ },
+ {
+  "repo": "GitJournal/GitJournal",
+  "name": "GitJournal",
+  "cat": "إنتاجية",
+  "desc": "Mobile first Note Taking integrated with Git",
+  "platforms": [
+   "android",
+   "linux",
+   "mac"
+  ],
+  "auto": true,
+  "added": "2026-12-27"
+ },
+ {
+  "repo": "OuterTune/OuterTune",
+  "name": "OuterTune",
+  "cat": "وسائط",
+  "desc": "A Material 3 Music Player for Android with local file & YouTube Music support. Forked from InnerTune",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-27"
+ },
+ {
+  "repo": "RetroMusicPlayer/RetroMusicPlayer",
+  "name": "RetroMusicPlayer",
+  "cat": "وسائط",
+  "desc": "Best Material You Design music player for Android",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-27"
+ },
+ {
+  "repo": "simplex-chat/simplex-chat",
+  "name": "simplex-chat",
+  "cat": "أمان",
+  "desc": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!",
+  "platforms": [
+   "android",
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-27"
+ },
+ {
+  "repo": "Natively-AI-assistant/natively-cluely-ai-assistant",
+  "name": "natively-cluely-ai-assistant",
+  "cat": "إنتاجية",
+  "desc": "Natively: open-source real-time AI meeting assistant, interview copilot and note taker for Mac and Windows. No bot in the call. Free with your own API keys (BYOK) or local models. Best alternative to Cluely, Final Round AI, Interview Coder, Parakeet AI, LockedIn AI, Verve AI, Sensei AI, Granola, Otter, Fathom, Fireflies, Jamie, Krisp and Hedy AI.",
+  "platforms": [
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-27"
+ },
+ {
+  "repo": "clangen/musikcube",
+  "name": "musikcube",
+  "cat": "وسائط",
+  "desc": "a cross-platform, terminal-based music player, audio engine, metadata indexer, and server in c++",
+  "platforms": [
+   "android",
+   "linux"
+  ],
+  "auto": true,
+  "added": "2026-12-27"
+ },
+ {
+  "repo": "hellzerg/optimizer",
+  "name": "optimizer",
+  "cat": "أمان",
+  "desc": "The finest Windows Optimizer",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-27"
+ },
+ {
+  "repo": "artempyanykh/marksman",
+  "name": "marksman",
+  "cat": "إنتاجية",
+  "desc": "Write Markdown with code assist and intelligence in the comfort of your favourite editor.",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-27"
+ },
+ {
+  "repo": "bjarneo/cliamp",
+  "name": "cliamp",
+  "cat": "وسائط",
+  "desc": "cliamp - Terminal music player inspired by winamp ",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-27"
  }
 ]
