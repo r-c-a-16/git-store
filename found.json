@@ -1721,5 +1721,103 @@
    "android"
   ],
   "auto": true
+ },
+ {
+  "repo": "IJHack/QtPass",
+  "name": "QtPass",
+  "cat": "أمان",
+  "desc": "QtPass is a multi-platform GUI for pass, the standard unix password manager.",
+  "platforms": [
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "veeso/termscp",
+  "name": "termscp",
+  "cat": "أدوات",
+  "desc": "🖥  A feature rich terminal UI file transfer and explorer with support for SCP/SFTP/FTP/S3/SMB/WebDAV",
+  "platforms": [
+   "linux"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "fwdai/rowel",
+  "name": "rowel",
+  "cat": "أمان",
+  "desc": "An on-device encrypted vault for your sensitive data: a local-first secrets and password manager that AI agents can use without seeing your keys.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "espanso/espanso",
+  "name": "espanso",
+  "cat": "إنتاجية",
+  "desc": "A Privacy-first, Cross-platform Text Expander written in Rust",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "mortbopet/Ripes",
+  "name": "Ripes",
+  "cat": "تعليم",
+  "desc": "A graphical processor simulator and assembly editor for the RISC-V ISA",
+  "platforms": [
+   "linux"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "Zettlr/Zettlr",
+  "name": "Zettlr",
+  "cat": "إنتاجية",
+  "desc": "Your One-Stop Publication Workbench",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "LenovoLegionToolkit-Team/LenovoLegionToolkit",
+  "name": "LenovoLegionToolkit",
+  "cat": "أدوات",
+  "desc": "Lenovo Legion Toolkit (LLT) is a Windows desktop utility created for Lenovo gaming laptops that replaces Lenovo Vantage, Legion Zone, and Legion Space.",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "elie222/inbox-zero",
+  "name": "inbox-zero",
+  "cat": "إنتاجية",
+  "desc": "The world's best AI personal assistant for email. Open source app to help you reach inbox zero fast.",
+  "platforms": [
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "surrealdb/surrealdb",
+  "name": "surrealdb",
+  "cat": "برمجة",
+  "desc": "A scalable, distributed, collaborative, document-graph database, for the realtime web",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true
  }
 ]
