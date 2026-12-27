@@ -1223,5 +1223,61 @@
    "windows"
   ],
   "auto": true
+ },
+ {
+  "repo": "grafana/pyroscope",
+  "name": "pyroscope",
+  "cat": "برمجة",
+  "desc": "Continuous Profiling Platform. Debug performance issues down to a single line of code",
+  "platforms": [
+   "linux"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "Warzone2100/warzone2100",
+  "name": "warzone2100",
+  "cat": "ألعاب",
+  "desc": "Command the forces of The Project in a battle to rebuild the world after mankind has been nearly destroyed by nuclear missiles. A 100% free and open source real-time strategy game for Windows, macOS, Linux, BSD+",
+  "platforms": [
+   "linux",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "codeforreal1/compressO",
+  "name": "compressO",
+  "cat": "وسائط",
+  "desc": "Convert any video/image/audio into a tiny size. 100% free & open-source. Available for Mac, Windows & Linux.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "nuttyartist/notes",
+  "name": "notes",
+  "cat": "إنتاجية",
+  "desc": "Fast and beautiful note-taking app written in C++. Write down your thoughts.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "penecho/penecho",
+  "name": "penecho",
+  "cat": "تعليم",
+  "desc": "Run Claude Code, Codex, Antigravity, Kimi and more agents, together. A better way to work with your agents. ",
+  "platforms": [
+   "mac",
+   "windows"
+  ],
+  "auto": true
  }
 ]
