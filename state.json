@@ -1,5 +1,5 @@
 {
- "run": 15,
+ "run": 16,
  "skipped": [
   "affaan-m/ecc",
   "remotion-dev/remotion",
@@ -417,6 +417,22 @@
   "avaiga/taipy",
   "alchaincyf/huashu-art-motion",
   "heilcheng/awesome-agent-skills",
-  "mchav/with"
+  "mchav/with",
+  "zoicware/removewindowsai",
+  "s-matyukevich/raspberry-pi-os",
+  "shouchenicu/fastsend",
+  "andremion/music-player",
+  "fogleman/craft",
+  "drduh/yubikey-guide",
+  "nokonoko/uguu",
+  "arkenfox/user.js",
+  "orhun/rustypaste",
+  "data-privacy-stack/presidio",
+  "zyx0814/filepress",
+  "gary23w/f-ck_data_brokers",
+  "iwe-org/iwe",
+  "veliovgroup/meteor-files",
+  "angristan/wireguard-install",
+  "utkusen/wholeaked"
  ]
 }

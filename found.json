@@ -2222,5 +2222,215 @@
   ],
   "auto": true,
   "added": "2026-12-27T17:37:40Z"
+ },
+ {
+  "repo": "eikek/sharry",
+  "name": "sharry",
+  "cat": "أدوات",
+  "desc": "Sharry is a self-hosted file sharing web application.",
+  "platforms": [
+   "linux"
+  ],
+  "auto": true,
+  "added": "2026-12-27T17:40:30Z"
+ },
+ {
+  "repo": "tranxuanthang/lrcget",
+  "name": "lrcget",
+  "cat": "وسائط",
+  "desc": "Utility for mass-downloading LRC synced lyrics for your offline music library.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-27T17:40:30Z"
+ },
+ {
+  "repo": "satellitecomponent/Neurite",
+  "name": "Neurite",
+  "cat": "إنتاجية",
+  "desc": "Fractal Graph-of-Thought. Rhizomatic Mind-Mapping for Ai-Agents, Web-Links, Notes, and Code.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-27T17:40:31Z"
+ },
+ {
+  "repo": "yairm210/Unciv",
+  "name": "Unciv",
+  "cat": "ألعاب",
+  "desc": "Open-source Android/Desktop remake of Civ V",
+  "platforms": [
+   "android",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-27T17:40:31Z"
+ },
+ {
+  "repo": "libre-tube/LibreTube",
+  "name": "LibreTube",
+  "cat": "أمان",
+  "desc": "An alternative frontend for YouTube, for Android.",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-27T17:40:32Z"
+ },
+ {
+  "repo": "LinwoodDev/Butterfly",
+  "name": "Butterfly",
+  "cat": "إنتاجية",
+  "desc": "🎨 Powerful, minimalistic, cross-platform, opensource note-taking app",
+  "platforms": [
+   "android",
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-27T17:40:32Z"
+ },
+ {
+  "repo": "marchellodev/sharik",
+  "name": "sharik",
+  "cat": "أدوات",
+  "desc": "Sharik is an open-source, cross-platform solution for sharing files via Wi-Fi or Mobile Hotspot",
+  "platforms": [
+   "android",
+   "linux",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-27T17:40:32Z"
+ },
+ {
+  "repo": "EchoMusicApp/Echo-Music",
+  "name": "Echo-Music",
+  "cat": "وسائط",
+  "desc": "A free, open-source YouTube Music client for Android.",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-27T17:40:33Z"
+ },
+ {
+  "repo": "ZhFahim/anchor",
+  "name": "anchor",
+  "cat": "إنتاجية",
+  "desc": "Open-source, offline-first note-taking for Android, iOS and web. Self-hosted, private and synced across your devices.",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-27T17:40:33Z"
+ },
+ {
+  "repo": "BlackHatDevX/openspot-music-app",
+  "name": "openspot-music-app",
+  "cat": "وسائط",
+  "desc": "OpenSpot is a free, open-source music app that lets you stream and download high-quality tracks across all your devices. With a sleek, intuitive UI built for a seamless experience, it supports Android, iOS, macOS, Windows, and Linux — so you can enjoy your favorite music anywhere, online or offline.",
+  "platforms": [
+   "android",
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-27T17:40:33Z"
+ },
+ {
+  "repo": "zhitongblog/solomd",
+  "name": "solomd",
+  "cat": "إنتاجية",
+  "desc": "Free open-source Typora & Obsidian alternative (~15 MB, Tauri/Rust). Pure WYSIWYG, whole-note mindmap, tldraw/Excalidraw whiteboards, 5-platform E2EE sync, 9-format export, local AI & 16-tool MCP server.",
+  "platforms": [
+   "android",
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-27T17:40:34Z"
+ },
+ {
+  "repo": "ravachol/kew",
+  "name": "kew",
+  "cat": "وسائط",
+  "desc": "Music for the Shell. kew is a fast, immersive music player that allows you to listen to music privately.",
+  "platforms": [
+   "linux",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-27T17:40:34Z"
+ },
+ {
+  "repo": "tiddly-gittly/TidGi-Desktop",
+  "name": "TidGi-Desktop",
+  "cat": "إنتاجية",
+  "desc": "TidGi is an privacy-in-mind, automated, auto-git-backup, freely-deployed knowledge management Desktop note app, based on Tiddlywiki, with REST API for web-clipping and Anki connect. 「 太记 」是一个基于「 太微 TiddlyWiki 」的知识管理桌面应用，能保护隐私内容、高级自动化、自动Git云备份、部署为博客，且可通过RESTAPI与Anki等应用连接。（迭代开发中欢迎试用，开发进度见下方链接）(Under active development, see website below for details) ",
+  "platforms": [
+   "linux",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-27T17:40:35Z"
+ },
+ {
+  "repo": "songloft-org/songloft",
+  "name": "songloft",
+  "cat": "وسائط",
+  "desc": "🎵 插件化、无广告的免费音乐服务器",
+  "platforms": [
+   "android",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-27T17:40:35Z"
+ },
+ {
+  "repo": "tsukinaha/tsukimi",
+  "name": "tsukimi",
+  "cat": "وسائط",
+  "desc": "A simple third-party Jellyfin client",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-27T17:40:36Z"
+ },
+ {
+  "repo": "akosbalasko/yarle",
+  "name": "yarle",
+  "cat": "إنتاجية",
+  "desc": "Yarle - The ultimate converter of Evernote notes to Markdown",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-27T17:40:36Z"
+ },
+ {
+  "repo": "Taiko2k/Tauon",
+  "name": "Tauon",
+  "cat": "وسائط",
+  "desc": "Music player from another galaxy :milky_way:",
+  "platforms": [
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-27T17:40:37Z"
  }
 ]
