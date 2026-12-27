@@ -1,5 +1,5 @@
 {
- "run": 4,
+ "run": 5,
  "skipped": [
   "affaan-m/ecc",
   "remotion-dev/remotion",
@@ -102,6 +102,35 @@
   "killop/anything_about_game",
   "miroslavpejic85/mirotalksfu",
   "judge0/ide",
-  "drduh/macos-security-and-privacy-guide"
+  "drduh/macos-security-and-privacy-guide",
+  "hnarayanan/shpotify",
+  "microsoft/tokeneconomizer",
+  "bytelegend/bytelegend",
+  "ibm/fp-go",
+  "owncast/owncast",
+  "jplag/jplag",
+  "openxray/xray-16",
+  "elliotchance/pie",
+  "google/elephant-goldfish-model",
+  "ten-framework/ten-framework",
+  "guarinogabriel/mac-cli",
+  "netflix-skunkworks/stethoscope",
+  "datamllab/rlcard",
+  "ctrlplusb/react-sizeme",
+  "ever-co/gauzy",
+  "ai-infra-curriculum/ai-infra-engineer-learning",
+  "guillaumeblanc/ozz-animation",
+  "mkchoi212/fac",
+  "responsively-org/responsively-app",
+  "openframeworks/openframeworks",
+  "xwmx/nb",
+  "kalmaegi/computer-book-list",
+  "parvardegr/sharing",
+  "kkkkhazix/khazix-skills",
+  "cookpete/react-player",
+  "cpinitiative/usaco-guide",
+  "tomlooman/epicsurvivalgame",
+  "gwuhaolin/livego",
+  "alyssaxuu/omni"
  ]
 }

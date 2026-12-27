@@ -642,5 +642,129 @@
    "windows"
   ],
   "auto": true
+ },
+ {
+  "repo": "getpaseo/paseo",
+  "name": "paseo",
+  "cat": "برمجة",
+  "desc": "Orchestrate multiple coding agents from desktop and mobile",
+  "platforms": [
+   "android",
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "deniscerri/ytdlnis",
+  "name": "ytdlnis",
+  "cat": "وسائط",
+  "desc": "Full-featured audio/video downloader for Android using yt-dlp",
+  "platforms": [
+   "android"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "chadyi/StudyOnTV",
+  "name": "StudyOnTV",
+  "cat": "تعليم",
+  "desc": "StudyOnTV (题了个题) — open-source Android TV, tablet & phone learning gate where kids unlock screen time by answering questions. Runs fully locally: no server, no account. Parents scan a QR code and manage from the LAN. Learn first. Watch later.",
+  "platforms": [
+   "android"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "voideditor/void",
+  "name": "void",
+  "cat": "برمجة",
+  "desc": "",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "mg-chao/snow-shot",
+  "name": "snow-shot",
+  "cat": "إنتاجية",
+  "desc": "A free, open-source screenshot tool and screen recorder for Windows and macOS. Take scrolling screenshots, annotate them, and pin them above other windows. Built-in tools include offline OCR and screenshot translation. 免费开源截图工具与录屏软件，支持滚动长截图、标注和贴图，内置离线 OCR 文字识别、截图翻译等效率工具。",
+  "platforms": [
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "d2lang/d2",
+  "name": "d2",
+  "cat": "برمجة",
+  "desc": "D2 is a modern diagram scripting language that turns text to diagrams.",
+  "platforms": [
+   "linux",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "aandrew-me/ytDownloader",
+  "name": "ytDownloader",
+  "cat": "وسائط",
+  "desc": "A modern, cross-platform video and audio downloader for YouTube and hundreds of other sites.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "bvschaik/julius",
+  "name": "julius",
+  "cat": "ألعاب",
+  "desc": "An open source re-implementation of Caesar III",
+  "platforms": [
+   "android",
+   "linux",
+   "mac"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "InukaAsith/TwinDesk",
+  "name": "TwinDesk",
+  "cat": "إنتاجية",
+  "desc": " All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
+  "platforms": [
+   "android",
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "jsattler/BetterCapture",
+  "name": "BetterCapture",
+  "cat": "أدوات",
+  "desc": "The macOS screen recorder for the rest of us - always free and open source with a native look and feel  📺",
+  "platforms": [
+   "mac"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "coleam00/Archon",
+  "name": "Archon",
+  "cat": "برمجة",
+  "desc": "The first open-source harness builder for AI coding. Make AI coding deterministic and repeatable.",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true
  }
 ]
