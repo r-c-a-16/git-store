@@ -1,5 +1,5 @@
 {
- "run": 9,
+ "run": 10,
  "skipped": [
   "affaan-m/ecc",
   "remotion-dev/remotion",
@@ -245,6 +245,33 @@
   "space-wizards/space-station-14",
   "superplanehq/superplane",
   "nexu-io/html-video",
-  "revolutionary-games/thrive"
+  "revolutionary-games/thrive",
+  "smallruraldog/electron-vue-music",
+  "omlahore/removemacai",
+  "tehtbl/awesome-note-taking",
+  "dosx-dev/obfus.h",
+  "thomaspark/gridgarden",
+  "risinglightdb/risinglight",
+  "calinou/awesome-gamedev",
+  "trusted-ai/adversarial-robustness-toolbox",
+  "linjiejim/ohmwork",
+  "valence-rs/valence",
+  "geocompx/geocompr",
+  "victorqribeiro/isocity",
+  "deadbeef-player/deadbeef",
+  "classroomio/classroomio",
+  "lsqy/taro-music",
+  "lesspass/lesspass",
+  "dofy/learn-vim",
+  "maxbittker/sandspiel",
+  "jedisct1/dsvpn",
+  "simonwaldherr/golang-examples",
+  "lonng/nano",
+  "bleeez/amperfy",
+  "telemt/telemt",
+  "miaotofu01/study-mate",
+  "opengaming/osgameclones",
+  "renzorlive/vimmaster",
+  "umputun/remark42"
  ]
 }

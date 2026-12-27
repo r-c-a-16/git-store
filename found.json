@@ -1279,5 +1279,152 @@
    "windows"
   ],
   "auto": true
+ },
+ {
+  "repo": "Kopuz-org/kopuz",
+  "name": "kopuz",
+  "cat": "وسائط",
+  "desc": "Your next music player",
+  "platforms": [
+   "android",
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "asciimoo/nogon",
+  "name": "nogon",
+  "cat": "أمان",
+  "desc": "Your own search engine",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "lostdesign/linked",
+  "name": "linked",
+  "cat": "إنتاجية",
+  "desc": "🧾  Daily journaling without distraction. An easy, distraction-free way to record your thoughts, declutter your mind and keep the things you want to remember. Join the discord at https://discord.gg/uNjJzZvccr",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "canxin121/app_rhyme",
+  "name": "app_rhyme",
+  "cat": "وسائط",
+  "desc": "使用Flutter和Rust构建的开源免费音乐软件",
+  "platforms": [
+   "android",
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "rawnaldclark/Stash",
+  "name": "Stash",
+  "cat": "وسائط",
+  "desc": "Your music is infinite with Stash. Connect your service & experience the joy of music. Free and open source forever. ",
+  "platforms": [
+   "android"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "bromite/bromite",
+  "name": "bromite",
+  "cat": "أمان",
+  "desc": "Bromite is a Chromium fork with ad blocking and privacy enhancements; take back your browser!",
+  "platforms": [
+   "android"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "undergroundwires/privacy.sexy",
+  "name": "privacy.sexy",
+  "cat": "أمان",
+  "desc": "Open-source tool to enforce privacy & security best-practices on Windows, macOS and Linux, because privacy is sexy",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "SuperTux/supertux",
+  "name": "supertux",
+  "cat": "ألعاب",
+  "desc": "SuperTux source code",
+  "platforms": [
+   "android",
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "LargeModGames/spotatui",
+  "name": "spotatui",
+  "cat": "وسائط",
+  "desc": "Open-source music player for the desktop and the terminal. Spotify with one sign-in and no developer app, plus YouTube, local files, Subsonic/Navidrome, radio and Qobuz in one queue. Written in Rust.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "zzyoxml/md3Music",
+  "name": "md3Music",
+  "cat": "وسائط",
+  "desc": "酷狗概念版 第三方音乐播放器 Flutter + Rust   ",
+  "platforms": [
+   "android"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "KnockOutEZ/wigolo",
+  "name": "wigolo",
+  "cat": "أمان",
+  "desc": "The go-to web for your AI coding agent — local-first search, fetch, crawl & research over MCP. No API keys, no cloud, $0/query. Public beta.",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "widelands/widelands",
+  "name": "widelands",
+  "cat": "ألعاب",
+  "desc": "Widelands is a free, open source real-time strategy game with singleplayer campaigns and a multiplayer mode. The game was inspired by Settlers II™ (© Bluebyte) but has significantly more variety and depth to it.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "Jellify-Music/App",
+  "name": "App",
+  "cat": "وسائط",
+  "desc": "A cross-platform, free and open source music player for Jellyfin, powered by NitroUI",
+  "platforms": [
+   "android"
+  ],
+  "auto": true
  }
 ]
