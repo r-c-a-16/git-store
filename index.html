@@ -82,7 +82,9 @@ body.feed main{flex:1;min-height:0;width:100%;overflow-y:auto;scroll-snap-type:y
 .readme{width:100%;height:70vh;border:1px solid var(--line);border-radius:12px;margin-top:12px;background:var(--bg)}
 .chips{scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
 #controls{position:relative}
-body.feed #filters{position:absolute;inset-inline:0;top:100%;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-bottom:10px}
+#filters{position:absolute;inset-inline:0;top:100%;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-bottom:10px}
+header{position:sticky;top:0;z-index:8;background:var(--bg)}
+html:has(body.feed){overflow:hidden}
 .social a.web svg{fill:none;stroke:currentColor;stroke-width:1.8}
 </style>
 </head>
@@ -253,14 +255,17 @@ const stored=k=>{try{return localStorage.getItem(k)||""}catch(e){return ""}};
 function remember(){
   if(!ready||onPage||$("q").value.trim())return;
   const box=$("view").getBoundingClientRect();
-  const line=view==="reels"?box.top+box.height/2:80;
+  const line=view==="reels"?box.top+box.height/2:document.querySelector("header").offsetHeight+40;
   const el=[...$("view").querySelectorAll("[data-repo]")].find(x=>x.getBoundingClientRect().bottom>line);
   if(el)store("gs-last",view==="list"&&scrollY<80?"":el.dataset.repo);
 }
 function restore(){
   const last=stored("gs-last");
   const el=last&&[...$("view").querySelectorAll("[data-repo]")].find(x=>x.dataset.repo===last);
-  if(el)el.scrollIntoView({block:"start"});
+  if(!el)return;
+  const head=document.querySelector("header").offsetHeight;
+  if(view==="reels")$("view").scrollTop+=el.getBoundingClientRect().top-$("view").getBoundingClientRect().top;
+  else scrollTo(0,scrollY+el.getBoundingClientRect().top-head);
 }
 const later=()=>{clearTimeout(timer);timer=setTimeout(remember,150)};
 $("view").addEventListener("scroll",later,{passive:true});
