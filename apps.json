@@ -9,7 +9,9 @@
    "mac",
    "linux",
    "android"
-  ]
+  ],
+  "en": "Send files between your devices over the local network, no internet",
+  "fr": "Envoyez des fichiers entre vos appareils sur le réseau local, sans internet"
  },
  {
   "repo": "rustdesk/rustdesk",
@@ -21,7 +23,9 @@
    "mac",
    "linux",
    "android"
-  ]
+  ],
+  "en": "Remote desktop control",
+  "fr": "Contrôle à distance d'un appareil"
  },
  {
   "repo": "microsoft/PowerToys",
@@ -30,7 +34,9 @@
   "desc": "أدوات إضافية لإنتاجية ويندوز",
   "platforms": [
    "windows"
-  ]
+  ],
+  "en": "Extra productivity tools for Windows",
+  "fr": "Outils de productivité pour Windows"
  },
  {
   "repo": "ShareX/ShareX",
@@ -39,7 +45,9 @@
   "desc": "تصوير الشاشة وتسجيلها",
   "platforms": [
    "windows"
-  ]
+  ],
+  "en": "Screen capture and recording",
+  "fr": "Capture et enregistrement d'écran"
  },
  {
   "repo": "flameshot-org/flameshot",
@@ -50,7 +58,9 @@
    "windows",
    "mac",
    "linux"
-  ]
+  ],
+  "en": "Screenshots with annotation tools",
+  "fr": "Captures d'écran avec outils d'annotation"
  },
  {
   "repo": "balena-io/etcher",
@@ -61,7 +71,9 @@
    "windows",
    "mac",
    "linux"
-  ]
+  ],
+  "en": "Flash OS images to USB drives",
+  "fr": "Gravez des images système sur clé USB"
  },
  {
   "repo": "termux/termux-app",
@@ -70,7 +82,9 @@
   "desc": "طرفية لينكس على أندرويد",
   "platforms": [
    "android"
-  ]
+  ],
+  "en": "Linux terminal on Android",
+  "fr": "Terminal Linux sur Android"
  },
  {
   "repo": "notepad-plus-plus/notepad-plus-plus",
@@ -79,7 +93,9 @@
   "desc": "محرر نصوص وأكواد خفيف",
   "platforms": [
    "windows"
-  ]
+  ],
+  "en": "Lightweight text and code editor",
+  "fr": "Éditeur de texte et de code léger"
  },
  {
   "repo": "obsproject/obs-studio",
@@ -90,7 +106,9 @@
    "windows",
    "mac",
    "linux"
-  ]
+  ],
+  "en": "Screen recording and live streaming",
+  "fr": "Enregistrement d'écran et diffusion en direct"
  },
  {
   "repo": "audacity/audacity",
@@ -101,7 +119,9 @@
    "windows",
    "mac",
    "linux"
-  ]
+  ],
+  "en": "Audio recording and editing",
+  "fr": "Enregistrement et montage audio"
  },
  {
   "repo": "HandBrake/HandBrake",
@@ -112,7 +132,9 @@
    "windows",
    "mac",
    "linux"
-  ]
+  ],
+  "en": "Convert and compress video",
+  "fr": "Convertissez et compressez des vidéos"
  },
  {
   "repo": "mifi/lossless-cut",
@@ -123,7 +145,9 @@
    "windows",
    "mac",
    "linux"
-  ]
+  ],
+  "en": "Cut video without losing quality",
+  "fr": "Coupez des vidéos sans perte de qualité"
  },
  {
   "repo": "upscayl/upscayl",
@@ -134,7 +158,9 @@
    "windows",
    "mac",
    "linux"
-  ]
+  ],
+  "en": "AI image upscaling",
+  "fr": "Agrandissement d'images par IA"
  },
  {
   "repo": "TeamNewPipe/NewPipe",
@@ -143,7 +169,9 @@
   "desc": "مشغل فيديو خفيف مفتوح المصدر",
   "platforms": [
    "android"
-  ]
+  ],
+  "en": "Lightweight open-source video player",
+  "fr": "Lecteur vidéo léger et open source"
  },
  {
   "repo": "keepassxreboot/keepassxc",
@@ -154,7 +182,9 @@
    "windows",
    "mac",
    "linux"
-  ]
+  ],
+  "en": "Offline password manager",
+  "fr": "Gestionnaire de mots de passe hors ligne"
  },
  {
   "repo": "laurent22/joplin",
@@ -165,7 +195,9 @@
    "windows",
    "mac",
    "linux"
-  ]
+  ],
+  "en": "Notes and to-dos with sync",
+  "fr": "Notes et tâches synchronisées"
  },
  {
   "repo": "logseq/logseq",
@@ -176,7 +208,9 @@
    "windows",
    "mac",
    "linux"
-  ]
+  ],
+  "en": "Linked notes and knowledge base",
+  "fr": "Notes liées et base de connaissances"
  },
  {
   "repo": "ankidroid/Anki-Android",
@@ -185,7 +219,9 @@
   "desc": "المراجعة بالبطاقات والتكرار المتباعد",
   "platforms": [
    "android"
-  ]
+  ],
+  "en": "Flashcards with spaced repetition",
+  "fr": "Cartes mémoire à répétition espacée"
  },
  {
   "repo": "streetcomplete/StreetComplete",
@@ -194,7 +230,9 @@
   "desc": "المساهمة في تحسين خريطة OpenStreetMap",
   "platforms": [
    "android"
-  ]
+  ],
+  "en": "Help improve OpenStreetMap",
+  "fr": "Contribuez à OpenStreetMap"
  },
  {
   "repo": "ImranR98/Obtainium",
@@ -203,7 +241,9 @@
   "desc": "تحديث تطبيقات أندرويد من مصادرها",
   "platforms": [
    "android"
-  ]
+  ],
+  "en": "Update Android apps from their sources",
+  "fr": "Mettez à jour les applis Android depuis leurs sources"
  },
  {
   "repo": "ppy/osu",
@@ -215,6 +255,8 @@
    "mac",
    "linux",
    "android"
-  ]
+  ],
+  "en": "Free rhythm game",
+  "fr": "Jeu de rythme gratuit"
  }
 ]
