@@ -1,5 +1,5 @@
 {
- "run": 5,
+ "run": 6,
  "skipped": [
   "affaan-m/ecc",
   "remotion-dev/remotion",
@@ -131,6 +131,31 @@
   "cpinitiative/usaco-guide",
   "tomlooman/epicsurvivalgame",
   "gwuhaolin/livego",
-  "alyssaxuu/omni"
+  "alyssaxuu/omni",
+  "nextcloud-snap/nextcloud-snap",
+  "gamosoft/notediscovery",
+  "chalarangelo/30-seconds-of-code",
+  "you-dont-need/you-dont-need-javascript",
+  "tableflowhq/csv-import",
+  "alphacep/vosk-api",
+  "microsoft/web-dev-for-beginners",
+  "lichess-org/lila",
+  "microsoft/ml-for-beginners",
+  "kitao/pyxel",
+  "cupcakearmy/cryptgeon",
+  "feeluown/feeluown",
+  "video-db/call.md",
+  "freecodecampchina/freecodecamp.cn",
+  "arpit-omprakash/100projectsofcode",
+  "carbon-app/carbon",
+  "jech/galene",
+  "doublesymmetry/react-native-track-player",
+  "safing/portmaster",
+  "batnoter/batnoter",
+  "jushbjj/mr.-ranedeer-ai-tutor",
+  "sfttech/openage",
+  "zelon88/hrconvert2",
+  "mierak/rmpc",
+  "startrail-org/leann"
  ]
 }

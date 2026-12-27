@@ -766,5 +766,172 @@
    "windows"
   ],
   "auto": true
+ },
+ {
+  "repo": "sonorahq/sonora",
+  "name": "sonora",
+  "cat": "وسائط",
+  "desc": "A native, familiar music streaming client",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "memstechtips/Winhance",
+  "name": "Winhance",
+  "cat": "أمان",
+  "desc": "Application designed to optimize, customize and enhance your Windows experience.",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "LUC4N3X/Levyra-deepsound",
+  "name": "Levyra-deepsound",
+  "cat": "وسائط",
+  "desc": "Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫",
+  "platforms": [
+   "android",
+   "linux",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "Nriver/trilium-translation",
+  "name": "trilium-translation",
+  "cat": "إنتاجية",
+  "desc": "Translation for Trilium Notes. Trilium Notes 中文适配, 体验优化",
+  "platforms": [
+   "linux"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "SpatiumPortae/portal",
+  "name": "portal",
+  "cat": "أدوات",
+  "desc": "Portal is a quick and easy command-line file transfer utility from any computer to another 🌌 ✨",
+  "platforms": [
+   "android",
+   "linux"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "strawberrymusicplayer/strawberry",
+  "name": "strawberry",
+  "cat": "وسائط",
+  "desc": ":strawberry: Strawberry Music Player",
+  "platforms": [
+   "linux"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "streetwriters/notesnook",
+  "name": "notesnook",
+  "cat": "أمان",
+  "desc": "A fully open source & end-to-end encrypted note taking alternative to Evernote.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "federicoiosue/Omni-Notes",
+  "name": "Omni-Notes",
+  "cat": "إنتاجية",
+  "desc": "Open source note-taking application for Android",
+  "platforms": [
+   "android"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "itsfatduck/optimizerDuck",
+  "name": "optimizerDuck",
+  "cat": "أمان",
+  "desc": "Free, open-source Windows optimization tool for performance, privacy, and simplicity.",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "OpenRA/OpenRA",
+  "name": "OpenRA",
+  "cat": "ألعاب",
+  "desc": "Open Source real-time strategy game engine for early Westwood games such as Command & Conquer: Red Alert written in C# using SDL and OpenGL. Runs on Windows, Linux, *BSD and Mac OS X.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "andreimarcu/linx-server",
+  "name": "linx-server",
+  "cat": "أدوات",
+  "desc": "Self-hosted file/code/media sharing website. ",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "fastrepl/anarlog",
+  "name": "anarlog",
+  "cat": "أمان",
+  "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "revezone/revezone",
+  "name": "revezone",
+  "cat": "إنتاجية",
+  "desc": "A lightweight local-first graphic-centric  productivity tool to build your second brain. Supporting Excalidraw/Tldraw whiteboard and notion-like note. 一款以图形为中心、轻量级、本地优先的用于构建第二大脑的效率工具。支持 Excalidraw、Tldraw 白板和类 Notion 笔记。",
+  "platforms": [
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "OpenRCT2/OpenRCT2",
+  "name": "OpenRCT2",
+  "cat": "ألعاب",
+  "desc": "An open source re-implementation of RollerCoaster Tycoon 2 🎢",
+  "platforms": [
+   "android",
+   "linux",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "Ciao1019/ArcMD",
+  "name": "ArcMD",
+  "cat": "إنتاجية",
+  "desc": "Proof that native MyGo apps can be works of art. ArcMD is an open-source Markdown editor delivering 120Hz fluid responsiveness—bringing Arc-inspired elegance and seamless performance to local writing.",
+  "platforms": [
+   "android",
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
  }
 ]
