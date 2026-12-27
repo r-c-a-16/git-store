@@ -9,7 +9,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:44:57Z"
  },
  {
   "repo": "keeweb/keeweb",
@@ -21,7 +22,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:44:57Z"
  },
  {
   "repo": "Kunzisoft/KeePassDX",
@@ -31,7 +33,8 @@
   "platforms": [
    "android"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:44:57Z"
  },
  {
   "repo": "gopasspw/gopass",
@@ -42,7 +45,8 @@
    "linux",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:44:57Z"
  },
  {
   "repo": "4ian/GDevelop",
@@ -54,7 +58,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:44:57Z"
  },
  {
   "repo": "thaw-app/Thaw",
@@ -64,7 +69,8 @@
   "platforms": [
    "mac"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:44:57Z"
  },
  {
   "repo": "iina/iina",
@@ -74,7 +80,8 @@
   "platforms": [
    "mac"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:44:57Z"
  },
  {
   "repo": "rtk-ai/rtk",
@@ -84,7 +91,8 @@
   "platforms": [
    "linux"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:44:57Z"
  },
  {
   "repo": "OpenHands/OpenHands",
@@ -96,7 +104,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:44:57Z"
  },
  {
   "repo": "PhilippC/keepass2android",
@@ -106,7 +115,8 @@
   "platforms": [
    "android"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:44:57Z"
  },
  {
   "repo": "ronitsingh10/FineTune",
@@ -116,7 +126,8 @@
   "platforms": [
    "mac"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:44:57Z"
  },
  {
   "repo": "9001/copyparty",
@@ -126,7 +137,8 @@
   "platforms": [
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:48:03Z"
  },
  {
   "repo": "lapce/lapce",
@@ -138,7 +150,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:48:03Z"
  },
  {
   "repo": "lyswhut/lx-music-desktop",
@@ -150,7 +163,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:48:03Z"
  },
  {
   "repo": "AppFlowy-IO/AppFlowy",
@@ -163,7 +177,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:48:03Z"
  },
  {
   "repo": "schollz/croc",
@@ -173,7 +188,8 @@
   "platforms": [
    "linux"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:48:03Z"
  },
  {
   "repo": "CodeEditApp/CodeEdit",
@@ -183,7 +199,8 @@
   "platforms": [
    "mac"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:48:03Z"
  },
  {
   "repo": "team-spotube/spotube",
@@ -196,7 +213,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:48:03Z"
  },
  {
   "repo": "caddyserver/caddy",
@@ -206,7 +224,8 @@
   "platforms": [
    "linux"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:48:03Z"
  },
  {
   "repo": "JetBrains/intellij-community",
@@ -217,7 +236,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:48:03Z"
  },
  {
   "repo": "pear-devs/pear-desktop",
@@ -229,7 +249,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:48:03Z"
  },
  {
   "repo": "siyuan-note/siyuan",
@@ -242,7 +263,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:48:03Z"
  },
  {
   "repo": "diasurgical/DevilutionX",
@@ -254,7 +276,8 @@
    "linux",
    "mac"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:48:03Z"
  },
  {
   "repo": "l0ng-ai/openidea",
@@ -266,7 +289,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:48:03Z"
  },
  {
   "repo": "qier222/YesPlayMusic",
@@ -277,7 +301,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:48:03Z"
  },
  {
   "repo": "maotoumao/MusicFree",
@@ -287,7 +312,8 @@
   "platforms": [
    "android"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:48:03Z"
  },
  {
   "repo": "tinyhumansai/openhuman",
@@ -299,7 +325,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:48:03Z"
  },
  {
   "repo": "TriliumNext/Trilium",
@@ -312,7 +339,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:48:03Z"
  },
  {
   "repo": "IridiumIO/CompactGUI",
@@ -322,7 +350,8 @@
   "platforms": [
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:48:03Z"
  },
  {
   "repo": "crynta/terax-ai",
@@ -334,7 +363,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:48:03Z"
  },
  {
   "repo": "lyswhut/lx-music-mobile",
@@ -344,7 +374,8 @@
   "platforms": [
    "android"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:48:03Z"
  },
  {
   "repo": "jhspetersson/fselect",
@@ -354,7 +385,8 @@
   "platforms": [
    "linux"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:54:01Z"
  },
  {
   "repo": "CarGuo/GSYVideoPlayer",
@@ -364,7 +396,8 @@
   "platforms": [
    "android"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:54:01Z"
  },
  {
   "repo": "Monica-Pass/Monica",
@@ -374,7 +407,8 @@
   "platforms": [
    "android"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:54:01Z"
  },
  {
   "repo": "rowboatlabs/rowboat",
@@ -386,7 +420,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:54:01Z"
  },
  {
   "repo": "storytold/filmcraft",
@@ -398,7 +433,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:54:01Z"
  },
  {
   "repo": "DamascenoRafael/reminders-menubar",
@@ -408,7 +444,8 @@
   "platforms": [
    "mac"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:54:01Z"
  },
  {
   "repo": "codewhale-hq/Codewhale",
@@ -418,7 +455,8 @@
   "platforms": [
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:54:01Z"
  },
  {
   "repo": "omnivore-app/omnivore",
@@ -428,7 +466,8 @@
   "platforms": [
    "android"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:54:01Z"
  },
  {
   "repo": "00-Evan/shattered-pixel-dungeon",
@@ -438,7 +477,8 @@
   "platforms": [
    "android"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:54:01Z"
  },
  {
   "repo": "Flow-Launcher/Flow.Launcher",
@@ -448,7 +488,8 @@
   "platforms": [
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:54:01Z"
  },
  {
   "repo": "SpartanJ/ecode",
@@ -459,7 +500,8 @@
    "linux",
    "mac"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:58:36Z"
  },
  {
   "repo": "standardnotes/app",
@@ -471,7 +513,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:58:36Z"
  },
  {
   "repo": "CorsixTH/CorsixTH",
@@ -483,7 +526,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:58:36Z"
  },
  {
   "repo": "eugenioenko/ttt",
@@ -493,7 +537,8 @@
   "platforms": [
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:58:36Z"
  },
  {
   "repo": "namidaco/namida",
@@ -505,7 +550,8 @@
    "linux",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:58:36Z"
  },
  {
   "repo": "pbek/QOwnNotes",
@@ -517,7 +563,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:58:36Z"
  },
  {
   "repo": "naman14/Timber",
@@ -527,7 +574,8 @@
   "platforms": [
    "android"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:58:36Z"
  },
  {
   "repo": "Atlas-OS/Atlas",
@@ -537,7 +585,8 @@
   "platforms": [
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:58:36Z"
  },
  {
   "repo": "Achilng/floral-notepaper",
@@ -549,7 +598,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:58:36Z"
  },
  {
   "repo": "ytmdesktop/ytmdesktop",
@@ -560,7 +610,8 @@
    "linux",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:58:36Z"
  },
  {
   "repo": "tagspaces/tagspaces",
@@ -573,7 +624,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:58:36Z"
  },
  {
   "repo": "ClassIsland/ClassIsland",
@@ -584,7 +636,8 @@
    "linux",
    "mac"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:58:36Z"
  },
  {
   "repo": "Shrey113/Android-Dex",
@@ -594,7 +647,8 @@
   "platforms": [
    "android"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:58:36Z"
  },
  {
   "repo": "grapedjuice/aeri",
@@ -606,7 +660,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:58:36Z"
  },
  {
   "repo": "heyman/heynote",
@@ -618,7 +673,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:58:36Z"
  },
  {
   "repo": "z-huang/InnerTune",
@@ -628,7 +684,8 @@
   "platforms": [
    "android"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:58:36Z"
  },
  {
   "repo": "tianma-if/edgeever",
@@ -641,7 +698,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T09:58:36Z"
  },
  {
   "repo": "getpaseo/paseo",
@@ -654,7 +712,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T10:05:48Z"
  },
  {
   "repo": "deniscerri/ytdlnis",
@@ -664,7 +723,8 @@
   "platforms": [
    "android"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T10:05:48Z"
  },
  {
   "repo": "chadyi/StudyOnTV",
@@ -674,7 +734,8 @@
   "platforms": [
    "android"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T10:05:48Z"
  },
  {
   "repo": "voideditor/void",
@@ -686,7 +747,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T10:05:48Z"
  },
  {
   "repo": "mg-chao/snow-shot",
@@ -697,7 +759,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T10:05:48Z"
  },
  {
   "repo": "d2lang/d2",
@@ -708,7 +771,8 @@
    "linux",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T10:05:48Z"
  },
  {
   "repo": "aandrew-me/ytDownloader",
@@ -720,7 +784,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T10:05:48Z"
  },
  {
   "repo": "bvschaik/julius",
@@ -732,7 +797,8 @@
    "linux",
    "mac"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T10:05:48Z"
  },
  {
   "repo": "InukaAsith/TwinDesk",
@@ -745,7 +811,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T10:05:48Z"
  },
  {
   "repo": "jsattler/BetterCapture",
@@ -755,7 +822,8 @@
   "platforms": [
    "mac"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T10:05:48Z"
  },
  {
   "repo": "coleam00/Archon",
@@ -765,7 +833,8 @@
   "platforms": [
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T10:05:48Z"
  },
  {
   "repo": "sonorahq/sonora",
@@ -777,7 +846,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T10:10:05Z"
  },
  {
   "repo": "memstechtips/Winhance",
@@ -787,7 +857,8 @@
   "platforms": [
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T10:10:05Z"
  },
  {
   "repo": "LUC4N3X/Levyra-deepsound",
@@ -799,7 +870,8 @@
    "linux",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T10:10:05Z"
  },
  {
   "repo": "Nriver/trilium-translation",
@@ -809,7 +881,8 @@
   "platforms": [
    "linux"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T10:10:05Z"
  },
  {
   "repo": "SpatiumPortae/portal",
@@ -820,7 +893,8 @@
    "android",
    "linux"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T10:10:05Z"
  },
  {
   "repo": "strawberrymusicplayer/strawberry",
@@ -830,7 +904,8 @@
   "platforms": [
    "linux"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T10:10:05Z"
  },
  {
   "repo": "streetwriters/notesnook",
@@ -842,7 +917,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T10:10:05Z"
  },
  {
   "repo": "federicoiosue/Omni-Notes",
@@ -852,7 +928,8 @@
   "platforms": [
    "android"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T10:10:05Z"
  },
  {
   "repo": "itsfatduck/optimizerDuck",
@@ -862,7 +939,8 @@
   "platforms": [
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T10:10:05Z"
  },
  {
   "repo": "OpenRA/OpenRA",
@@ -874,7 +952,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T10:10:05Z"
  },
  {
   "repo": "andreimarcu/linx-server",
@@ -884,7 +963,8 @@
   "platforms": [
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T10:10:05Z"
  },
  {
   "repo": "fastrepl/anarlog",
@@ -896,7 +976,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T10:10:05Z"
  },
  {
   "repo": "revezone/revezone",
@@ -907,7 +988,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T10:10:05Z"
  },
  {
   "repo": "OpenRCT2/OpenRCT2",
@@ -919,7 +1001,8 @@
    "linux",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T10:10:05Z"
  },
  {
   "repo": "Ciao1019/ArcMD",
@@ -932,7 +1015,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T10:10:05Z"
  },
  {
   "repo": "logisim-evolution/logisim-evolution",
@@ -944,7 +1028,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T10:16:43Z"
  },
  {
   "repo": "OrchestratorInc/agent-orchestrator",
@@ -956,7 +1041,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T10:16:43Z"
  },
  {
   "repo": "4gray/iptvnator",
@@ -969,7 +1055,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T10:16:43Z"
  },
  {
   "repo": "tasks/tasks",
@@ -981,7 +1068,8 @@
    "linux",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T10:16:43Z"
  },
  {
   "repo": "valentderah/totk-pc-recomp",
@@ -991,7 +1079,8 @@
   "platforms": [
    "linux"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T10:16:43Z"
  },
  {
   "repo": "appsfolder/livebridge",
@@ -1001,7 +1090,8 @@
   "platforms": [
    "android"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T10:16:43Z"
  },
  {
   "repo": "Splode/pomotroid",
@@ -1013,7 +1103,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T10:16:43Z"
  },
  {
   "repo": "GoogleContainerTools/skaffold",
@@ -1023,7 +1114,8 @@
   "platforms": [
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T10:16:43Z"
  },
  {
   "repo": "RICHQAQ/PasteMD",
@@ -1034,7 +1126,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T10:16:43Z"
  },
  {
   "repo": "gsantner/markor",
@@ -1044,7 +1137,8 @@
   "platforms": [
    "android"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T10:16:43Z"
  },
  {
   "repo": "fooyin/fooyin",
@@ -1056,7 +1150,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T11:47:59Z"
  },
  {
   "repo": "PurpleDoubleD/locally-uncensored",
@@ -1069,7 +1164,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T11:47:59Z"
  },
  {
   "repo": "sozercan/kaset",
@@ -1079,7 +1175,8 @@
   "platforms": [
    "mac"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T11:47:59Z"
  },
  {
   "repo": "bholmesdev/hubble.md",
@@ -1091,7 +1188,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T11:47:59Z"
  },
  {
   "repo": "ob-f/OpenBot",
@@ -1101,7 +1199,8 @@
   "platforms": [
    "android"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T11:47:59Z"
  },
  {
   "repo": "SimoHypers/limusic",
@@ -1113,7 +1212,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T11:47:59Z"
  },
  {
   "repo": "Demizo/Daily_You",
@@ -1123,7 +1223,8 @@
   "platforms": [
    "android"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T11:47:59Z"
  },
  {
   "repo": "vcmi/vcmi",
@@ -1136,7 +1237,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T11:47:59Z"
  },
  {
   "repo": "kota-zo/Orpheon",
@@ -1146,7 +1248,8 @@
   "platforms": [
    "android"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T11:47:59Z"
  },
  {
   "repo": "digimezzo/dopamine",
@@ -1158,7 +1261,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T11:47:59Z"
  },
  {
   "repo": "anyproto/anytype-ts",
@@ -1170,7 +1274,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T11:47:59Z"
  },
  {
   "repo": "mudkipme/MoeMemosAndroid",
@@ -1180,7 +1285,8 @@
   "platforms": [
    "android"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T11:47:59Z"
  },
  {
   "repo": "FoedusProgramme/Gramophone",
@@ -1190,7 +1296,8 @@
   "platforms": [
    "android"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T11:47:59Z"
  },
  {
   "repo": "momenbasel/PureMac",
@@ -1200,7 +1307,8 @@
   "platforms": [
    "mac"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T11:47:59Z"
  },
  {
   "repo": "tllovesxs/wandao",
@@ -1210,7 +1318,8 @@
   "platforms": [
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T11:47:59Z"
  },
  {
   "repo": "The-Powder-Toy/The-Powder-Toy",
@@ -1222,7 +1331,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T11:47:59Z"
  },
  {
   "repo": "grafana/pyroscope",
@@ -1232,7 +1342,8 @@
   "platforms": [
    "linux"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T11:50:32Z"
  },
  {
   "repo": "Warzone2100/warzone2100",
@@ -1243,7 +1354,8 @@
    "linux",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T11:50:32Z"
  },
  {
   "repo": "codeforreal1/compressO",
@@ -1255,7 +1367,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T11:50:32Z"
  },
  {
   "repo": "nuttyartist/notes",
@@ -1267,7 +1380,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T11:50:32Z"
  },
  {
   "repo": "penecho/penecho",
@@ -1278,7 +1392,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T11:50:32Z"
  },
  {
   "repo": "Kopuz-org/kopuz",
@@ -1291,7 +1406,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T14:25:36Z"
  },
  {
   "repo": "asciimoo/nogon",
@@ -1301,7 +1417,8 @@
   "platforms": [
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T14:25:36Z"
  },
  {
   "repo": "lostdesign/linked",
@@ -1313,7 +1430,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T14:25:36Z"
  },
  {
   "repo": "canxin121/app_rhyme",
@@ -1326,7 +1444,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T14:25:36Z"
  },
  {
   "repo": "rawnaldclark/Stash",
@@ -1336,7 +1455,8 @@
   "platforms": [
    "android"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T14:25:36Z"
  },
  {
   "repo": "bromite/bromite",
@@ -1346,7 +1466,8 @@
   "platforms": [
    "android"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T14:25:36Z"
  },
  {
   "repo": "undergroundwires/privacy.sexy",
@@ -1358,7 +1479,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T14:25:36Z"
  },
  {
   "repo": "SuperTux/supertux",
@@ -1371,7 +1493,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T14:25:36Z"
  },
  {
   "repo": "LargeModGames/spotatui",
@@ -1383,7 +1506,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T14:25:36Z"
  },
  {
   "repo": "zzyoxml/md3Music",
@@ -1393,7 +1517,8 @@
   "platforms": [
    "android"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T14:25:36Z"
  },
  {
   "repo": "KnockOutEZ/wigolo",
@@ -1403,7 +1528,8 @@
   "platforms": [
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T14:25:36Z"
  },
  {
   "repo": "widelands/widelands",
@@ -1415,7 +1541,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T14:25:36Z"
  },
  {
   "repo": "Jellify-Music/App",
@@ -1425,7 +1552,8 @@
   "platforms": [
    "android"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T14:25:36Z"
  },
  {
   "repo": "claudiodangelis/qrcp",
@@ -1435,7 +1563,8 @@
   "platforms": [
    "linux"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T17:14:53Z"
  },
  {
   "repo": "sxyazi/yazi",
@@ -1445,7 +1574,8 @@
   "platforms": [
    "linux"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T17:14:53Z"
  },
  {
   "repo": "Mortennn/Dozer",
@@ -1455,7 +1585,8 @@
   "platforms": [
    "mac"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T17:14:53Z"
  },
  {
   "repo": "aliasvault/aliasvault",
@@ -1465,7 +1596,8 @@
   "platforms": [
    "android"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T17:14:53Z"
  },
  {
   "repo": "Wox-launcher/Wox",
@@ -1477,7 +1609,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T17:14:53Z"
  },
  {
   "repo": "CleverRaven/Cataclysm-DDA",
@@ -1488,7 +1621,8 @@
    "android",
    "mac"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T17:14:53Z"
  },
  {
   "repo": "nxtrace/NTrace-core",
@@ -1498,7 +1632,8 @@
   "platforms": [
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T17:14:53Z"
  },
  {
   "repo": "padloc/padloc",
@@ -1511,7 +1646,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T17:14:53Z"
  },
  {
   "repo": "authpass/authpass",
@@ -1523,7 +1659,8 @@
    "linux",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T17:14:53Z"
  },
  {
   "repo": "super-productivity/super-productivity",
@@ -1536,7 +1673,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T17:14:53Z"
  },
  {
   "repo": "mapeditor/tiled",
@@ -1547,7 +1685,8 @@
    "linux",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T17:14:53Z"
  },
  {
   "repo": "linearmouse/linearmouse",
@@ -1557,7 +1696,8 @@
   "platforms": [
    "mac"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T17:14:53Z"
  },
  {
   "repo": "usebruno/bruno",
@@ -1569,7 +1709,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T17:14:53Z"
  },
  {
   "repo": "NickeManarin/ScreenToGif",
@@ -1579,7 +1720,8 @@
   "platforms": [
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T17:14:53Z"
  },
  {
   "repo": "Acode-Foundation/Acode",
@@ -1589,7 +1731,8 @@
   "platforms": [
    "android"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T17:16:44Z"
  },
  {
   "repo": "nukeop/nuclear",
@@ -1601,7 +1744,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T17:16:44Z"
  },
  {
   "repo": "lite-xl/lite-xl",
@@ -1613,7 +1757,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T17:16:44Z"
  },
  {
   "repo": "algerkong/AlgerMusicPlayer",
@@ -1625,7 +1770,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T17:16:44Z"
  },
  {
   "repo": "codexu/note-gen",
@@ -1638,7 +1784,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T17:16:44Z"
  },
  {
   "repo": "vnotex/vnote",
@@ -1649,7 +1796,8 @@
    "linux",
    "mac"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T17:16:44Z"
  },
  {
   "repo": "ComicSparks/pikapika",
@@ -1661,7 +1809,8 @@
    "linux",
    "mac"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T17:16:44Z"
  },
  {
   "repo": "MetrolistGroup/Metrolist",
@@ -1674,7 +1823,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T17:16:44Z"
  },
  {
   "repo": "onionshare/onionshare",
@@ -1686,7 +1836,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T17:16:44Z"
  },
  {
   "repo": "chthollyphile/folia-major",
@@ -1698,7 +1849,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T17:16:44Z"
  },
  {
   "repo": "crmne/spotifast",
@@ -1710,7 +1862,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T17:16:44Z"
  },
  {
   "repo": "plainhub/plain-app",
@@ -1720,7 +1873,8 @@
   "platforms": [
    "android"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T17:16:44Z"
  },
  {
   "repo": "IJHack/QtPass",
@@ -1731,7 +1885,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T17:21:55Z"
  },
  {
   "repo": "veeso/termscp",
@@ -1741,7 +1896,8 @@
   "platforms": [
    "linux"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T17:21:55Z"
  },
  {
   "repo": "fwdai/rowel",
@@ -1753,7 +1909,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T17:21:55Z"
  },
  {
   "repo": "espanso/espanso",
@@ -1765,7 +1922,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T17:21:55Z"
  },
  {
   "repo": "mortbopet/Ripes",
@@ -1775,7 +1933,8 @@
   "platforms": [
    "linux"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T17:21:55Z"
  },
  {
   "repo": "Zettlr/Zettlr",
@@ -1787,7 +1946,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T17:21:55Z"
  },
  {
   "repo": "LenovoLegionToolkit-Team/LenovoLegionToolkit",
@@ -1797,7 +1957,8 @@
   "platforms": [
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T17:21:55Z"
  },
  {
   "repo": "elie222/inbox-zero",
@@ -1808,7 +1969,8 @@
    "mac",
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T17:21:55Z"
  },
  {
   "repo": "surrealdb/surrealdb",
@@ -1818,7 +1980,8 @@
   "platforms": [
    "windows"
   ],
-  "auto": true
+  "auto": true,
+  "added": "2026-12-27T17:21:55Z"
  },
  {
   "repo": "freeplane/freeplane",
@@ -1831,7 +1994,7 @@
    "windows"
   ],
   "auto": true,
-  "added": "2026-12-27"
+  "added": "2026-12-27T17:26:45Z"
  },
  {
   "repo": "denislupookov/altersend",
@@ -1845,7 +2008,7 @@
    "windows"
   ],
   "auto": true,
-  "added": "2026-12-27"
+  "added": "2026-12-27T17:26:45Z"
  },
  {
   "repo": "mpvnet-player/mpv.net",
@@ -1856,7 +2019,7 @@
    "windows"
   ],
   "auto": true,
-  "added": "2026-12-27"
+  "added": "2026-12-27T17:26:45Z"
  },
  {
   "repo": "GitJournal/GitJournal",
@@ -1869,7 +2032,7 @@
    "mac"
   ],
   "auto": true,
-  "added": "2026-12-27"
+  "added": "2026-12-27T17:26:45Z"
  },
  {
   "repo": "OuterTune/OuterTune",
@@ -1880,7 +2043,7 @@
    "android"
   ],
   "auto": true,
-  "added": "2026-12-27"
+  "added": "2026-12-27T17:26:45Z"
  },
  {
   "repo": "RetroMusicPlayer/RetroMusicPlayer",
@@ -1891,7 +2054,7 @@
    "android"
   ],
   "auto": true,
-  "added": "2026-12-27"
+  "added": "2026-12-27T17:26:45Z"
  },
  {
   "repo": "simplex-chat/simplex-chat",
@@ -1905,7 +2068,7 @@
    "windows"
   ],
   "auto": true,
-  "added": "2026-12-27"
+  "added": "2026-12-27T17:26:45Z"
  },
  {
   "repo": "Natively-AI-assistant/natively-cluely-ai-assistant",
@@ -1917,7 +2080,7 @@
    "windows"
   ],
   "auto": true,
-  "added": "2026-12-27"
+  "added": "2026-12-27T17:26:45Z"
  },
  {
   "repo": "clangen/musikcube",
@@ -1929,7 +2092,7 @@
    "linux"
   ],
   "auto": true,
-  "added": "2026-12-27"
+  "added": "2026-12-27T17:26:45Z"
  },
  {
   "repo": "hellzerg/optimizer",
@@ -1940,7 +2103,7 @@
    "windows"
   ],
   "auto": true,
-  "added": "2026-12-27"
+  "added": "2026-12-27T17:26:45Z"
  },
  {
   "repo": "artempyanykh/marksman",
@@ -1951,7 +2114,7 @@
    "windows"
   ],
   "auto": true,
-  "added": "2026-12-27"
+  "added": "2026-12-27T17:26:45Z"
  },
  {
   "repo": "bjarneo/cliamp",
@@ -1962,7 +2125,7 @@
    "windows"
   ],
   "auto": true,
-  "added": "2026-12-27"
+  "added": "2026-12-27T17:26:45Z"
  },
  {
   "repo": "gyroflow/gyroflow",
@@ -1975,7 +2138,7 @@
    "mac"
   ],
   "auto": true,
-  "added": "2026-12-27"
+  "added": "2026-12-27T17:37:40Z"
  },
  {
   "repo": "lxgr-linux/pokete",
@@ -1986,7 +2149,7 @@
    "linux"
   ],
   "auto": true,
-  "added": "2026-12-27"
+  "added": "2026-12-27T17:37:40Z"
  },
  {
   "repo": "wavetermdev/waveterm",
@@ -1999,7 +2162,7 @@
    "windows"
   ],
   "auto": true,
-  "added": "2026-12-27"
+  "added": "2026-12-27T17:37:40Z"
  },
  {
   "repo": "JerryZLiu/Dayflow",
@@ -2010,7 +2173,7 @@
    "mac"
   ],
   "auto": true,
-  "added": "2026-12-27"
+  "added": "2026-12-27T17:37:40Z"
  },
  {
   "repo": "mediago-dev/mediago",
@@ -2023,7 +2186,7 @@
    "windows"
   ],
   "auto": true,
-  "added": "2026-12-27"
+  "added": "2026-12-27T17:37:40Z"
  },
  {
   "repo": "fif7y/dimble",
@@ -2034,7 +2197,7 @@
    "mac"
   ],
   "auto": true,
-  "added": "2026-12-27"
+  "added": "2026-12-27T17:37:40Z"
  },
  {
   "repo": "lookup-foundation/RevitLookup",
@@ -2045,7 +2208,7 @@
    "windows"
   ],
   "auto": true,
-  "added": "2026-12-27"
+  "added": "2026-12-27T17:37:40Z"
  },
  {
   "repo": "lidge-jun/opencodex",
@@ -2058,6 +2221,6 @@
    "windows"
   ],
   "auto": true,
-  "added": "2026-12-27"
+  "added": "2026-12-27T17:37:40Z"
  }
 ]

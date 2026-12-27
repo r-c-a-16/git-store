@@ -110,7 +110,7 @@ async function add(){
     data["blocked.json"].list=data["blocked.json"].list.filter(r=>r.toLowerCase()!==key);
     await write("blocked.json","Unblock "+name);
   }
-  data["apps.json"].list.push({repo:info.full_name,name:info.name,cat:$("cat").value,desc:$("desc").value.trim()||info.description||"",platforms:[]});
+  data["apps.json"].list.push({repo:info.full_name,name:info.name,cat:$("cat").value,desc:$("desc").value.trim()||info.description||"",platforms:[],added:new Date().toISOString().slice(0,19)+"Z"});
   await write("apps.json","Add "+info.full_name);
   $("new").value=$("desc").value="";
 }

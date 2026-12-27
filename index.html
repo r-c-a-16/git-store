@@ -98,6 +98,7 @@ html:has(body.feed){overflow:hidden}
 .report{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:18px;font-size:.85rem;color:var(--mute)}
 .report a{text-decoration:underline}
 #install{width:100%;margin-top:10px;padding:7px;border:0;border-radius:8px;background:var(--text);color:var(--bg);font:inherit;cursor:pointer}
+#fresh{position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%);z-index:6;white-space:nowrap;padding:5px 18px;border:0;border-radius:20px;background:var(--text);color:var(--bg);font:inherit;font-size:.85rem;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25)}
 </style>
 </head>
 <body>
@@ -116,11 +117,13 @@ html:has(body.feed){overflow:hidden}
     </div>
   </div>
   <div id="controls">
+    <button type="button" id="fresh" data-t="fresh" hidden></button>
     <div class="find"><input id="q" type="search"><button id="more" type="button" aria-label="filters" aria-expanded="false">☰</button></div>
     <div id="filters" hidden>
     <div class="chips" id="os"></div>
     <div class="chips" id="cats"></div>
     <select id="sort">
+      <option value="added" data-t="sAdded"></option>
       <option value="stars" data-t="sStars"></option>
       <option value="count" data-t="sCount"></option>
       <option value="date" data-t="sDate"></option>
@@ -134,9 +137,9 @@ html:has(body.feed){overflow:hidden}
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const I={
-ar:{neu:"جديد هذا الأسبوع",install:"تثبيت التطبيق",best:"تحميل لجهازك",allFiles:"كل الملفات",pick:"لم نتمكن من تحديد معالج جهازك، اختر الملف من القائمة.",copy:"نسخ",copied:"تم النسخ",lic:"الرخصة",checked:"تمت مراجعته",report:"أبلغ عن تطبيق:",mLang:"اللغة",mTheme:"المظهر",mView:"طريقة التصفح",light:"فاتح",dark:"داكن",reels:"ريلز",list:"قائمة",more:"المزيد من التفاصيل",readme:"عرض الوصف الكامل",noreadme:"تعذر تحميل الوصف الآن.",get:"التحميل",share:"مشاركة",hero:"تطبيقات مفتوحة المصدر، بضغطة واحدة",search:"ابحث عن تطبيق...",all:"الكل",allOs:"كل الأنظمة",fav:"المفضلة",sStars:"الأكثر نجوماً",sCount:"الأكثر تحميلاً (آخر إصدار)",sDate:"الأحدث",sName:"الاسم",count:"عدد التطبيقات",none:"لا توجد نتائج.",back:"→ رجوع",ver:"الإصدار",you:"جهازك",favAdd:"أضف إلى المفضلة",favDel:"إزالة من المفضلة",releases:"كل الإصدارات في GitHub",err:"تعذر جلب الملفات الآن، استعمل صفحة الإصدارات.",empty:"لا توجد ملفات تثبيت في آخر إصدار، راجع صفحة الإصدارات.",wait:"جار جلب الملفات...",auto:"آلي",warn:"⚠ أضيف آلياً ولم تتم مراجعته. تأكد من المصدر قبل التثبيت.",fail:"تعذر تحميل قائمة التطبيقات.",dev:"المطور",note:"الملفات تُحمَّل مباشرة من GitHub، وكل تطبيق ملك لأصحابه.",os:["ويندوز","ماك","لينكس","أندرويد"],cats:["أدوات","برمجة","وسائط","أمان","إنتاجية","تعليم","ألعاب"]},
-en:{neu:"New this week",install:"Install app",best:"Download for your device",allFiles:"All files",pick:"We could not detect your processor, pick a file from the list.",copy:"Copy",copied:"Copied",lic:"License",checked:"Reviewed",report:"Report this app:",mLang:"Language",mTheme:"Theme",mView:"Browsing",light:"Light",dark:"Dark",reels:"Reels",list:"List",more:"More details",readme:"Show full description",noreadme:"Could not load the description now.",get:"Download",share:"Share",hero:"Open-source apps, one tap away",search:"Search apps...",all:"All",allOs:"All platforms",fav:"Favorites",sStars:"Most starred",sCount:"Most downloaded (latest release)",sDate:"Newest",sName:"Name",count:"Apps",none:"No results.",back:"← Back",ver:"Version",you:"your device",favAdd:"Add to favorites",favDel:"Remove from favorites",releases:"All releases on GitHub",err:"Could not fetch files now, use the releases page.",empty:"No installers in the latest release, check the releases page.",wait:"Fetching files...",auto:"Auto",warn:"⚠ Added automatically and not reviewed. Check the source before installing.",fail:"Could not load the app list.",dev:"Developer",note:"Files download directly from GitHub. Each app belongs to its authors.",os:["Windows","macOS","Linux","Android"],cats:["Tools","Coding","Media","Security","Productivity","Education","Games"]},
-fr:{neu:"Nouveautés de la semaine",install:"Installer l’application",best:"Télécharger pour votre appareil",allFiles:"Tous les fichiers",pick:"Processeur non détecté, choisissez un fichier dans la liste.",copy:"Copier",copied:"Copié",lic:"Licence",checked:"Vérifiée",report:"Signaler cette application :",mLang:"Langue",mTheme:"Thème",mView:"Navigation",light:"Clair",dark:"Sombre",reels:"Reels",list:"Liste",more:"Plus de détails",readme:"Voir la description complète",noreadme:"Impossible de charger la description.",get:"Télécharger",share:"Partager",hero:"Des applications open source en un clic",search:"Rechercher une application...",all:"Tout",allOs:"Tous les systèmes",fav:"Favoris",sStars:"Les plus étoilées",sCount:"Les plus téléchargées (dernière version)",sDate:"Les plus récentes",sName:"Nom",count:"Applications",none:"Aucun résultat.",back:"← Retour",ver:"Version",you:"votre appareil",favAdd:"Ajouter aux favoris",favDel:"Retirer des favoris",releases:"Toutes les versions sur GitHub",err:"Impossible de récupérer les fichiers, utilisez la page des versions.",empty:"Aucun installateur dans la dernière version, voyez la page des versions.",wait:"Récupération des fichiers...",auto:"Auto",warn:"⚠ Ajoutée automatiquement, non vérifiée. Vérifiez la source avant d'installer.",fail:"Impossible de charger la liste.",dev:"Développeur",note:"Les fichiers viennent directement de GitHub. Chaque application appartient à ses auteurs.",os:["Windows","macOS","Linux","Android"],cats:["Outils","Code","Médias","Sécurité","Productivité","Éducation","Jeux"]}};
+ar:{sAdded:"المضافة حديثاً",fresh:"تطبيقات جديدة ↑",neu:"جديد هذا الأسبوع",install:"تثبيت التطبيق",best:"تحميل لجهازك",allFiles:"كل الملفات",pick:"لم نتمكن من تحديد معالج جهازك، اختر الملف من القائمة.",copy:"نسخ",copied:"تم النسخ",lic:"الرخصة",checked:"تمت مراجعته",report:"أبلغ عن تطبيق:",mLang:"اللغة",mTheme:"المظهر",mView:"طريقة التصفح",light:"فاتح",dark:"داكن",reels:"ريلز",list:"قائمة",more:"المزيد من التفاصيل",readme:"عرض الوصف الكامل",noreadme:"تعذر تحميل الوصف الآن.",get:"التحميل",share:"مشاركة",hero:"تطبيقات مفتوحة المصدر، بضغطة واحدة",search:"ابحث عن تطبيق...",all:"الكل",allOs:"كل الأنظمة",fav:"المفضلة",sStars:"الأكثر نجوماً",sCount:"الأكثر تحميلاً (آخر إصدار)",sDate:"الأحدث",sName:"الاسم",count:"عدد التطبيقات",none:"لا توجد نتائج.",back:"→ رجوع",ver:"الإصدار",you:"جهازك",favAdd:"أضف إلى المفضلة",favDel:"إزالة من المفضلة",releases:"كل الإصدارات في GitHub",err:"تعذر جلب الملفات الآن، استعمل صفحة الإصدارات.",empty:"لا توجد ملفات تثبيت في آخر إصدار، راجع صفحة الإصدارات.",wait:"جار جلب الملفات...",auto:"آلي",warn:"⚠ أضيف آلياً ولم تتم مراجعته. تأكد من المصدر قبل التثبيت.",fail:"تعذر تحميل قائمة التطبيقات.",dev:"المطور",note:"الملفات تُحمَّل مباشرة من GitHub، وكل تطبيق ملك لأصحابه.",os:["ويندوز","ماك","لينكس","أندرويد"],cats:["أدوات","برمجة","وسائط","أمان","إنتاجية","تعليم","ألعاب"]},
+en:{sAdded:"Recently added",fresh:"New apps ↑",neu:"New this week",install:"Install app",best:"Download for your device",allFiles:"All files",pick:"We could not detect your processor, pick a file from the list.",copy:"Copy",copied:"Copied",lic:"License",checked:"Reviewed",report:"Report this app:",mLang:"Language",mTheme:"Theme",mView:"Browsing",light:"Light",dark:"Dark",reels:"Reels",list:"List",more:"More details",readme:"Show full description",noreadme:"Could not load the description now.",get:"Download",share:"Share",hero:"Open-source apps, one tap away",search:"Search apps...",all:"All",allOs:"All platforms",fav:"Favorites",sStars:"Most starred",sCount:"Most downloaded (latest release)",sDate:"Newest",sName:"Name",count:"Apps",none:"No results.",back:"← Back",ver:"Version",you:"your device",favAdd:"Add to favorites",favDel:"Remove from favorites",releases:"All releases on GitHub",err:"Could not fetch files now, use the releases page.",empty:"No installers in the latest release, check the releases page.",wait:"Fetching files...",auto:"Auto",warn:"⚠ Added automatically and not reviewed. Check the source before installing.",fail:"Could not load the app list.",dev:"Developer",note:"Files download directly from GitHub. Each app belongs to its authors.",os:["Windows","macOS","Linux","Android"],cats:["Tools","Coding","Media","Security","Productivity","Education","Games"]},
+fr:{sAdded:"Ajoutées récemment",fresh:"Nouvelles applications ↑",neu:"Nouveautés de la semaine",install:"Installer l’application",best:"Télécharger pour votre appareil",allFiles:"Tous les fichiers",pick:"Processeur non détecté, choisissez un fichier dans la liste.",copy:"Copier",copied:"Copié",lic:"Licence",checked:"Vérifiée",report:"Signaler cette application :",mLang:"Langue",mTheme:"Thème",mView:"Navigation",light:"Clair",dark:"Sombre",reels:"Reels",list:"Liste",more:"Plus de détails",readme:"Voir la description complète",noreadme:"Impossible de charger la description.",get:"Télécharger",share:"Partager",hero:"Des applications open source en un clic",search:"Rechercher une application...",all:"Tout",allOs:"Tous les systèmes",fav:"Favoris",sStars:"Les plus étoilées",sCount:"Les plus téléchargées (dernière version)",sDate:"Les plus récentes",sName:"Nom",count:"Applications",none:"Aucun résultat.",back:"← Retour",ver:"Version",you:"votre appareil",favAdd:"Ajouter aux favoris",favDel:"Retirer des favoris",releases:"Toutes les versions sur GitHub",err:"Impossible de récupérer les fichiers, utilisez la page des versions.",empty:"Aucun installateur dans la dernière version, voyez la page des versions.",wait:"Récupération des fichiers...",auto:"Auto",warn:"⚠ Ajoutée automatiquement, non vérifiée. Vérifiez la source avant d'installer.",fail:"Impossible de charger la liste.",dev:"Développeur",note:"Les fichiers viennent directement de GitHub. Chaque application appartient à ses auteurs.",os:["Windows","macOS","Linux","Android"],cats:["Outils","Code","Médias","Sécurité","Productivité","Éducation","Jeux"]}};
 const STAR='<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-2.9-5.4 2.9 1.1-6-4.5-4.2 6.1-.8z"/></svg>',SHARE='<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.2 10.8 7.6-4.6M8.2 13.2l7.6 4.6"/></svg>',CODE='<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>';
 const FULL=STAR.replace('class="ico"','class="ico full"');
 const OSK=["windows","mac","linux","android"];
@@ -236,7 +239,7 @@ function list(){
   const out=apps.filter(a=>(!os||platforms(a).includes(os))
     &&(!cat||(cat==="fav"?favs.includes(a.repo):cat==="new"?isNew(a):a.cat===cat))
     &&(a.name+a.desc+(a.en||"")+(a.fr||"")+a.repo).toLowerCase().includes(q));
-  out.sort((a,b)=>s==="name"?a.name.localeCompare(b.name):s==="date"?String(b.date||"").localeCompare(String(a.date||"")):s==="count"?total(b)-total(a):(b.stars||0)-(a.stars||0));
+  out.sort((a,b)=>s==="added"?String(b.added||"").localeCompare(String(a.added||""))||(b.stars||0)-(a.stars||0):s==="name"?a.name.localeCompare(b.name):s==="date"?String(b.date||"").localeCompare(String(a.date||"")):s==="count"?total(b)-total(a):(b.stars||0)-(a.stars||0));
   if(view==="list"){
     $("view").innerHTML=out.length?`<div class="grid">${out.map(a=>`<a class="card" data-repo="${esc(a.repo)}" href="#${esc(a.repo)}">${icon(a)}<div><b>${esc(a.name)}</b><div class="mute" dir="auto">${esc(about(a))}</div>${tags(a)}${badges(a)}</div></a>`).join("")}</div>`:`<p class="mute note">${t.none}</p>`;
     return;
@@ -373,12 +376,21 @@ let installer;
 addEventListener("beforeinstallprompt",e=>{e.preventDefault();installer=e;$("install").hidden=false});
 $("install").onclick=async()=>{if(!installer)return;installer.prompt();await installer.userChoice;installer=null;$("install").hidden=true};
 if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+$("fresh").onclick=()=>{
+  os="";cat="";$("q").value="";$("sort").value="added";$("fresh").hidden=true;
+  store("gs-filter",JSON.stringify([os,cat,"added"]));store("gs-last","");
+  location.hash="";render();scrollTo(0,0);
+};
 $("q").oninput=list;
 $("sort").onchange=()=>{store("gs-filter",JSON.stringify([os,cat,$("sort").value]));store("gs-last","");list()};
 onhashchange=render;
 load("data.json").catch(()=>load("apps.json")).then(d=>{apps=d;
     try{const f=JSON.parse(stored("gs-filter"));os=f[0];cat=f[1];$("sort").value=f[2]}catch(e){}
-    render();if(!onPage)restore();ready=true})
+    render();
+    const newest=apps.reduce((m,a)=>String(a.added||"")>m?a.added:m,""),seen=stored("gs-newest");
+    if(!onPage)restore();ready=true;
+    $("fresh").hidden=!(stored("gs-last")&&newest>seen);
+    store("gs-newest",newest)})
   .catch(()=>$("view").innerHTML=`<p class="mute">${t.fail}</p>`);
 </script>
 </body>

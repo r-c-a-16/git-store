@@ -12,7 +12,8 @@
   ],
   "en": "Send files between your devices over the local network, no internet",
   "fr": "Envoyez des fichiers entre vos appareils sur le réseau local, sans internet",
-  "reviewed": true
+  "reviewed": true,
+  "added": "2026-12-27T09:44:00Z"
  },
  {
   "repo": "rustdesk/rustdesk",
@@ -26,7 +27,8 @@
    "android"
   ],
   "en": "Remote desktop control",
-  "fr": "Contrôle à distance d'un appareil"
+  "fr": "Contrôle à distance d'un appareil",
+  "added": "2026-12-27T09:44:00Z"
  },
  {
   "repo": "microsoft/PowerToys",
@@ -37,7 +39,8 @@
    "windows"
   ],
   "en": "Extra productivity tools for Windows",
-  "fr": "Outils de productivité pour Windows"
+  "fr": "Outils de productivité pour Windows",
+  "added": "2026-12-27T09:44:00Z"
  },
  {
   "repo": "ShareX/ShareX",
@@ -48,7 +51,8 @@
    "windows"
   ],
   "en": "Screen capture and recording",
-  "fr": "Capture et enregistrement d'écran"
+  "fr": "Capture et enregistrement d'écran",
+  "added": "2026-12-27T09:44:00Z"
  },
  {
   "repo": "flameshot-org/flameshot",
@@ -61,7 +65,8 @@
    "linux"
   ],
   "en": "Screenshots with annotation tools",
-  "fr": "Captures d'écran avec outils d'annotation"
+  "fr": "Captures d'écran avec outils d'annotation",
+  "added": "2026-12-27T09:44:00Z"
  },
  {
   "repo": "balena-io/etcher",
@@ -74,7 +79,8 @@
    "linux"
   ],
   "en": "Flash OS images to USB drives",
-  "fr": "Gravez des images système sur clé USB"
+  "fr": "Gravez des images système sur clé USB",
+  "added": "2026-12-27T09:44:00Z"
  },
  {
   "repo": "termux/termux-app",
@@ -85,7 +91,8 @@
    "android"
   ],
   "en": "Linux terminal on Android",
-  "fr": "Terminal Linux sur Android"
+  "fr": "Terminal Linux sur Android",
+  "added": "2026-12-27T09:44:00Z"
  },
  {
   "repo": "notepad-plus-plus/notepad-plus-plus",
@@ -96,7 +103,8 @@
    "windows"
   ],
   "en": "Lightweight text and code editor",
-  "fr": "Éditeur de texte et de code léger"
+  "fr": "Éditeur de texte et de code léger",
+  "added": "2026-12-27T09:44:00Z"
  },
  {
   "repo": "obsproject/obs-studio",
@@ -109,7 +117,8 @@
    "linux"
   ],
   "en": "Screen recording and live streaming",
-  "fr": "Enregistrement d'écran et diffusion en direct"
+  "fr": "Enregistrement d'écran et diffusion en direct",
+  "added": "2026-12-27T09:44:00Z"
  },
  {
   "repo": "audacity/audacity",
@@ -122,7 +131,8 @@
    "linux"
   ],
   "en": "Audio recording and editing",
-  "fr": "Enregistrement et montage audio"
+  "fr": "Enregistrement et montage audio",
+  "added": "2026-12-27T09:44:00Z"
  },
  {
   "repo": "HandBrake/HandBrake",
@@ -135,7 +145,8 @@
    "linux"
   ],
   "en": "Convert and compress video",
-  "fr": "Convertissez et compressez des vidéos"
+  "fr": "Convertissez et compressez des vidéos",
+  "added": "2026-12-27T09:44:00Z"
  },
  {
   "repo": "mifi/lossless-cut",
@@ -148,7 +159,8 @@
    "linux"
   ],
   "en": "Cut video without losing quality",
-  "fr": "Coupez des vidéos sans perte de qualité"
+  "fr": "Coupez des vidéos sans perte de qualité",
+  "added": "2026-12-27T09:44:00Z"
  },
  {
   "repo": "upscayl/upscayl",
@@ -161,7 +173,8 @@
    "linux"
   ],
   "en": "AI image upscaling",
-  "fr": "Agrandissement d'images par IA"
+  "fr": "Agrandissement d'images par IA",
+  "added": "2026-12-27T09:44:00Z"
  },
  {
   "repo": "TeamNewPipe/NewPipe",
@@ -172,7 +185,8 @@
    "android"
   ],
   "en": "Lightweight open-source video player",
-  "fr": "Lecteur vidéo léger et open source"
+  "fr": "Lecteur vidéo léger et open source",
+  "added": "2026-12-27T09:44:00Z"
  },
  {
   "repo": "keepassxreboot/keepassxc",
@@ -185,7 +199,8 @@
    "linux"
   ],
   "en": "Offline password manager",
-  "fr": "Gestionnaire de mots de passe hors ligne"
+  "fr": "Gestionnaire de mots de passe hors ligne",
+  "added": "2026-12-27T09:44:00Z"
  },
  {
   "repo": "laurent22/joplin",
@@ -198,7 +213,8 @@
    "linux"
   ],
   "en": "Notes and to-dos with sync",
-  "fr": "Notes et tâches synchronisées"
+  "fr": "Notes et tâches synchronisées",
+  "added": "2026-12-27T09:44:00Z"
  },
  {
   "repo": "logseq/logseq",
@@ -211,7 +227,8 @@
    "linux"
   ],
   "en": "Linked notes and knowledge base",
-  "fr": "Notes liées et base de connaissances"
+  "fr": "Notes liées et base de connaissances",
+  "added": "2026-12-27T09:44:00Z"
  },
  {
   "repo": "ankidroid/Anki-Android",
@@ -222,7 +239,8 @@
    "android"
   ],
   "en": "Flashcards with spaced repetition",
-  "fr": "Cartes mémoire à répétition espacée"
+  "fr": "Cartes mémoire à répétition espacée",
+  "added": "2026-12-27T09:44:00Z"
  },
  {
   "repo": "streetcomplete/StreetComplete",
@@ -233,7 +251,8 @@
    "android"
   ],
   "en": "Help improve OpenStreetMap",
-  "fr": "Contribuez à OpenStreetMap"
+  "fr": "Contribuez à OpenStreetMap",
+  "added": "2026-12-27T09:44:00Z"
  },
  {
   "repo": "ImranR98/Obtainium",
@@ -244,7 +263,8 @@
    "android"
   ],
   "en": "Update Android apps from their sources",
-  "fr": "Mettez à jour les applis Android depuis leurs sources"
+  "fr": "Mettez à jour les applis Android depuis leurs sources",
+  "added": "2026-12-27T09:44:00Z"
  },
  {
   "repo": "ppy/osu",
@@ -258,6 +278,7 @@
    "android"
   ],
   "en": "Free rhythm game",
-  "fr": "Jeu de rythme gratuit"
+  "fr": "Jeu de rythme gratuit",
+  "added": "2026-12-27T09:44:00Z"
  }
 ]
