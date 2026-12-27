@@ -182,7 +182,7 @@ function chips(el,items,current,set){
   for(const [val,label] of items){
     const b=document.createElement("button");
     b.className="chip"+(val===current?" on":"");b.textContent=label;
-    b.onclick=()=>{set(val);render()};
+    b.onclick=()=>{set(val);store("gs-filter",JSON.stringify([os,cat,$("sort").value]));store("gs-last","");render()};
     el.append(b);
   }
 }
@@ -195,7 +195,7 @@ function list(){
     &&(a.name+a.desc+(a.en||"")+(a.fr||"")+a.repo).toLowerCase().includes(q));
   out.sort((a,b)=>s==="name"?a.name.localeCompare(b.name):s==="date"?String(b.date||"").localeCompare(String(a.date||"")):s==="count"?total(b)-total(a):(b.stars||0)-(a.stars||0));
   if(view==="list"){
-    $("view").innerHTML=out.length?`<div class="grid">${out.map(a=>`<a class="card" href="#${esc(a.repo)}">${icon(a)}<div><b>${esc(a.name)}</b><div class="mute" dir="auto">${esc(about(a))}</div>${tags(a)}${a.auto?`<span class="tag">${t.auto}</span>`:""}</div></a>`).join("")}</div>`:`<p class="mute note">${t.none}</p>`;
+    $("view").innerHTML=out.length?`<div class="grid">${out.map(a=>`<a class="card" data-repo="${esc(a.repo)}" href="#${esc(a.repo)}">${icon(a)}<div><b>${esc(a.name)}</b><div class="mute" dir="auto">${esc(about(a))}</div>${tags(a)}${a.auto?`<span class="tag">${t.auto}</span>`:""}</div></a>`).join("")}</div>`:`<p class="mute note">${t.none}</p>`;
     return;
   }
   $("view").innerHTML=out.length?out.map(a=>`<section class="slide" data-repo="${esc(a.repo)}">
@@ -245,7 +245,27 @@ function page(a){
   $("readme").onclick=()=>readme(a);
   $("fav").onclick=()=>{toggleFav(a.repo);page(a)};
 }
-let feedTop=0,onPage=false;
+let feedTop=0,onPage=false,ready=false,timer;
+history.scrollRestoration="manual";
+const store=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+const stored=k=>{try{return localStorage.getItem(k)||""}catch(e){return ""}};
+// آخر تطبيق شاهده الزائر
+function remember(){
+  if(!ready||onPage||$("q").value.trim())return;
+  const box=$("view").getBoundingClientRect();
+  const line=view==="reels"?box.top+box.height/2:80;
+  const el=[...$("view").querySelectorAll("[data-repo]")].find(x=>x.getBoundingClientRect().bottom>line);
+  if(el)store("gs-last",view==="list"&&scrollY<80?"":el.dataset.repo);
+}
+function restore(){
+  const last=stored("gs-last");
+  const el=last&&[...$("view").querySelectorAll("[data-repo]")].find(x=>x.dataset.repo===last);
+  if(el)el.scrollIntoView({block:"start"});
+}
+const later=()=>{clearTimeout(timer);timer=setTimeout(remember,150)};
+$("view").addEventListener("scroll",later,{passive:true});
+addEventListener("scroll",later,{passive:true});
+addEventListener("pagehide",remember);
 async function readme(a){
   const b=$("readme");b.disabled=true;
   try{
@@ -267,7 +287,7 @@ function render(){
   document.body.classList.toggle("feed",!a&&view==="reels");
   $("controls").hidden=!!a;
   if(a){page(a);live(a);$("view").scrollTop=0;scrollTo(0,0)}
-  else{list();if(back){if(view==="reels")$("view").scrollTop=feedTop;else scrollTo(0,feedTop)}}
+  else{list();if(back){if(!feedTop)restore();else if(view==="reels")$("view").scrollTop=feedTop;else scrollTo(0,feedTop)}}
 }
 $("view").onclick=async e=>{
   const b=e.target.closest("button[data-fav],button[data-share]");
@@ -286,18 +306,20 @@ async function load(file){
   if(!r.ok)throw 0;
   return r.json();
 }
-document.querySelectorAll("[data-lang]").forEach(b=>b.onclick=()=>{lang=b.dataset.lang;save();apply();render()});
+document.querySelectorAll("[data-lang]").forEach(b=>b.onclick=()=>{lang=b.dataset.lang;save();apply();render();restore()});
 const menu=open=>{$("menu").hidden=!open;$("gear").setAttribute("aria-expanded",open)};
 $("gear").onclick=()=>menu($("menu").hidden);
 document.addEventListener("click",e=>{if(!e.target.closest(".set"))menu(false)});
 document.addEventListener("keydown",e=>{if(e.key==="Escape")menu(false)});
 document.querySelectorAll("[data-theme-set]").forEach(b=>b.onclick=()=>{theme=b.dataset.themeSet;save();apply();const f=document.querySelector(".readme");if(f){f.remove();$("readme").hidden=false}});
-document.querySelectorAll("[data-view]").forEach(b=>b.onclick=()=>{view=b.dataset.view;save();apply();render()});
+document.querySelectorAll("[data-view]").forEach(b=>b.onclick=()=>{view=b.dataset.view;save();apply();render();restore()});
 apply();
 $("q").oninput=list;
-$("sort").onchange=list;
+$("sort").onchange=()=>{store("gs-filter",JSON.stringify([os,cat,$("sort").value]));store("gs-last","");list()};
 onhashchange=render;
-load("data.json").catch(()=>load("apps.json")).then(d=>{apps=d;render()})
+load("data.json").catch(()=>load("apps.json")).then(d=>{apps=d;
+    try{const f=JSON.parse(stored("gs-filter"));os=f[0];cat=f[1];$("sort").value=f[2]}catch(e){}
+    render();if(!onPage)restore();ready=true})
   .catch(()=>$("view").innerHTML=`<p class="mute">${t.fail}</p>`);
 </script>
 </body>
