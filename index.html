@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Git Store</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
 <meta name="description" content="Git Store: download open-source apps from GitHub Releases for Windows, macOS, Linux and Android.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;700&display=swap" rel="stylesheet">
@@ -86,6 +90,14 @@ body.feed main{flex:1;min-height:0;width:100%;overflow-y:auto;scroll-snap-type:y
 header{position:sticky;top:0;z-index:8;background:var(--bg)}
 html:has(body.feed){overflow:hidden}
 .social a.web svg{fill:none;stroke:currentColor;stroke-width:1.8}
+.badge{display:inline-block;font-size:.72rem;border-radius:6px;padding:0 8px;margin-top:6px;margin-inline-end:4px;background:var(--text);color:var(--bg)}
+.file{margin-top:8px}.file .dl{margin-top:0}
+.sha{display:flex;gap:8px;align-items:center;margin-top:4px;font-size:.72rem;color:var(--mute)}
+.sha code{direction:ltr;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0;flex:1}
+.sha button{border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--text);font:inherit;padding:0 8px;cursor:pointer}
+.report{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:18px;font-size:.85rem;color:var(--mute)}
+.report a{text-decoration:underline}
+#install{width:100%;margin-top:10px;padding:7px;border:0;border-radius:8px;background:var(--text);color:var(--bg);font:inherit;cursor:pointer}
 </style>
 </head>
 <body>
@@ -99,6 +111,7 @@ html:has(body.feed){overflow:hidden}
         <div class="label" data-t="mLang"></div><div class="seg"><button type="button" data-lang="ar">ع</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="fr">FR</button></div>
         <div class="label" data-t="mTheme"></div><div class="seg"><button type="button" data-theme-set="light" data-t="light"></button><button type="button" data-theme-set="dark" data-t="dark"></button></div>
         <div class="label" data-t="mView"></div><div class="seg"><button type="button" data-view="reels" data-t="reels"></button><button type="button" data-view="list" data-t="list"></button></div>
+        <button type="button" id="install" data-t="install" hidden></button>
       </div></div>
     </div>
   </div>
@@ -121,9 +134,9 @@ html:has(body.feed){overflow:hidden}
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const I={
-ar:{mLang:"اللغة",mTheme:"المظهر",mView:"طريقة التصفح",light:"فاتح",dark:"داكن",reels:"ريلز",list:"قائمة",more:"المزيد من التفاصيل",readme:"عرض الوصف الكامل",noreadme:"تعذر تحميل الوصف الآن.",get:"التحميل",share:"مشاركة",hero:"تطبيقات مفتوحة المصدر، بضغطة واحدة",search:"ابحث عن تطبيق...",all:"الكل",allOs:"كل الأنظمة",fav:"المفضلة",sStars:"الأكثر نجوماً",sCount:"الأكثر تحميلاً (آخر إصدار)",sDate:"الأحدث",sName:"الاسم",count:"عدد التطبيقات",none:"لا توجد نتائج.",back:"→ رجوع",ver:"الإصدار",you:"جهازك",favAdd:"أضف إلى المفضلة",favDel:"إزالة من المفضلة",releases:"كل الإصدارات في GitHub",err:"تعذر جلب الملفات الآن، استعمل صفحة الإصدارات.",empty:"لا توجد ملفات تثبيت في آخر إصدار، راجع صفحة الإصدارات.",wait:"جار جلب الملفات...",auto:"آلي",warn:"⚠ أضيف آلياً ولم تتم مراجعته. تأكد من المصدر قبل التثبيت.",fail:"تعذر تحميل قائمة التطبيقات.",dev:"المطور",note:"الملفات تُحمَّل مباشرة من GitHub، وكل تطبيق ملك لأصحابه.",os:["ويندوز","ماك","لينكس","أندرويد"],cats:["أدوات","برمجة","وسائط","أمان","إنتاجية","تعليم","ألعاب"]},
-en:{mLang:"Language",mTheme:"Theme",mView:"Browsing",light:"Light",dark:"Dark",reels:"Reels",list:"List",more:"More details",readme:"Show full description",noreadme:"Could not load the description now.",get:"Download",share:"Share",hero:"Open-source apps, one tap away",search:"Search apps...",all:"All",allOs:"All platforms",fav:"Favorites",sStars:"Most starred",sCount:"Most downloaded (latest release)",sDate:"Newest",sName:"Name",count:"Apps",none:"No results.",back:"← Back",ver:"Version",you:"your device",favAdd:"Add to favorites",favDel:"Remove from favorites",releases:"All releases on GitHub",err:"Could not fetch files now, use the releases page.",empty:"No installers in the latest release, check the releases page.",wait:"Fetching files...",auto:"Auto",warn:"⚠ Added automatically and not reviewed. Check the source before installing.",fail:"Could not load the app list.",dev:"Developer",note:"Files download directly from GitHub. Each app belongs to its authors.",os:["Windows","macOS","Linux","Android"],cats:["Tools","Coding","Media","Security","Productivity","Education","Games"]},
-fr:{mLang:"Langue",mTheme:"Thème",mView:"Navigation",light:"Clair",dark:"Sombre",reels:"Reels",list:"Liste",more:"Plus de détails",readme:"Voir la description complète",noreadme:"Impossible de charger la description.",get:"Télécharger",share:"Partager",hero:"Des applications open source en un clic",search:"Rechercher une application...",all:"Tout",allOs:"Tous les systèmes",fav:"Favoris",sStars:"Les plus étoilées",sCount:"Les plus téléchargées (dernière version)",sDate:"Les plus récentes",sName:"Nom",count:"Applications",none:"Aucun résultat.",back:"← Retour",ver:"Version",you:"votre appareil",favAdd:"Ajouter aux favoris",favDel:"Retirer des favoris",releases:"Toutes les versions sur GitHub",err:"Impossible de récupérer les fichiers, utilisez la page des versions.",empty:"Aucun installateur dans la dernière version, voyez la page des versions.",wait:"Récupération des fichiers...",auto:"Auto",warn:"⚠ Ajoutée automatiquement, non vérifiée. Vérifiez la source avant d'installer.",fail:"Impossible de charger la liste.",dev:"Développeur",note:"Les fichiers viennent directement de GitHub. Chaque application appartient à ses auteurs.",os:["Windows","macOS","Linux","Android"],cats:["Outils","Code","Médias","Sécurité","Productivité","Éducation","Jeux"]}};
+ar:{neu:"جديد هذا الأسبوع",install:"تثبيت التطبيق",best:"تحميل لجهازك",allFiles:"كل الملفات",pick:"لم نتمكن من تحديد معالج جهازك، اختر الملف من القائمة.",copy:"نسخ",copied:"تم النسخ",lic:"الرخصة",checked:"تمت مراجعته",report:"أبلغ عن تطبيق:",mLang:"اللغة",mTheme:"المظهر",mView:"طريقة التصفح",light:"فاتح",dark:"داكن",reels:"ريلز",list:"قائمة",more:"المزيد من التفاصيل",readme:"عرض الوصف الكامل",noreadme:"تعذر تحميل الوصف الآن.",get:"التحميل",share:"مشاركة",hero:"تطبيقات مفتوحة المصدر، بضغطة واحدة",search:"ابحث عن تطبيق...",all:"الكل",allOs:"كل الأنظمة",fav:"المفضلة",sStars:"الأكثر نجوماً",sCount:"الأكثر تحميلاً (آخر إصدار)",sDate:"الأحدث",sName:"الاسم",count:"عدد التطبيقات",none:"لا توجد نتائج.",back:"→ رجوع",ver:"الإصدار",you:"جهازك",favAdd:"أضف إلى المفضلة",favDel:"إزالة من المفضلة",releases:"كل الإصدارات في GitHub",err:"تعذر جلب الملفات الآن، استعمل صفحة الإصدارات.",empty:"لا توجد ملفات تثبيت في آخر إصدار، راجع صفحة الإصدارات.",wait:"جار جلب الملفات...",auto:"آلي",warn:"⚠ أضيف آلياً ولم تتم مراجعته. تأكد من المصدر قبل التثبيت.",fail:"تعذر تحميل قائمة التطبيقات.",dev:"المطور",note:"الملفات تُحمَّل مباشرة من GitHub، وكل تطبيق ملك لأصحابه.",os:["ويندوز","ماك","لينكس","أندرويد"],cats:["أدوات","برمجة","وسائط","أمان","إنتاجية","تعليم","ألعاب"]},
+en:{neu:"New this week",install:"Install app",best:"Download for your device",allFiles:"All files",pick:"We could not detect your processor, pick a file from the list.",copy:"Copy",copied:"Copied",lic:"License",checked:"Reviewed",report:"Report this app:",mLang:"Language",mTheme:"Theme",mView:"Browsing",light:"Light",dark:"Dark",reels:"Reels",list:"List",more:"More details",readme:"Show full description",noreadme:"Could not load the description now.",get:"Download",share:"Share",hero:"Open-source apps, one tap away",search:"Search apps...",all:"All",allOs:"All platforms",fav:"Favorites",sStars:"Most starred",sCount:"Most downloaded (latest release)",sDate:"Newest",sName:"Name",count:"Apps",none:"No results.",back:"← Back",ver:"Version",you:"your device",favAdd:"Add to favorites",favDel:"Remove from favorites",releases:"All releases on GitHub",err:"Could not fetch files now, use the releases page.",empty:"No installers in the latest release, check the releases page.",wait:"Fetching files...",auto:"Auto",warn:"⚠ Added automatically and not reviewed. Check the source before installing.",fail:"Could not load the app list.",dev:"Developer",note:"Files download directly from GitHub. Each app belongs to its authors.",os:["Windows","macOS","Linux","Android"],cats:["Tools","Coding","Media","Security","Productivity","Education","Games"]},
+fr:{neu:"Nouveautés de la semaine",install:"Installer l’application",best:"Télécharger pour votre appareil",allFiles:"Tous les fichiers",pick:"Processeur non détecté, choisissez un fichier dans la liste.",copy:"Copier",copied:"Copié",lic:"Licence",checked:"Vérifiée",report:"Signaler cette application :",mLang:"Langue",mTheme:"Thème",mView:"Navigation",light:"Clair",dark:"Sombre",reels:"Reels",list:"Liste",more:"Plus de détails",readme:"Voir la description complète",noreadme:"Impossible de charger la description.",get:"Télécharger",share:"Partager",hero:"Des applications open source en un clic",search:"Rechercher une application...",all:"Tout",allOs:"Tous les systèmes",fav:"Favoris",sStars:"Les plus étoilées",sCount:"Les plus téléchargées (dernière version)",sDate:"Les plus récentes",sName:"Nom",count:"Applications",none:"Aucun résultat.",back:"← Retour",ver:"Version",you:"votre appareil",favAdd:"Ajouter aux favoris",favDel:"Retirer des favoris",releases:"Toutes les versions sur GitHub",err:"Impossible de récupérer les fichiers, utilisez la page des versions.",empty:"Aucun installateur dans la dernière version, voyez la page des versions.",wait:"Récupération des fichiers...",auto:"Auto",warn:"⚠ Ajoutée automatiquement, non vérifiée. Vérifiez la source avant d'installer.",fail:"Impossible de charger la liste.",dev:"Développeur",note:"Les fichiers viennent directement de GitHub. Chaque application appartient à ses auteurs.",os:["Windows","macOS","Linux","Android"],cats:["Outils","Code","Médias","Sécurité","Productivité","Éducation","Jeux"]}};
 const STAR='<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-2.9-5.4 2.9 1.1-6-4.5-4.2 6.1-.8z"/></svg>',SHARE='<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.2 10.8 7.6-4.6M8.2 13.2l7.6 4.6"/></svg>',CODE='<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>';
 const FULL=STAR.replace('class="ico"','class="ico full"');
 const OSK=["windows","mac","linux","android"];
@@ -170,6 +183,34 @@ function device(){
   if(/Linux/i.test(u))return "linux";
   return "";
 }
+let arch="";
+if(navigator.userAgentData)navigator.userAgentData.getHighEntropyValues(["architecture","bitness"]).then(v=>{
+  if(v.architecture==="arm")arch=v.bitness==="32"?"arm32":"arm64";else if(v.architecture==="x86")arch=v.bitness==="32"?"x86":"x64";
+  if(onPage)render()}).catch(()=>{});
+function archOf(name){
+  const n=name.toLowerCase();
+  if(/universal|noarch/.test(n))return "any";
+  if(/arm64|aarch64|armv8/.test(n))return "arm64";
+  if(/armeabi|armv7|armhf|arm32/.test(n))return "arm32";
+  if(/x86[-_]64|x64|amd64|win64/.test(n))return "x64";
+  if(/x86|i[36]86|ia32|win32/.test(n))return "x86";
+  return "";
+}
+// يختار ملفاً واحداً فقط عندما يكون الاختيار واضحاً
+function best(files){
+  const os=device();
+  let f=files.filter(x=>platformOf(x.name)===os&&!/debug|symbols|pdb|source/i.test(x.name));
+  if(!f.length)return null;
+  const want=arch||(os==="android"?"arm64":os==="mac"?"":/aarch64|arm64/i.test(navigator.userAgent)?"arm64":"x64");
+  if(want)f=f.filter(x=>["","any",want].includes(archOf(x.name)));
+  else if(new Set(f.map(x=>archOf(x.name)).filter(v=>v==="arm64"||v==="x64")).size>1)return null;
+  const ext={windows:[/(setup|installer).*\.exe$/i,/\.exe$/i,/\.msi$/i,/\.msix/i],android:[/\.apk$/i],mac:[/\.dmg$/i,/\.pkg$/i],linux:[/\.appimage$/i,/\.flatpak$/i,/\.deb$/i]}[os]||[];
+  const score=x=>{const i=ext.findIndex(r=>r.test(x.name));return (i<0?20:i*3)+(archOf(x.name)===want?0:archOf(x.name)==="any"?1:2)+(/portable|nightly|beta/i.test(x.name)?5:0)};
+  return f.sort((a,b)=>score(a)-score(b)||a.name.length-b.name.length)[0]||null;
+}
+const week=()=>new Date(Date.now()-7*864e5).toISOString().slice(0,10);
+const isNew=a=>String(a.date||"").slice(0,10)>=week()||String(a.added||"")>=week();
+const badges=a=>a.reviewed?`<span class="badge">✓ ${t.checked}</span>`:a.auto?`<span class="tag">${t.auto}</span>`:"";
 const platforms=a=>{
   const found=a.assets?[...new Set(a.assets.map(x=>platformOf(x.name)).filter(Boolean))]:a.platforms||[];
   return Object.keys(OS).filter(k=>found.includes(k));
@@ -190,18 +231,18 @@ function chips(el,items,current,set){
 }
 function list(){
   chips($("os"),[["",t.allOs],...Object.entries(OS)],os,v=>os=v);
-  chips($("cats"),[["",t.all],["fav",t.fav],...[...new Set(apps.map(a=>a.cat))].map(c=>[c,catName(c)])],cat,v=>cat=v);
+  chips($("cats"),[["",t.all],["fav",t.fav],["new",t.neu],...[...new Set(apps.map(a=>a.cat))].map(c=>[c,catName(c)])],cat,v=>cat=v);
   const q=$("q").value.trim().toLowerCase(),s=$("sort").value;
   const out=apps.filter(a=>(!os||platforms(a).includes(os))
-    &&(!cat||(cat==="fav"?favs.includes(a.repo):a.cat===cat))
+    &&(!cat||(cat==="fav"?favs.includes(a.repo):cat==="new"?isNew(a):a.cat===cat))
     &&(a.name+a.desc+(a.en||"")+(a.fr||"")+a.repo).toLowerCase().includes(q));
   out.sort((a,b)=>s==="name"?a.name.localeCompare(b.name):s==="date"?String(b.date||"").localeCompare(String(a.date||"")):s==="count"?total(b)-total(a):(b.stars||0)-(a.stars||0));
   if(view==="list"){
-    $("view").innerHTML=out.length?`<div class="grid">${out.map(a=>`<a class="card" data-repo="${esc(a.repo)}" href="#${esc(a.repo)}">${icon(a)}<div><b>${esc(a.name)}</b><div class="mute" dir="auto">${esc(about(a))}</div>${tags(a)}${a.auto?`<span class="tag">${t.auto}</span>`:""}</div></a>`).join("")}</div>`:`<p class="mute note">${t.none}</p>`;
+    $("view").innerHTML=out.length?`<div class="grid">${out.map(a=>`<a class="card" data-repo="${esc(a.repo)}" href="#${esc(a.repo)}">${icon(a)}<div><b>${esc(a.name)}</b><div class="mute" dir="auto">${esc(about(a))}</div>${tags(a)}${badges(a)}</div></a>`).join("")}</div>`:`<p class="mute note">${t.none}</p>`;
     return;
   }
   $("view").innerHTML=out.length?out.map(a=>`<section class="slide" data-repo="${esc(a.repo)}">
-    <div class="stage">${icon(a)}<h2 dir="auto">${esc(a.name)}</h2><p class="mute clamp" dir="auto">${esc(about(a))}</p><div>${tags(a)}${a.auto?`<span class="tag">${t.auto}</span>`:""}</div>
+    <div class="stage">${icon(a)}<h2 dir="auto">${esc(a.name)}</h2><p class="mute clamp" dir="auto">${esc(about(a))}</p><div>${tags(a)}${badges(a)}</div>
       <a class="btn" href="#${esc(a.repo)}">⬇ ${t.get}</a><a class="more" href="#${esc(a.repo)}">${t.more}</a></div>
     <div class="rail">
       <button type="button" data-fav class="${favs.includes(a.repo)?"on":""}" aria-label="${t.fav}">${favs.includes(a.repo)?FULL:STAR}</button>
@@ -222,7 +263,7 @@ async function live(a){
     if(!r.ok)throw 0;
     const j=await r.json();
     a.version=j.tag_name;a.date=j.published_at;
-    a.assets=j.assets.map(x=>({name:x.name,size:x.size,count:x.download_count,url:x.browser_download_url}));
+    a.assets=j.assets.map(x=>({name:x.name,size:x.size,count:x.download_count,url:x.browser_download_url,sha256:(x.digest||"").startsWith("sha256:")?x.digest.slice(7):""}));
   }catch(e){a.error=true}
   a.loading=false;
   if(location.hash==="#"+a.repo)page(a);
@@ -233,17 +274,24 @@ function page(a){
   const order=Object.keys(OS).sort((x,y)=>(y===mine)-(x===mine));
   let body=order.map(p=>{
     const f=files.filter(x=>platformOf(x.name)===p);
-    return f.length?`<h3>${OS[p]}${p===mine?` (${t.you})`:""}</h3>`+f.map(x=>`<a class="dl" href="${esc(x.url)}" rel="noopener"><span>${esc(x.name)}</span><span class="mute">⬇ ${size(x.size)}</span></a>`).join(""):"";
+    return f.length?`<h3>${OS[p]}${p===mine?` (${t.you})`:""}</h3>`+f.map(x=>`<div class="file"><a class="dl" href="${esc(x.url)}" rel="noopener"><span>${esc(x.name)}</span><span class="mute">⬇ ${size(x.size)}</span></a>${x.sha256?`<div class="sha">SHA-256<code>${esc(x.sha256)}</code><button type="button" data-sha="${esc(x.sha256)}">${t.copy}</button></div>`:""}</div>`).join(""):"";
   }).join("");
+  const top=best(files);
+  const quick=top?`<a class="btn" id="quick" href="${esc(top.url)}" rel="noopener">⬇ ${t.best} · ${size(top.size)}</a><p class="mute" dir="ltr" style="text-align:center">${esc(top.name)}</p>`
+    :files.some(x=>platformOf(x.name)===mine)?`<p class="mute">${t.pick}</p>`:"";
+  if(body)body=quick+`<h2>${t.allFiles}</h2>`+body;
   if(!body)body=`<p class="mute">${a.error?t.err:a.assets?t.empty:t.wait}</p>`;
   $("view").innerHTML=`<p><a href="#">${t.back}</a></p>
   <div class="head">${icon(a)}<div><h2>${esc(a.name)}</h2><div class="mute" dir="ltr">${esc(a.repo)}</div></div></div>
-  <p dir="auto">${esc(about(a))}</p>${tags(a)}${a.auto?'<p class="mute">${t.warn}</p>':""}
-  <p class="mute">${a.version?t.ver+": "+esc(a.version):""} ${a.date?" · "+esc(a.date.slice(0,10)):""} ${a.stars?" · ★ "+a.stars.toLocaleString("en"):""}</p>
+  <p dir="auto">${esc(about(a))}</p>${tags(a)}${a.reviewed?`<span class="badge">✓ ${t.checked}</span>`:a.auto?`<p class="mute">${t.warn}</p>`:""}
+  <p class="mute">${a.version?t.ver+": "+esc(a.version):""} ${a.date?" · "+esc(a.date.slice(0,10)):""} ${a.stars?" · ★ "+a.stars.toLocaleString("en"):""}${a.license&&a.license!=="NOASSERTION"?" · "+t.lic+": "+esc(a.license):""}</p>
   <button class="btn ghost" id="fav">${favs.includes(a.repo)?FULL+" "+t.favDel:STAR+" "+t.favAdd}</button>
   ${body}
   <button type="button" class="btn ghost" id="readme">${t.readme}</button>
-  <a class="btn ghost" href="https://github.com/${esc(a.repo)}/releases" rel="noopener">${t.releases}</a>`;
+  <a class="btn ghost" href="https://github.com/${esc(a.repo)}/releases" rel="noopener">${t.releases}</a>
+  <div class="report">${t.report}
+    <a href="https://github.com/r-c-a-16/git-store/issues/new?title=${encodeURIComponent("Report: "+a.repo)}" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://t.me/r_c_a16?text=${encodeURIComponent("Report: "+a.repo)}" target="_blank" rel="noopener">Telegram</a></div>`;
   $("readme").onclick=()=>readme(a);
   $("fav").onclick=()=>{toggleFav(a.repo);page(a)};
 }
@@ -296,6 +344,8 @@ function render(){
 }
 $("view").onclick=async e=>{
   const b=e.target.closest("button[data-fav],button[data-share]");
+  const c=e.target.closest("button[data-sha]");
+  if(c){try{await navigator.clipboard.writeText(c.dataset.sha);c.textContent=t.copied}catch(x){}return}
   if(!b)return;
   const repo=b.closest(".slide").dataset.repo;
   if(b.hasAttribute("data-fav")){toggleFav(repo);const on=favs.includes(repo);b.classList.toggle("on",on);b.innerHTML=on?FULL:STAR;return}
@@ -319,6 +369,10 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape")menu(false)});
 document.querySelectorAll("[data-theme-set]").forEach(b=>b.onclick=()=>{theme=b.dataset.themeSet;save();apply();const f=document.querySelector(".readme");if(f){f.remove();$("readme").hidden=false}});
 document.querySelectorAll("[data-view]").forEach(b=>b.onclick=()=>{view=b.dataset.view;save();apply();render();restore()});
 apply();
+let installer;
+addEventListener("beforeinstallprompt",e=>{e.preventDefault();installer=e;$("install").hidden=false});
+$("install").onclick=async()=>{if(!installer)return;installer.prompt();await installer.userChoice;installer=null;$("install").hidden=true};
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
 $("q").oninput=list;
 $("sort").onchange=()=>{store("gs-filter",JSON.stringify([os,cat,$("sort").value]));store("gs-last","");list()};
 onhashchange=render;

@@ -70,7 +70,8 @@ def main():
                 state["skipped"].append(key)
                 continue
             found.append({"repo": repo["full_name"], "name": repo["name"], "cat": cat,
-                          "desc": repo["description"] or "", "platforms": platforms, "auto": True})
+                          "desc": repo["description"] or "", "platforms": platforms, "auto": True,
+                          "added": time.strftime("%Y-%m-%d", time.gmtime())})
             print("NEW", repo["full_name"], cat, platforms)
 
     state["run"] += 1

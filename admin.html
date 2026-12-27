@@ -79,7 +79,10 @@ function draw(){
     label.textContent=`${a.name} — ${a.cat}${a.auto?" (آلي)":""}`;
     b.textContent="حذف";
     b.onclick=()=>confirm("حذف "+a.name+"؟")&&act(()=>remove(a.repo),"تم الحذف");
-    row.append(label,b);$("list").append(row);
+    const v=document.createElement("button");
+    v.textContent=a.reviewed?"✓ مراجَع":"راجعته";
+    v.onclick=()=>act(()=>review(a.repo),"تم حفظ حالة المراجعة");
+    row.append(label,v,b);$("list").append(row);
   }
 }
 async function remove(name){
@@ -89,6 +92,12 @@ async function remove(name){
     const before=data[f].list.length;
     data[f].list=data[f].list.filter(a=>a.repo!==name);
     if(data[f].list.length!==before)await write(f,"Remove "+name);
+  }
+}
+async function review(name){
+  for(const f of ["apps.json","found.json"]){
+    const item=data[f].list.find(x=>x.repo===name);
+    if(item){item.reviewed=!item.reviewed;await write(f,(item.reviewed?"Review ":"Unreview ")+name)}
   }
 }
 async function add(){

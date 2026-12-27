@@ -20,8 +20,10 @@ for app in apps:
         rel = api("repos/" + app["repo"] + "/releases/latest")
         app.update(stars=repo["stargazers_count"], version=rel["tag_name"],
                    date=rel["published_at"],
+                   license=(repo.get("license") or {}).get("spdx_id"),
                    assets=[{"name": a["name"], "size": a["size"], "count": a["download_count"],
-                            "url": a["browser_download_url"]} for a in rel["assets"]])
+                            "url": a["browser_download_url"],
+                            "sha256": a["digest"][7:] if (a.get("digest") or "").startswith("sha256:") else ""} for a in rel["assets"]])
         ok += 1
         print("OK  ", app["repo"], app["version"], len(app["assets"]))
     except Exception as e:

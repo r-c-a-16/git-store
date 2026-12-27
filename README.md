@@ -28,6 +28,13 @@ A clean, simple app store for software published on GitHub.
 </tr>
 </table>
 
+## Also included
+
+- One-tap download that picks the right file for your device when it can
+- SHA-256 checksums and license information for release files
+- New this week section, report button and reviewed badges
+- Installable on your phone as an app
+
 ## How it works
 
 | Step | What you do |
