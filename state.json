@@ -1,5 +1,5 @@
 {
- "run": 1,
+ "run": 2,
  "skipped": [
   "affaan-m/ecc",
   "remotion-dev/remotion",
@@ -29,6 +29,26 @@
   "mpv-player/mpv",
   "passbolt/passbolt_api",
   "files-community/files",
-  "krahets/hello-algo"
+  "krahets/hello-algo",
+  "awesome-selfhosted/awesome-selfhosted",
+  "bolshchikov/js-must-watch",
+  "flame-engine/flame",
+  "usememos/memos",
+  "nahamsec/resources-for-beginner-bug-bounty-hunters",
+  "rwv/chinese-dos-games",
+  "nextcloud/server",
+  "gathin23/cleanyourtv",
+  "sonic-pi-net/sonic-pi",
+  "cloudreve/cloudreve",
+  "raphire/win11debloat",
+  "lfnovo/open-notebook",
+  "xiaoyang111222/cn-math-taxonomy",
+  "egametang/et",
+  "haiwen/seafile",
+  "iggredible/learn-vim",
+  "alchaincyf/zhangxuefeng-skill",
+  "schlagmichdoch/pairdrop",
+  "searxng/searxng",
+  "foambubble/foam"
  ]
 }

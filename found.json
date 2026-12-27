@@ -117,5 +117,233 @@
    "mac"
   ],
   "auto": true
+ },
+ {
+  "repo": "9001/copyparty",
+  "name": "copyparty",
+  "cat": "أدوات",
+  "desc": "Portable file server with accelerated resumable uploads, dedup, WebDAV, SFTP, FTP, TFTP, zeroconf, media indexer, thumbnails++ all in one file",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "lapce/lapce",
+  "name": "lapce",
+  "cat": "برمجة",
+  "desc": "Lightning-fast and Powerful Code Editor written in Rust",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "lyswhut/lx-music-desktop",
+  "name": "lx-music-desktop",
+  "cat": "وسائط",
+  "desc": "一个基于 Electron 的音乐软件",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "AppFlowy-IO/AppFlowy",
+  "name": "AppFlowy",
+  "cat": "إنتاجية",
+  "desc": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
+  "platforms": [
+   "android",
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "schollz/croc",
+  "name": "croc",
+  "cat": "أدوات",
+  "desc": "Easily and securely send things from one computer to another :crocodile: :package:",
+  "platforms": [
+   "linux"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "CodeEditApp/CodeEdit",
+  "name": "CodeEdit",
+  "cat": "برمجة",
+  "desc": "📝 CodeEdit App for macOS – Elevate your code editing experience. Open source, free forever.",
+  "platforms": [
+   "mac"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "team-spotube/spotube",
+  "name": "spotube",
+  "cat": "وسائط",
+  "desc": "🎧 Open source music streaming app! Available for both desktop & mobile!",
+  "platforms": [
+   "android",
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "caddyserver/caddy",
+  "name": "caddy",
+  "cat": "أمان",
+  "desc": "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS",
+  "platforms": [
+   "linux"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "JetBrains/intellij-community",
+  "name": "intellij-community",
+  "cat": "برمجة",
+  "desc": "IntelliJ IDEA & IntelliJ Platform",
+  "platforms": [
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "pear-devs/pear-desktop",
+  "name": "pear-desktop",
+  "cat": "وسائط",
+  "desc": "Pear 🍐 is extension for music player",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "siyuan-note/siyuan",
+  "name": "siyuan",
+  "cat": "إنتاجية",
+  "desc": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作",
+  "platforms": [
+   "android",
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "diasurgical/DevilutionX",
+  "name": "DevilutionX",
+  "cat": "ألعاب",
+  "desc": "Diablo build for modern operating systems",
+  "platforms": [
+   "android",
+   "linux",
+   "mac"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "l0ng-ai/openidea",
+  "name": "openidea",
+  "cat": "برمجة",
+  "desc": "Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "qier222/YesPlayMusic",
+  "name": "YesPlayMusic",
+  "cat": "وسائط",
+  "desc": "All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — with plugin support.",
+  "platforms": [
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "maotoumao/MusicFree",
+  "name": "MusicFree",
+  "cat": "وسائط",
+  "desc": "插件化、定制化、无广告的免费音乐播放器",
+  "platforms": [
+   "android"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "tinyhumansai/openhuman",
+  "name": "openhuman",
+  "cat": "أمان",
+  "desc": "The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "TriliumNext/Trilium",
+  "name": "Trilium",
+  "cat": "إنتاجية",
+  "desc": "Build your personal knowledge base with Trilium Notes",
+  "platforms": [
+   "android",
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "IridiumIO/CompactGUI",
+  "name": "CompactGUI",
+  "cat": "ألعاب",
+  "desc": "Reduce the space taken up by games and programs on disk by using native Windows APIs",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "crynta/terax-ai",
+  "name": "terax-ai",
+  "cat": "برمجة",
+  "desc": "Lightweight (15MB) terminal-first agentic development environment ",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "lyswhut/lx-music-mobile",
+  "name": "lx-music-mobile",
+  "cat": "وسائط",
+  "desc": "一个基于 React native 开发的音乐软件",
+  "platforms": [
+   "android"
+  ],
+  "auto": true
  }
 ]
