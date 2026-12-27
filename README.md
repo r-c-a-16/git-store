@@ -33,7 +33,7 @@ A clean, simple app store for software published on GitHub.
 | Step | What you do |
 |:---:|---|
 | **1** | Open the [store](https://r-c-a-16.github.io/git-store/) on your phone or computer |
-| **2** | Search, or filter by platform and category |
+| **2** | Swipe up to browse apps one by one, or search and filter |
 | **3** | Open an app to see its version and available files. Files for your device are listed first |
 | **4** | Tap a file and it downloads directly from GitHub |
 
