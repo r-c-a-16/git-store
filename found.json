@@ -1963,5 +1963,101 @@
   ],
   "auto": true,
   "added": "2026-12-27"
+ },
+ {
+  "repo": "gyroflow/gyroflow",
+  "name": "gyroflow",
+  "cat": "وسائط",
+  "desc": "Video stabilization using gyroscope data",
+  "platforms": [
+   "android",
+   "linux",
+   "mac"
+  ],
+  "auto": true,
+  "added": "2026-12-27"
+ },
+ {
+  "repo": "lxgr-linux/pokete",
+  "name": "pokete",
+  "cat": "ألعاب",
+  "desc": "A terminal based Pokemon like game",
+  "platforms": [
+   "linux"
+  ],
+  "auto": true,
+  "added": "2026-12-27"
+ },
+ {
+  "repo": "wavetermdev/waveterm",
+  "name": "waveterm",
+  "cat": "برمجة",
+  "desc": "An open-source, AI-integrated, cross-platform terminal for seamless workflows",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-27"
+ },
+ {
+  "repo": "JerryZLiu/Dayflow",
+  "name": "Dayflow",
+  "cat": "إنتاجية",
+  "desc": "The automatic work journal/time tracker. Privately turns your screen into a timeline of what you actually accomplished. Open-source and local-first.",
+  "platforms": [
+   "mac"
+  ],
+  "auto": true,
+  "added": "2026-12-27"
+ },
+ {
+  "repo": "mediago-dev/mediago",
+  "name": "mediago",
+  "cat": "وسائط",
+  "desc": "Cross-platform video downloader — sniff and grab m3u8/HLS streams, Bilibili, YouTube and more. Desktop + Docker + 🦞.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-27"
+ },
+ {
+  "repo": "fif7y/dimble",
+  "name": "dimble",
+  "cat": "أدوات",
+  "desc": "A calm menu bar for your Mac. Hides the icons you don't need until you do.",
+  "platforms": [
+   "mac"
+  ],
+  "auto": true,
+  "added": "2026-12-27"
+ },
+ {
+  "repo": "lookup-foundation/RevitLookup",
+  "name": "RevitLookup",
+  "cat": "أدوات",
+  "desc": "Interactive Revit database exploration tool",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-27"
+ },
+ {
+  "repo": "lidge-jun/opencodex",
+  "name": "opencodex",
+  "cat": "برمجة",
+  "desc": "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-27"
  }
 ]
