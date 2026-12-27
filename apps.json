@@ -11,7 +11,8 @@
    "android"
   ],
   "en": "Send files between your devices over the local network, no internet",
-  "fr": "Envoyez des fichiers entre vos appareils sur le réseau local, sans internet"
+  "fr": "Envoyez des fichiers entre vos appareils sur le réseau local, sans internet",
+  "reviewed": true
  },
  {
   "repo": "rustdesk/rustdesk",
