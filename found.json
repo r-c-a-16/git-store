@@ -933,5 +933,117 @@
    "windows"
   ],
   "auto": true
+ },
+ {
+  "repo": "logisim-evolution/logisim-evolution",
+  "name": "logisim-evolution",
+  "cat": "تعليم",
+  "desc": "Digital logic design tool and simulator",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "OrchestratorInc/agent-orchestrator",
+  "name": "agent-orchestrator",
+  "cat": "برمجة",
+  "desc": "Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps.  Supports Claude Code, Codex & 35+ coding agents.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "4gray/iptvnator",
+  "name": "iptvnator",
+  "cat": "وسائط",
+  "desc": ":tv: Cross-platform IPTV player application with multiple features, such as support of m3u and m3u8 playlists, favorites, TV guide, TV archive/catchup and more.",
+  "platforms": [
+   "android",
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "tasks/tasks",
+  "name": "tasks",
+  "cat": "إنتاجية",
+  "desc": "Bringing Astrid Tasks back from the dead",
+  "platforms": [
+   "android",
+   "linux",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "valentderah/totk-pc-recomp",
+  "name": "totk-pc-recomp",
+  "cat": "ألعاب",
+  "desc": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
+  "platforms": [
+   "linux"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "appsfolder/livebridge",
+  "name": "livebridge",
+  "cat": "أدوات",
+  "desc": "Level up your dynamic pill/island on Android",
+  "platforms": [
+   "android"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "Splode/pomotroid",
+  "name": "pomotroid",
+  "cat": "إنتاجية",
+  "desc": ":tomato: Simple and visually-pleasing Pomodoro timer",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "GoogleContainerTools/skaffold",
+  "name": "skaffold",
+  "cat": "برمجة",
+  "desc": "Easy and Repeatable Kubernetes Development",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "RICHQAQ/PasteMD",
+  "name": "PasteMD",
+  "cat": "إنتاجية",
+  "desc": "一键将 Markdown 和网页 AI 对话（ChatGPT/DeepSeek等）完美粘贴到 Word、WPS 和 Excel 的效率工具 | One-click paste Markdown and AI responses (ChatGPT/DeepSeek) into Word, WPS, and Excel perfectly.",
+  "platforms": [
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "gsantner/markor",
+  "name": "markor",
+  "cat": "تعليم",
+  "desc": "Text editor - Notes, ToDo & Filemanager (for Android) - Markdown, todo.txt, plaintext, math, ..",
+  "platforms": [
+   "android"
+  ],
+  "auto": true
  }
 ]
