@@ -1,5 +1,5 @@
 {
- "run": 11,
+ "run": 12,
  "skipped": [
   "affaan-m/ecc",
   "remotion-dev/remotion",
@@ -298,6 +298,34 @@
   "ossrs/srs",
   "hacker0x01/hacker101",
   "keepassxreboot/keepassxc-browser",
-  "plotly/dash"
+  "plotly/dash",
+  "sigoden/dufs",
+  "the-vibe-company/quivr",
+  "agricidaniel/claude-obsidian",
+  "hneemann/digital",
+  "0xfa11/multiplayernetworkingresources",
+  "sharedropio/sharedrop",
+  "adguardteam/adguardhome",
+  "ivmm/student-resources",
+  "openttd/openttd",
+  "owncloud/core",
+  "prasathmani/tinyfilemanager",
+  "koel/koel",
+  "lissy93/web-check",
+  "mikesprague/udacity-nanodegrees",
+  "timvisee/ffsend",
+  "securingsincity/react-ace",
+  "stevenblack/hosts",
+  "laverna/laverna",
+  "brycewang-stanford/auto-empirical-research-skills",
+  "a-b-street/abstreet",
+  "ekzhang/rustpad",
+  "ente/ente",
+  "glushchenko/fsnotes",
+  "petoicamp/opencat-quadruped-robot",
+  "citybound/citybound",
+  "kalcaddle/kodexplorer",
+  "surmon-china/vue-codemirror",
+  "plausible/analytics"
  ]
 }

@@ -1580,5 +1580,146 @@
    "windows"
   ],
   "auto": true
+ },
+ {
+  "repo": "Acode-Foundation/Acode",
+  "name": "Acode",
+  "cat": "برمجة",
+  "desc": "Acode - powerful text/code editor for android/ios",
+  "platforms": [
+   "android"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "nukeop/nuclear",
+  "name": "nuclear",
+  "cat": "وسائط",
+  "desc": "Streaming music player that finds free music for you",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "lite-xl/lite-xl",
+  "name": "lite-xl",
+  "cat": "برمجة",
+  "desc": "A lightweight text editor written in Lua",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "algerkong/AlgerMusicPlayer",
+  "name": "AlgerMusicPlayer",
+  "cat": "وسائط",
+  "desc": "一个第三方音乐播放器、本地服务、桌面歌词、音乐下载、远程控制",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "codexu/note-gen",
+  "name": "note-gen",
+  "cat": "إنتاجية",
+  "desc": "Capture first. Organize later. A local-first Markdown app that turns scattered records into clear notes with AI.",
+  "platforms": [
+   "android",
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "vnotex/vnote",
+  "name": "vnote",
+  "cat": "إنتاجية",
+  "desc": "A pleasant note-taking platform with native speed, majoring in Markdown, MindMap, AsciiDoc, Typst, rich text, and plain text.",
+  "platforms": [
+   "linux",
+   "mac"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "ComicSparks/pikapika",
+  "name": "pikapika",
+  "cat": "ألعاب",
+  "desc": "bika 哔咔 全平台客户端。A comic browser，support Android / iOS / MacOS / Windows / Linux.",
+  "platforms": [
+   "android",
+   "linux",
+   "mac"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "MetrolistGroup/Metrolist",
+  "name": "Metrolist",
+  "cat": "وسائط",
+  "desc": "Material Design YouTube Music client for Android, iOS and desktop",
+  "platforms": [
+   "android",
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "onionshare/onionshare",
+  "name": "onionshare",
+  "cat": "أدوات",
+  "desc": "Securely and anonymously share files, host websites, and chat with friends using the Tor network",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "chthollyphile/folia-major",
+  "name": "folia-major",
+  "cat": "وسائط",
+  "desc": "专注于绚丽的歌词动画效果的本地音乐/navidrome/第三方多平台在线音乐播放器 A multi-platform music player for local files, Navidrome, and online streaming services, featuring stunning animated lyrics.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "crmne/spotifast",
+  "name": "spotifast",
+  "cat": "وسائط",
+  "desc": "Spotify, native and fast. One lightweight Rust app for your whole library, local playback, and Spotify Connect on Linux, macOS, and Windows.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true
+ },
+ {
+  "repo": "plainhub/plain-app",
+  "name": "plain-app",
+  "cat": "إنتاجية",
+  "desc": "🔥 PlainApp is an open-source app that lets you securely manage your phone from a web browser. Access files, media, contacts, SMS, calls, and more through a simple, easy-to-use interface on your desktop.",
+  "platforms": [
+   "android"
+  ],
+  "auto": true
  }
 ]
