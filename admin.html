@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src https://api.github.com">
+<title>لوحة تحكم Git Store</title>
+<style>
+*{box-sizing:border-box}
+body{background:#0d1117;color:#e6edf3;font-family:system-ui,Tahoma,sans-serif;max-width:700px;margin:auto;padding:16px}
+input,select,button{width:100%;padding:11px;margin-top:8px;border-radius:10px;border:1px solid #2d333b;background:#161b22;color:#e6edf3;font:inherit}
+button{background:#2ea043;border:0;font-weight:700;cursor:pointer}
+.row{display:flex;gap:10px;align-items:center;justify-content:space-between;border-bottom:1px solid #2d333b;padding:8px 0}
+.row span{min-width:0;overflow-wrap:anywhere}
+.row button{width:auto;background:#b62324;margin:0}
+#msg{color:#d29922;white-space:pre-wrap}
+</style>
+</head>
+<body>
+<h2>لوحة تحكم Git Store</h2>
+<div id="login">
+  <input id="repo" placeholder="اسم المستودع: user/git-store" dir="ltr">
+  <input id="token" type="password" placeholder="التوكن (لا يُحفظ)" dir="ltr" autocomplete="off">
+  <button id="enter">دخول</button>
+</div>
+<p id="msg"></p>
+<div id="panel" hidden>
+  <h3>إضافة تطبيق</h3>
+  <input id="new" placeholder="رابط المشروع أو owner/repo" dir="ltr">
+  <input id="desc" placeholder="وصف قصير">
+  <select id="cat"></select>
+  <button id="add">إضافة</button>
+  <button id="run">تشغيل البحث والتحديث الآن</button>
+  <h3 id="count"></h3>
+  <input id="q" type="search" placeholder="بحث...">
+  <div id="list"></div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const CATS=["أدوات","برمجة","وسائط","أمان","إنتاجية","تعليم","ألعاب"];
+let repo="",token="",data={},busy=false;
+CATS.forEach(c=>$("cat").add(new Option(c,c)));
+const say=t=>$("msg").textContent=t;
+
+async function gh(path,method="GET",body){
+  const r=await fetch("https://api.github.com/"+path,{method,cache:"no-store",
+    headers:{Authorization:"Bearer "+token,Accept:"application/vnd.github+json"},
+    body:body?JSON.stringify(body):undefined});
+  if(!r.ok){const e=new Error("خطأ من GitHub: "+r.status);e.status=r.status;throw e}
+  return r.status===204?null:r.json();
+}
+async function read(name){
+  try{
+    const f=await gh(`repos/${repo}/contents/${name}`);
+    const bytes=Uint8Array.from(atob(f.content.replace(/\n/g,"")),c=>c.charCodeAt(0));
+    return {sha:f.sha,list:JSON.parse(new TextDecoder().decode(bytes))};
+  }catch(e){if(e.status===404)return {list:[]};throw e}
+}
+async function write(name,msg){
+  const bytes=new TextEncoder().encode(JSON.stringify(data[name].list,null,1));
+  let s="";bytes.forEach(b=>s+=String.fromCharCode(b));
+  const r=await gh(`repos/${repo}/contents/${name}`,"PUT",{message:msg,content:btoa(s),sha:data[name].sha});
+  data[name].sha=r.content.sha;
+}
+async function load(){
+  for(const n of ["apps.json","found.json","blocked.json"])data[n]=await read(n);
+  draw();
+}
+const all=()=>[...data["apps.json"].list,...data["found.json"].list];
+function draw(){
+  const q=$("q").value.toLowerCase();
+  $("count").textContent=`كل التطبيقات: ${all().length} (يدوية ${data["apps.json"].list.length}، آلية ${data["found.json"].list.length})`;
+  $("list").textContent="";
+  for(const a of all().filter(a=>(a.repo+a.name).toLowerCase().includes(q))){
+    const row=document.createElement("div"),label=document.createElement("span"),b=document.createElement("button");
+    row.className="row";
+    label.textContent=`${a.name} — ${a.cat}${a.auto?" (آلي)":""}`;
+    b.textContent="حذف";
+    b.onclick=()=>confirm("حذف "+a.name+"؟")&&act(()=>remove(a.repo),"تم الحذف");
+    row.append(label,b);$("list").append(row);
+  }
+}
+async function remove(name){
+  // الحظر أولاً حتى لا يعيده البحث الآلي
+  if(!data["blocked.json"].list.includes(name)){data["blocked.json"].list.push(name);await write("blocked.json","Block "+name)}
+  for(const f of ["apps.json","found.json"]){
+    const before=data[f].list.length;
+    data[f].list=data[f].list.filter(a=>a.repo!==name);
+    if(data[f].list.length!==before)await write(f,"Remove "+name);
+  }
+}
+async function add(){
+  const name=$("new").value.trim().replace(/^https?:\/\/github\.com\//,"").split("/").slice(0,2).join("/").replace(/\.git$/,"");
+  if(!/^[\w.-]+\/[\w.-]+$/.test(name))throw new Error("اكتب owner/repo");
+  const info=await gh("repos/"+name);
+  const key=info.full_name.toLowerCase();
+  if(all().some(a=>a.repo.toLowerCase()===key))throw new Error("التطبيق موجود");
+  if(data["blocked.json"].list.some(r=>r.toLowerCase()===key)){
+    data["blocked.json"].list=data["blocked.json"].list.filter(r=>r.toLowerCase()!==key);
+    await write("blocked.json","Unblock "+name);
+  }
+  data["apps.json"].list.push({repo:info.full_name,name:info.name,cat:$("cat").value,desc:$("desc").value.trim()||info.description||"",platforms:[]});
+  await write("apps.json","Add "+info.full_name);
+  $("new").value=$("desc").value="";
+}
+async function act(fn,done){
+  if(busy)return;busy=true;say("انتظر...");
+  try{await fn();say(done);draw()}
+  catch(e){say(e.message);try{await load()}catch(x){}}
+  busy=false;
+}
+$("enter").onclick=async()=>{
+  repo=$("repo").value.trim();token=$("token").value.trim();say("انتظر...");
+  try{await gh("repos/"+repo);await load();$("token").value="";$("login").hidden=true;$("panel").hidden=false;say("")}
+  catch(e){say(e.message)}
+};
+$("q").oninput=draw;
+$("add").onclick=()=>act(add,"تمت الإضافة، ويظهر في الموقع بعد دقائق");
+$("run").onclick=()=>act(()=>gh(`repos/${repo}/actions/workflows/update.yml/dispatches`,"POST",{ref:"main"}),"بدأ التشغيل، تابعه في تبويب Actions");
+</script>
+</body>
+</html>

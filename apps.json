@@ -1,0 +1,220 @@
+[
+ {
+  "repo": "localsend/localsend",
+  "name": "LocalSend",
+  "cat": "أدوات",
+  "desc": "إرسال الملفات بين أجهزتك عبر الشبكة المحلية دون إنترنت",
+  "platforms": [
+   "windows",
+   "mac",
+   "linux",
+   "android"
+  ]
+ },
+ {
+  "repo": "rustdesk/rustdesk",
+  "name": "RustDesk",
+  "cat": "أدوات",
+  "desc": "التحكم بجهاز عن بعد",
+  "platforms": [
+   "windows",
+   "mac",
+   "linux",
+   "android"
+  ]
+ },
+ {
+  "repo": "microsoft/PowerToys",
+  "name": "PowerToys",
+  "cat": "أدوات",
+  "desc": "أدوات إضافية لإنتاجية ويندوز",
+  "platforms": [
+   "windows"
+  ]
+ },
+ {
+  "repo": "ShareX/ShareX",
+  "name": "ShareX",
+  "cat": "أدوات",
+  "desc": "تصوير الشاشة وتسجيلها",
+  "platforms": [
+   "windows"
+  ]
+ },
+ {
+  "repo": "flameshot-org/flameshot",
+  "name": "Flameshot",
+  "cat": "أدوات",
+  "desc": "لقطات شاشة مع أدوات للرسم عليها",
+  "platforms": [
+   "windows",
+   "mac",
+   "linux"
+  ]
+ },
+ {
+  "repo": "balena-io/etcher",
+  "name": "balenaEtcher",
+  "cat": "أدوات",
+  "desc": "حرق ملفات النظام على الفلاش",
+  "platforms": [
+   "windows",
+   "mac",
+   "linux"
+  ]
+ },
+ {
+  "repo": "termux/termux-app",
+  "name": "Termux",
+  "cat": "برمجة",
+  "desc": "طرفية لينكس على أندرويد",
+  "platforms": [
+   "android"
+  ]
+ },
+ {
+  "repo": "notepad-plus-plus/notepad-plus-plus",
+  "name": "Notepad++",
+  "cat": "برمجة",
+  "desc": "محرر نصوص وأكواد خفيف",
+  "platforms": [
+   "windows"
+  ]
+ },
+ {
+  "repo": "obsproject/obs-studio",
+  "name": "OBS Studio",
+  "cat": "وسائط",
+  "desc": "تسجيل الشاشة والبث المباشر",
+  "platforms": [
+   "windows",
+   "mac",
+   "linux"
+  ]
+ },
+ {
+  "repo": "audacity/audacity",
+  "name": "Audacity",
+  "cat": "وسائط",
+  "desc": "تسجيل الصوت وتحريره",
+  "platforms": [
+   "windows",
+   "mac",
+   "linux"
+  ]
+ },
+ {
+  "repo": "HandBrake/HandBrake",
+  "name": "HandBrake",
+  "cat": "وسائط",
+  "desc": "تحويل صيغ الفيديو وضغطه",
+  "platforms": [
+   "windows",
+   "mac",
+   "linux"
+  ]
+ },
+ {
+  "repo": "mifi/lossless-cut",
+  "name": "LosslessCut",
+  "cat": "وسائط",
+  "desc": "قص الفيديو دون فقدان الجودة",
+  "platforms": [
+   "windows",
+   "mac",
+   "linux"
+  ]
+ },
+ {
+  "repo": "upscayl/upscayl",
+  "name": "Upscayl",
+  "cat": "وسائط",
+  "desc": "تكبير الصور وتحسينها بالذكاء الاصطناعي",
+  "platforms": [
+   "windows",
+   "mac",
+   "linux"
+  ]
+ },
+ {
+  "repo": "TeamNewPipe/NewPipe",
+  "name": "NewPipe",
+  "cat": "وسائط",
+  "desc": "مشغل فيديو خفيف مفتوح المصدر",
+  "platforms": [
+   "android"
+  ]
+ },
+ {
+  "repo": "keepassxreboot/keepassxc",
+  "name": "KeePassXC",
+  "cat": "أمان",
+  "desc": "مدير كلمات مرور يعمل دون إنترنت",
+  "platforms": [
+   "windows",
+   "mac",
+   "linux"
+  ]
+ },
+ {
+  "repo": "laurent22/joplin",
+  "name": "Joplin",
+  "cat": "إنتاجية",
+  "desc": "ملاحظات ومهام مع مزامنة",
+  "platforms": [
+   "windows",
+   "mac",
+   "linux"
+  ]
+ },
+ {
+  "repo": "logseq/logseq",
+  "name": "Logseq",
+  "cat": "إنتاجية",
+  "desc": "تنظيم المعرفة والملاحظات المترابطة",
+  "platforms": [
+   "windows",
+   "mac",
+   "linux"
+  ]
+ },
+ {
+  "repo": "ankidroid/Anki-Android",
+  "name": "AnkiDroid",
+  "cat": "تعليم",
+  "desc": "المراجعة بالبطاقات والتكرار المتباعد",
+  "platforms": [
+   "android"
+  ]
+ },
+ {
+  "repo": "streetcomplete/StreetComplete",
+  "name": "StreetComplete",
+  "cat": "تعليم",
+  "desc": "المساهمة في تحسين خريطة OpenStreetMap",
+  "platforms": [
+   "android"
+  ]
+ },
+ {
+  "repo": "ImranR98/Obtainium",
+  "name": "Obtainium",
+  "cat": "أدوات",
+  "desc": "تحديث تطبيقات أندرويد من مصادرها",
+  "platforms": [
+   "android"
+  ]
+ },
+ {
+  "repo": "ppy/osu",
+  "name": "osu!",
+  "cat": "ألعاب",
+  "desc": "لعبة إيقاع مجانية",
+  "platforms": [
+   "windows",
+   "mac",
+   "linux",
+   "android"
+  ]
+ }
+]

@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Git Store</title>
+<style>
+:root{--bg:#0d1117;--card:#161b22;--line:#2d333b;--text:#e6edf3;--mute:#8b949e;--accent:#2ea043;--blue:#58a6ff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:system-ui,"Segoe UI",Tahoma,sans-serif;line-height:1.6}
+main,header{max-width:900px;margin:auto;padding:16px}
+a{color:var(--blue);text-decoration:none}
+h1{font-size:1.5rem;direction:ltr;text-align:right}h1 span{color:var(--accent)}
+input,select{width:100%;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);font:inherit;margin-top:10px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-top:10px}
+button.chip{white-space:nowrap;padding:6px 14px;border-radius:20px;border:1px solid var(--line);background:var(--card);color:var(--text);font:inherit;cursor:pointer}
+button.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.card{display:flex;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;color:var(--text)}
+.card>div{min-width:0}
+img{width:56px;height:56px;border-radius:14px;background:var(--line);flex:none}
+.mute{color:var(--mute);font-size:.85rem}
+.tag{display:inline-block;font-size:.75rem;border:1px solid var(--line);border-radius:8px;padding:0 8px;margin:4px 0 0 4px;color:var(--mute)}
+.head{display:flex;gap:14px;align-items:center;margin-bottom:12px}
+.dl{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin-top:8px;color:var(--text)}
+.dl span:first-child{direction:ltr;overflow-wrap:anywhere;min-width:0}
+.btn{display:block;width:100%;text-align:center;background:var(--accent);color:#fff;border:0;border-radius:12px;padding:12px;font:inherit;font-weight:700;margin-top:12px;cursor:pointer}
+.ghost{background:var(--card);border:1px solid var(--line)}
+h3{margin-top:18px}
+</style>
+</head>
+<body>
+<header>
+  <a href="#"><h1>Git <span>Store</span></h1></a>
+  <div id="controls">
+    <div class="mute" id="count"></div>
+    <input id="q" type="search" placeholder="ابحث عن تطبيق..." aria-label="بحث">
+    <div class="chips" id="os"></div>
+    <div class="chips" id="cats"></div>
+    <select id="sort" aria-label="الترتيب">
+      <option value="stars">الأكثر نجوماً</option>
+      <option value="count">الأكثر تحميلاً (آخر إصدار)</option>
+      <option value="date">الأحدث</option>
+      <option value="name">الاسم</option>
+    </select>
+  </div>
+</header>
+<main id="view"><p class="mute">جار التحميل...</p></main>
+<script>
+const OS={windows:"ويندوز",mac:"ماك",linux:"لينكس",android:"أندرويد"};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let apps=[],os="",cat="",favs=[];
+try{favs=JSON.parse(localStorage.getItem("gs-fav"))||[]}catch(e){}
+
+function platformOf(name){
+  const n=name.toLowerCase();
+  if(/\.(sha\d*|sha\d+sums?|asc|sig|txt|json|ya?ml|blockmap|md5|pem)$/.test(n))return null;
+  if(/\.apk$/.test(n))return "android";
+  if(/\.(dmg|pkg)$/.test(n))return "mac";
+  if(/\.(exe|msi|msix|msixbundle)$/.test(n))return "windows";
+  if(/\.(appimage|deb|rpm|flatpak)$/.test(n))return "linux";
+  if(/\.(zip|7z|tar\.gz|tar\.xz|tgz)$/.test(n)){
+    if(/(^|[-_. ])(mac|macos|osx|darwin)/.test(n))return "mac";
+    if(/(^|[-_. ])(win|windows|win32|win64)/.test(n))return "windows";
+    if(/linux/.test(n))return "linux";
+  }
+  return null;
+}
+function device(){
+  const u=navigator.userAgent;
+  if(/Android/i.test(u))return "android";
+  if(/iPhone|iPad/i.test(u))return "";
+  if(/Windows/i.test(u))return "windows";
+  if(/Mac/i.test(u))return "mac";
+  if(/Linux/i.test(u))return "linux";
+  return "";
+}
+const platforms=a=>{
+  const found=a.assets?[...new Set(a.assets.map(x=>platformOf(x.name)).filter(Boolean))]:a.platforms||[];
+  return Object.keys(OS).filter(k=>found.includes(k));
+};
+const total=a=>(a.assets||[]).reduce((s,x)=>s+x.count,0);
+const size=b=>(b/1048576).toFixed(1)+" MB";
+const icon=a=>`<img src="https://github.com/${esc(a.repo.split("/")[0])}.png?size=112" alt="" loading="lazy">`;
+const tags=a=>platforms(a).map(p=>`<span class="tag">${OS[p]}</span>`).join("");
+
+function chips(el,items,current,set){
+  el.innerHTML="";
+  for(const [val,label] of items){
+    const b=document.createElement("button");
+    b.className="chip"+(val===current?" on":"");b.textContent=label;
+    b.onclick=()=>{set(val);render()};
+    el.append(b);
+  }
+}
+function list(){
+  chips($("os"),[["","كل الأنظمة"],...Object.entries(OS)],os,v=>os=v);
+  chips($("cats"),[["","الكل"],["fav","★ المفضلة"],...[...new Set(apps.map(a=>a.cat))].map(c=>[c,c])],cat,v=>cat=v);
+  $("count").textContent="عدد التطبيقات: "+apps.length;
+  const q=$("q").value.trim().toLowerCase(),s=$("sort").value;
+  const out=apps.filter(a=>(!os||platforms(a).includes(os))
+    &&(!cat||(cat==="fav"?favs.includes(a.repo):a.cat===cat))
+    &&(a.name+a.desc+a.repo).toLowerCase().includes(q));
+  out.sort((a,b)=>s==="name"?a.name.localeCompare(b.name):s==="date"?String(b.date||"").localeCompare(String(a.date||"")):s==="count"?total(b)-total(a):(b.stars||0)-(a.stars||0));
+  $("view").innerHTML=out.length?`<div class="grid">${out.map(a=>`<a class="card" href="#${esc(a.repo)}">${icon(a)}<div><b>${esc(a.name)}</b><div class="mute" dir="auto">${esc(a.desc)}</div>${tags(a)}${a.auto?'<span class="tag">آلي</span>':""}</div></a>`).join("")}</div>`:'<p class="mute">لا توجد نتائج.</p>';
+}
+async function live(a){
+  if(a.assets||a.loading)return;
+  a.loading=true;
+  try{
+    const r=await fetch(`https://api.github.com/repos/${a.repo}/releases/latest`);
+    if(!r.ok)throw 0;
+    const j=await r.json();
+    a.version=j.tag_name;a.date=j.published_at;
+    a.assets=j.assets.map(x=>({name:x.name,size:x.size,count:x.download_count,url:x.browser_download_url}));
+  }catch(e){a.error=true}
+  a.loading=false;
+  if(location.hash==="#"+a.repo)page(a);
+}
+function page(a){
+  const files=(a.assets||[]).filter(x=>platformOf(x.name)&&x.url.startsWith("https://github.com/"));
+  const mine=device();
+  const order=Object.keys(OS).sort((x,y)=>(y===mine)-(x===mine));
+  let body=order.map(p=>{
+    const f=files.filter(x=>platformOf(x.name)===p);
+    return f.length?`<h3>${OS[p]}${p===mine?" (جهازك)":""}</h3>`+f.map(x=>`<a class="dl" href="${esc(x.url)}" rel="noopener"><span>${esc(x.name)}</span><span class="mute">⬇ ${size(x.size)}</span></a>`).join(""):"";
+  }).join("");
+  if(!body)body=`<p class="mute">${a.error?"تعذر جلب الملفات الآن، استعمل صفحة الإصدارات.":a.assets?"لا توجد ملفات تثبيت في آخر إصدار، راجع صفحة الإصدارات.":"جار جلب الملفات..."}</p>`;
+  $("view").innerHTML=`<p><a href="#">→ رجوع</a></p>
+  <div class="head">${icon(a)}<div><h2>${esc(a.name)}</h2><div class="mute" dir="ltr">${esc(a.repo)}</div></div></div>
+  <p dir="auto">${esc(a.desc)}</p>${tags(a)}${a.auto?'<p class="mute">⚠ أضيف آلياً ولم تتم مراجعته. تأكد من المصدر قبل التثبيت.</p>':""}
+  <p class="mute">${a.version?"الإصدار: "+esc(a.version):""} ${a.date?" · "+esc(a.date.slice(0,10)):""} ${a.stars?" · ★ "+a.stars.toLocaleString("en"):""}</p>
+  <button class="btn ghost" id="fav">${favs.includes(a.repo)?"★ إزالة من المفضلة":"☆ أضف إلى المفضلة"}</button>
+  ${body}
+  <a class="btn ghost" href="https://github.com/${esc(a.repo)}/releases" rel="noopener">كل الإصدارات في GitHub</a>`;
+  $("fav").onclick=()=>{
+    favs=favs.includes(a.repo)?favs.filter(r=>r!==a.repo):[...favs,a.repo];
+    try{localStorage.setItem("gs-fav",JSON.stringify(favs))}catch(e){}
+    page(a);
+  };
+}
+function render(){
+  const a=apps.find(x=>"#"+x.repo===location.hash);
+  $("controls").hidden=!!a;
+  if(a){page(a);live(a)}else list();
+}
+async function load(file){
+  const r=await fetch(file);
+  if(!r.ok)throw 0;
+  return r.json();
+}
+$("q").oninput=list;
+$("sort").onchange=list;
+onhashchange=()=>{render();scrollTo(0,0)};
+load("data.json").catch(()=>load("apps.json")).then(d=>{apps=d;render()})
+  .catch(()=>$("view").innerHTML='<p class="mute">تعذر تحميل قائمة التطبيقات.</p>');
+</script>
+</body>
+</html>
