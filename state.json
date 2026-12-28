@@ -1,5 +1,5 @@
 {
- "run": 30,
+ "run": 31,
  "skipped": [
   "affaan-m/ecc",
   "remotion-dev/remotion",
@@ -647,6 +647,33 @@
   "zpl-c/librg",
   "qq362946/fantasy",
   "airlegend/aitrack",
-  "drwhut/tabletop-club"
+  "drwhut/tabletop-club",
+  "ducaale/xh",
+  "wang-bin/qtav",
+  "collaboraonline/online",
+  "steveseguin/vdo.ninja",
+  "cachix/devenv",
+  "zhw2590582/artplayer",
+  "viperrcrypto/siftly",
+  "florianbruniaux/claude-code-ultimate-guide",
+  "meteornox/deepseek-balance-whale-widget",
+  "fuxicodex/fuxi",
+  "sweepai/sweep",
+  "alchaincyf/huashu-motion",
+  "open-saas-directory/awesome-native-macosx-apps",
+  "lintsinghua/deepaudit",
+  "aiming-lab/simplemem",
+  "rohitg00/pro-workflow",
+  "yattee/yattee",
+  "astro-han/karpathy-llm-wiki",
+  "raathigesh/majestic",
+  "universal-ctags/ctags",
+  "fireredteam/firered-openstoryline",
+  "tencent/loopforge",
+  "iamajmeena/neonclipping",
+  "erkamyaman/sleepytoken",
+  "tach-org/tach",
+  "gaurav-gosain/tuios",
+  "xxxily/h5player"
  ]
 }

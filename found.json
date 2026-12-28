@@ -3451,5 +3451,188 @@
   ],
   "auto": true,
   "added": "2026-12-28T22:34:59Z"
+ },
+ {
+  "repo": "xingkongliang/skills-manager",
+  "name": "skills-manager",
+  "cat": "برمجة",
+  "desc": "A lightweight desktop app to manage, sync, and organize AI agent skills across 50+ coding tools — Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:37:58Z"
+ },
+ {
+  "repo": "butterproject/butter-desktop",
+  "name": "butter-desktop",
+  "cat": "وسائط",
+  "desc": "All the free parts of  Popcorn Time",
+  "platforms": [
+   "linux"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:37:59Z"
+ },
+ {
+  "repo": "git-town/git-town",
+  "name": "git-town",
+  "cat": "إنتاجية",
+  "desc": "Git branches made easy",
+  "platforms": [
+   "linux",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:37:59Z"
+ },
+ {
+  "repo": "phone-harness/phone-harness",
+  "name": "phone-harness",
+  "cat": "برمجة",
+  "desc": "let your agent control your phone",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:37:59Z"
+ },
+ {
+  "repo": "KettuAI/Kettu",
+  "name": "Kettu",
+  "cat": "إنتاجية",
+  "desc": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:37:59Z"
+ },
+ {
+  "repo": "HeiSir2014/M3U8-Downloader",
+  "name": "M3U8-Downloader",
+  "cat": "وسائط",
+  "desc": " M3U8-Downloader 支持多线程、断点续传、加密视频下载缓存。",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:38:00Z"
+ },
+ {
+  "repo": "Dpro-at/Girru",
+  "name": "Girru",
+  "cat": "إنتاجية",
+  "desc": "Open-source AI Bot — run local or remote LLMs with privacy-first design and zero setup required.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:38:01Z"
+ },
+ {
+  "repo": "SimpleMobileTools/Simple-Gallery",
+  "name": "Simple-Gallery",
+  "cat": "وسائط",
+  "desc": "A premium app for managing and editing your photos, videos, GIFs without ads",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:38:01Z"
+ },
+ {
+  "repo": "watchexec/watchexec",
+  "name": "watchexec",
+  "cat": "برمجة",
+  "desc": "Executes commands in response to file modifications",
+  "platforms": [
+   "linux"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:38:03Z"
+ },
+ {
+  "repo": "nilbuild/pennywise",
+  "name": "pennywise",
+  "cat": "وسائط",
+  "desc": "Cross-platform application to open any website or media in a floating window",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:38:03Z"
+ },
+ {
+  "repo": "joshmedeski/sesh",
+  "name": "sesh",
+  "cat": "إنتاجية",
+  "desc": "Smart multiplexer session manager",
+  "platforms": [
+   "android",
+   "linux"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:38:04Z"
+ },
+ {
+  "repo": "westpoint-io/mimik",
+  "name": "mimik",
+  "cat": "إنتاجية",
+  "desc": "🎬 A browser extension and desktop app that turns your clicks into step-by-step guides with annotated screenshots 📖",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:38:04Z"
+ },
+ {
+  "repo": "massCodeIO/massCode",
+  "name": "massCode",
+  "cat": "برمجة",
+  "desc": "Local-first Markdown developer workspace: code snippets, linked notes, HTTP/GraphQL/WS client, Excalidraw drawings, math notebook, dev tools, BYOK/local AI, and a local MCP server for Claude Code & Cursor.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:38:05Z"
+ },
+ {
+  "repo": "mpv-android/mpv-android",
+  "name": "mpv-android",
+  "cat": "وسائط",
+  "desc": "Video player for Android based on libmpv ↦ #mpv-android @ irc.libera.chat",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:38:05Z"
+ },
+ {
+  "repo": "Renly1994/xiaotang-daozai",
+  "name": "xiaotang-daozai",
+  "cat": "إنتاجية",
+  "desc": "岛仔 Daozai｜免费开源的 Windows 桌面灵动岛。看歌词、收消息、复制邮件验证码，把文件拖到岛上暂存。工作台整合日程和待办，还能常驻显示设备电量、系统性能和 AI 额度。支持任务栏停靠、动态皮肤和插件集市。",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:38:06Z"
  }
 ]
