@@ -1,9 +1,11 @@
 """يبحث في GitHub عن تطبيقات جديدة لها ملفات تثبيت، ويصنفها في found.json."""
 import json, os, re, time, urllib.parse
-from common import api
+from common import api, remaining
 
-MAX_TOTAL = 200   # أقصى عدد للتطبيقات المكتشفة (حدود GitHub API)
-PER_RUN = 40      # أقصى عدد مشاريع تُفحص في كل تشغيل
+MAX_TOTAL = 1000  # سقف أمان حتى لا يثقل الموقع على الزوار
+PER_RUN = 60      # أقصى عدد مشاريع تُفحص في كل تشغيل
+ADD_PER_RUN = 15  # أقصى عدد تطبيقات تُضاف في كل تشغيل
+RESERVE = 300     # لا يبدأ البحث إذا كانت الطلبات المتبقية أقل من هذا
 TOPICS = {
     "أدوات": ["utility", "file-sharing"],
     "برمجة": ["developer-tools", "code-editor"],
@@ -36,10 +38,15 @@ def main():
     found = [a for a in found if a["repo"].lower() not in blocked]
     seen = {a["repo"].lower() for a in curated + found} | blocked | set(state["skipped"])
 
+    left = remaining()
+    if left < RESERVE:
+        print("الطلبات المتبقية قليلة، ننتظر التشغيل القادم:", left)
+        return
+
     queues = []
     for cat, topics in TOPICS.items():
         topic = topics[state["run"] % len(topics)]
-        page = state["run"] // len(topics) % 5 + 1
+        page = state["run"] // len(topics) % 10 + 1
         q = urllib.parse.quote(f"topic:{topic} stars:>1000 archived:false fork:false")
         try:
             items = api(f"search/repositories?q={q}&sort=stars&per_page=20&page={page}")["items"]
@@ -49,9 +56,10 @@ def main():
         time.sleep(3)
 
     checked = 0
-    while any(q for _, q in queues) and checked < PER_RUN and len(found) < MAX_TOTAL:
+    start = len(found)
+    while any(q for _, q in queues) and checked < PER_RUN and len(found) < MAX_TOTAL and len(found) - start < ADD_PER_RUN:
         for cat, q in queues:  # دور لكل تصنيف
-            if not q or checked >= PER_RUN or len(found) >= MAX_TOTAL:
+            if not q or checked >= PER_RUN or len(found) >= MAX_TOTAL or len(found) - start >= ADD_PER_RUN:
                 continue
             repo = q.pop(0)
             key = repo["full_name"].lower()

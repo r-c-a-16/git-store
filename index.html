@@ -232,6 +232,25 @@ function chips(el,items,current,set){
     el.append(b);
   }
 }
+const cardHTML=a=>`<a class="card" data-repo="${esc(a.repo)}" href="#${esc(a.repo)}">${icon(a)}<div><b>${esc(a.name)}</b><div class="mute" dir="auto">${esc(about(a))}</div>${tags(a)}${badges(a)}</div></a>`;
+const slideHTML=a=>`<section class="slide" data-repo="${esc(a.repo)}">
+    <div class="stage">${icon(a)}<h2 dir="auto">${esc(a.name)}</h2><p class="mute clamp" dir="auto">${esc(about(a))}</p><div>${tags(a)}${badges(a)}</div>
+      <a class="btn" href="#${esc(a.repo)}">⬇ ${t.get}</a><a class="more" href="#${esc(a.repo)}">${t.more}</a></div>
+    <div class="rail">
+      <button type="button" data-fav class="${favs.includes(a.repo)?"on":""}" aria-label="${t.fav}">${favs.includes(a.repo)?FULL:STAR}</button>
+      <button type="button" data-share aria-label="${t.share}">${SHARE}</button>
+      <a href="https://github.com/${esc(a.repo)}" target="_blank" rel="noopener" aria-label="GitHub">${CODE}</a>
+    </div></section>`;
+const STEP=30;
+let shown=[],limit=STEP;
+function more(){
+  if(onPage||limit>=shown.length)return;
+  const box=view==="reels"?$("view"):document.documentElement;
+  if(box.scrollHeight-box.scrollTop-box.clientHeight>box.clientHeight*3)return;
+  const next=shown.slice(limit,limit+STEP);limit+=STEP;
+  if(view==="reels")$("view").insertAdjacentHTML("beforeend",next.map(slideHTML).join(""));
+  else $("view").querySelector(".grid").insertAdjacentHTML("beforeend",next.map(cardHTML).join(""));
+}
 function list(){
   chips($("os"),[["",t.allOs],...Object.entries(OS)],os,v=>os=v);
   chips($("cats"),[["",t.all],["fav",t.fav],["new",t.neu],...[...new Set(apps.map(a=>a.cat))].map(c=>[c,catName(c)])],cat,v=>cat=v);
@@ -240,18 +259,13 @@ function list(){
     &&(!cat||(cat==="fav"?favs.includes(a.repo):cat==="new"?isNew(a):a.cat===cat))
     &&(a.name+a.desc+(a.en||"")+(a.fr||"")+a.repo).toLowerCase().includes(q));
   out.sort((a,b)=>s==="added"?String(b.added||"").localeCompare(String(a.added||""))||(b.stars||0)-(a.stars||0):s==="name"?a.name.localeCompare(b.name):s==="date"?String(b.date||"").localeCompare(String(a.date||"")):s==="count"?total(b)-total(a):(b.stars||0)-(a.stars||0));
+  shown=out;
+  limit=Math.max(STEP,out.findIndex(a=>a.repo===stored("gs-last"))+10);
   if(view==="list"){
-    $("view").innerHTML=out.length?`<div class="grid">${out.map(a=>`<a class="card" data-repo="${esc(a.repo)}" href="#${esc(a.repo)}">${icon(a)}<div><b>${esc(a.name)}</b><div class="mute" dir="auto">${esc(about(a))}</div>${tags(a)}${badges(a)}</div></a>`).join("")}</div>`:`<p class="mute note">${t.none}</p>`;
+    $("view").innerHTML=out.length?`<div class="grid">${out.slice(0,limit).map(cardHTML).join("")}</div>`:`<p class="mute note">${t.none}</p>`;
     return;
   }
-  $("view").innerHTML=out.length?out.map(a=>`<section class="slide" data-repo="${esc(a.repo)}">
-    <div class="stage">${icon(a)}<h2 dir="auto">${esc(a.name)}</h2><p class="mute clamp" dir="auto">${esc(about(a))}</p><div>${tags(a)}${badges(a)}</div>
-      <a class="btn" href="#${esc(a.repo)}">⬇ ${t.get}</a><a class="more" href="#${esc(a.repo)}">${t.more}</a></div>
-    <div class="rail">
-      <button type="button" data-fav class="${favs.includes(a.repo)?"on":""}" aria-label="${t.fav}">${favs.includes(a.repo)?FULL:STAR}</button>
-      <button type="button" data-share aria-label="${t.share}">${SHARE}</button>
-      <a href="https://github.com/${esc(a.repo)}" target="_blank" rel="noopener" aria-label="GitHub">${CODE}</a>
-    </div></section>`).join(""):`<p class="mute note">${t.none}</p>`;
+  $("view").innerHTML=out.length?out.slice(0,limit).map(slideHTML).join(""):`<p class="mute note">${t.none}</p>`;
   $("view").scrollTop=0;
 }
 function toggleFav(repo){
@@ -318,7 +332,7 @@ function restore(){
   if(view==="reels")$("view").scrollTop+=el.getBoundingClientRect().top-$("view").getBoundingClientRect().top;
   else scrollTo(0,scrollY+el.getBoundingClientRect().top-head);
 }
-const later=()=>{clearTimeout(timer);timer=setTimeout(remember,150)};
+const later=()=>{more();clearTimeout(timer);timer=setTimeout(remember,150)};
 $("view").addEventListener("scroll",later,{passive:true});
 addEventListener("scroll",later,{passive:true});
 addEventListener("pagehide",remember);
