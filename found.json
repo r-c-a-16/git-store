@@ -2994,5 +2994,182 @@
   ],
   "auto": true,
   "added": "2026-12-28T15:27:41Z"
+ },
+ {
+  "repo": "Greedysky/TTKMusicPlayer",
+  "name": "TTKMusicPlayer",
+  "cat": "وسائط",
+  "desc": "TTKMusicPlayer imitates Kugou UI, the music player uses of qmmp core library based on Qt for windows and linux.",
+  "platforms": [
+   "linux",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T18:33:29Z"
+ },
+ {
+  "repo": "tutao/tutanota",
+  "name": "tutanota",
+  "cat": "أمان",
+  "desc": "Tuta is an email service with a strong focus on security and privacy that lets you encrypt emails, contacts and calendar entries on all your devices.",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-28T18:33:33Z"
+ },
+ {
+  "repo": "StashDock/StashDock",
+  "name": "StashDock",
+  "cat": "إنتاجية",
+  "desc": "A local, visual context library for AI. Collect links, files and prompts/rules; reuse them with Desktop, ChatGPT and DeepSeek Harness. MCP + Chrome extension.",
+  "platforms": [
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T18:33:34Z"
+ },
+ {
+  "repo": "pioneerspacesim/pioneer",
+  "name": "pioneer",
+  "cat": "ألعاب",
+  "desc": "A game of lonely space adventure",
+  "platforms": [
+   "linux",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T18:33:34Z"
+ },
+ {
+  "repo": "HemantKArya/BloomeeTunes",
+  "name": "BloomeeTunes",
+  "cat": "وسائط",
+  "desc": "🌸Bloomee is a cross-platform music app designed to bring you ad-free tunes from various sources. 🌼🎵",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-28T18:33:34Z"
+ },
+ {
+  "repo": "n8n-io/nod",
+  "name": "nod",
+  "cat": "أمان",
+  "desc": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T18:33:35Z"
+ },
+ {
+  "repo": "penxio/penx",
+  "name": "penx",
+  "cat": "إنتاجية",
+  "desc": "AI Powered Personal Data Hub",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T18:33:37Z"
+ },
+ {
+  "repo": "tgstation/tgstation",
+  "name": "tgstation",
+  "cat": "ألعاب",
+  "desc": "The /tg/station branch of SS13.",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T18:33:37Z"
+ },
+ {
+  "repo": "CappielloAntonio/tempo",
+  "name": "tempo",
+  "cat": "وسائط",
+  "desc": "An open source and lightweight music client for Subsonic, designed and built natively for Android.",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-28T18:33:38Z"
+ },
+ {
+  "repo": "aistra0528/Hail",
+  "name": "Hail",
+  "cat": "أمان",
+  "desc": "Disable / Hide / Suspend / Uninstall Android apps without root.",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-28T18:33:38Z"
+ },
+ {
+  "repo": "m4dEngi/RemotePlayWhatever",
+  "name": "RemotePlayWhatever",
+  "cat": "ألعاب",
+  "desc": "Tiny application that lets you force remote play together any game you have in your steam library including non-steam ones.",
+  "platforms": [
+   "linux"
+  ],
+  "auto": true,
+  "added": "2026-12-28T18:33:39Z"
+ },
+ {
+  "repo": "bleachbit/bleachbit",
+  "name": "bleachbit",
+  "cat": "أمان",
+  "desc": "BleachBit system cleaner for Windows and Linux",
+  "platforms": [
+   "linux",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T18:33:40Z"
+ },
+ {
+  "repo": "Super-Badmen-Viper/NSMusicS",
+  "name": "NSMusicS",
+  "cat": "وسائط",
+  "desc": "NSMusicS NineSong Cloud-Native Music Server/ Full platform Client，support navidrome, jellyfin, emby",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T18:33:41Z"
+ },
+ {
+  "repo": "multitheftauto/mtasa-blue",
+  "name": "mtasa-blue",
+  "cat": "ألعاب",
+  "desc": "Multi Theft Auto is a game engine that turns Grand Theft Auto: San Andreas into networked multiplayer.",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T18:33:44Z"
+ },
+ {
+  "repo": "martpie/museeks",
+  "name": "museeks",
+  "cat": "وسائط",
+  "desc": "🎵 A simple, clean and cross-platform music player",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T18:33:47Z"
  }
 ]
