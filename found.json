@@ -2575,5 +2575,97 @@
   ],
   "auto": true,
   "added": "2026-12-28T11:55:58Z"
+ },
+ {
+  "repo": "KunAgent/Kun",
+  "name": "Kun",
+  "cat": "إنتاجية",
+  "desc": "Local-first AI agent workspace for coding, writing, design, research, and automation — one runtime for desktop GUI and TUI.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T12:00:23Z"
+ },
+ {
+  "repo": "Automattic/harper",
+  "name": "harper",
+  "cat": "برمجة",
+  "desc": "Offline, privacy-first grammar checker. Fast, open-source, Rust-powered",
+  "platforms": [
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T12:00:24Z"
+ },
+ {
+  "repo": "insidegui/WWDC",
+  "name": "WWDC",
+  "cat": "وسائط",
+  "desc": "The unofficial WWDC app for macOS",
+  "platforms": [
+   "mac"
+  ],
+  "auto": true,
+  "added": "2026-12-28T12:00:24Z"
+ },
+ {
+  "repo": "AhmadHassan-BTed/Jantt",
+  "name": "Jantt",
+  "cat": "إنتاجية",
+  "desc": "Free, open-source Gantt charts and roadmaps with built-in AI. No code, no paywalls: plan timelines, Kanban, dependencies, and budgets offline or in free cloud rooms, import/export MS Project and P6, or embed in React, Vue, Svelte, Python, and MCP.",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-28T12:00:24Z"
+ },
+ {
+  "repo": "Merrit/nyrna",
+  "name": "nyrna",
+  "cat": "أدوات",
+  "desc": "Suspend games and applications.",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T12:00:24Z"
+ },
+ {
+  "repo": "ParadevAI/Paradev",
+  "name": "Paradev",
+  "cat": "برمجة",
+  "desc": "Paradev is an open-source Codex App and Conductor alternative. Orchestrate an army coding agents in parallel with your own subscriptions.",
+  "platforms": [
+   "linux",
+   "mac"
+  ],
+  "auto": true,
+  "added": "2026-12-28T12:00:24Z"
+ },
+ {
+  "repo": "Lake1059/FFmpegFreeUI",
+  "name": "FFmpegFreeUI",
+  "cat": "وسائط",
+  "desc": "3FUI 是 ffmpeg 在 Windows 上的轻度专业交互外壳，收录大量参数，界面美观，交互友好。此项目面向国内使用环境，让普通人也能够轻松压制视频和转换格式。3FUI 不需要用大量篇幅介绍它有多强，因为它已经做成了编码外壳需求里最高的山。",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T12:00:25Z"
+ },
+ {
+  "repo": "WilliamVenner/gmpublisher",
+  "name": "gmpublisher",
+  "cat": "أدوات",
+  "desc": "⚙️ Workshop Publishing Utility for Garry's Mod, written in Rust & Svelte and powered by Tauri",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T12:00:25Z"
  }
 ]

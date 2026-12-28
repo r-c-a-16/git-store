@@ -1,5 +1,5 @@
 {
- "run": 24,
+ "run": 25,
  "skipped": [
   "affaan-m/ecc",
   "remotion-dev/remotion",
@@ -449,6 +449,14 @@
   "blackcandy-org/blackcandy",
   "linagora/twake-legacy",
   "angristan/openvpn-install",
-  "zk-org/zk"
+  "zk-org/zk",
+  "davestewart/vuex-pathify",
+  "iii-hq/iii",
+  "olafenwamoses/imageai",
+  "gbammc/thor",
+  "ankitpokhrel/jira-cli",
+  "sindresorhus/gifski",
+  "rayventura/shortgpt",
+  "mediaelement/mediaelement"
  ]
 }
