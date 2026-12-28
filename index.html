@@ -99,6 +99,7 @@ html:has(body.feed){overflow:hidden}
 .report a{text-decoration:underline}
 #install{width:100%;margin-top:10px;padding:7px;border:0;border-radius:8px;background:var(--text);color:var(--bg);font:inherit;cursor:pointer}
 #fresh{position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%);z-index:6;white-space:nowrap;padding:5px 18px;border:0;border-radius:20px;background:var(--text);color:var(--bg);font:inherit;font-size:.85rem;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+#up{position:fixed;bottom:18px;inset-inline-end:18px;z-index:9;width:46px;height:46px;border-radius:50%;border:0;background:var(--text);color:var(--bg);font-size:1.3rem;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.3)}
 </style>
 </head>
 <body>
@@ -122,7 +123,7 @@ html:has(body.feed){overflow:hidden}
     <div id="filters" hidden>
     <div class="chips" id="os"></div>
     <div class="chips" id="cats"></div>
-    <select id="sort">
+    <select id="sort" autocomplete="off">
       <option value="added" data-t="sAdded"></option>
       <option value="stars" data-t="sStars"></option>
       <option value="count" data-t="sCount"></option>
@@ -132,6 +133,7 @@ html:has(body.feed){overflow:hidden}
     </div>
   </div>
 </header>
+<button type="button" id="up" aria-label="top" hidden>↑</button>
 <main id="view"><p class="mute">…</p></main>
 <script>
 const $=id=>document.getElementById(id);
@@ -228,7 +230,7 @@ function chips(el,items,current,set){
   for(const [val,label] of items){
     const b=document.createElement("button");
     b.className="chip"+(val===current?" on":"");b.textContent=label;
-    b.onclick=()=>{set(val);store("gs-filter",JSON.stringify([os,cat,$("sort").value]));store("gs-last","");render()};
+    b.onclick=()=>{set(val);store("gs-filter2",JSON.stringify([os,cat,$("sort").value]));store("gs-last2","");render()};
     el.append(b);
   }
 }
@@ -260,7 +262,7 @@ function list(){
     &&(a.name+a.desc+(a.en||"")+(a.fr||"")+a.repo).toLowerCase().includes(q));
   out.sort((a,b)=>s==="added"?String(b.added||"").localeCompare(String(a.added||""))||(b.stars||0)-(a.stars||0):s==="name"?a.name.localeCompare(b.name):s==="date"?String(b.date||"").localeCompare(String(a.date||"")):s==="count"?total(b)-total(a):(b.stars||0)-(a.stars||0));
   shown=out;
-  limit=Math.max(STEP,out.findIndex(a=>a.repo===stored("gs-last"))+10);
+  limit=Math.max(STEP,out.findIndex(a=>a.repo===stored("gs-last2"))+10);
   if(view==="list"){
     $("view").innerHTML=out.length?`<div class="grid">${out.slice(0,limit).map(cardHTML).join("")}</div>`:`<p class="mute note">${t.none}</p>`;
     return;
@@ -322,17 +324,17 @@ function remember(){
   const box=$("view").getBoundingClientRect();
   const line=view==="reels"?box.top+box.height/2:document.querySelector("header").offsetHeight+40;
   const el=[...$("view").querySelectorAll("[data-repo]")].find(x=>x.getBoundingClientRect().bottom>line);
-  if(el)store("gs-last",view==="list"&&scrollY<80?"":el.dataset.repo);
+  if(el)store("gs-last2",view==="list"&&scrollY<80?"":el.dataset.repo);
 }
 function restore(){
-  const last=stored("gs-last");
+  const last=stored("gs-last2");
   const el=last&&[...$("view").querySelectorAll("[data-repo]")].find(x=>x.dataset.repo===last);
   if(!el)return;
   const head=document.querySelector("header").offsetHeight;
   if(view==="reels")$("view").scrollTop+=el.getBoundingClientRect().top-$("view").getBoundingClientRect().top;
   else scrollTo(0,scrollY+el.getBoundingClientRect().top-head);
 }
-const later=()=>{more();clearTimeout(timer);timer=setTimeout(remember,150)};
+const later=()=>{$("up").hidden=(view==="reels"&&!onPage?$("view").scrollTop:scrollY)<500;more();clearTimeout(timer);timer=setTimeout(remember,150)};
 $("view").addEventListener("scroll",later,{passive:true});
 addEventListener("scroll",later,{passive:true});
 addEventListener("pagehide",remember);
@@ -345,7 +347,8 @@ async function readme(a){
     // محتوى من طرف ثالث: يُعرض في إطار معزول بدون تشغيل أي سكريبت
     const f=document.createElement("iframe");f.className="readme";f.title=a.name;
     f.setAttribute("sandbox","allow-popups allow-popups-to-escape-sandbox");
-    f.srcdoc=`<meta charset="utf-8"><base href="https://github.com/${esc(a.repo)}/raw/HEAD/" target="_blank"><style>body{font-family:system-ui,sans-serif;line-height:1.6;padding:8px;overflow-wrap:anywhere;color:${css.color};background:${css.backgroundColor}}a{color:inherit}img{max-width:100%;height:auto}pre{overflow:auto}table{display:block;overflow:auto}</style>${html}`;
+    f.srcdoc=`<meta charset="utf-8"><base href="https://github.com/${esc(a.repo)}/raw/HEAD/" target="_blank"><style>body{font-family:system-ui,sans-serif;line-height:1.6;padding:8px;overflow-wrap:anywhere;color:${css.color};background:${css.backgroundColor}}a{color:inherit}img{max-width:100%;height:auto}pre{overflow:auto}table{display:block;overflow:auto}#up{position:fixed;bottom:18px;inset-inline-end:18px;z-index:9;width:46px;height:46px;border-radius:50%;border:0;background:var(--text);color:var(--bg);font-size:1.3rem;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+</style>${html}`;
     b.after(f);b.hidden=true;
   }catch(e){b.textContent=t.noreadme}
   b.disabled=false;
@@ -392,18 +395,19 @@ $("install").onclick=async()=>{if(!installer)return;installer.prompt();await ins
 if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
 $("fresh").onclick=()=>{
   os="";cat="";$("q").value="";$("sort").value="added";$("fresh").hidden=true;
-  store("gs-filter",JSON.stringify([os,cat,"added"]));store("gs-last","");
+  store("gs-filter2",JSON.stringify([os,cat,"added"]));store("gs-last2","");
   location.hash="";render();scrollTo(0,0);
 };
+$("up").onclick=()=>{$("view").scrollTo({top:0});scrollTo(0,0);if(!onPage)store("gs-last2","");$("up").hidden=true};
 $("q").oninput=list;
-$("sort").onchange=()=>{store("gs-filter",JSON.stringify([os,cat,$("sort").value]));store("gs-last","");list()};
+$("sort").onchange=()=>{store("gs-filter2",JSON.stringify([os,cat,$("sort").value]));store("gs-last2","");list()};
 onhashchange=render;
 load("data.json").catch(()=>load("apps.json")).then(d=>{apps=d;
-    try{const f=JSON.parse(stored("gs-filter"));os=f[0];cat=f[1];$("sort").value=f[2]}catch(e){}
+    try{const f=JSON.parse(stored("gs-filter2"));os=f[0];cat=f[1];$("sort").value=f[2]}catch(e){}
     render();
     const newest=apps.reduce((m,a)=>String(a.added||"")>m?a.added:m,""),seen=stored("gs-newest");
     if(!onPage)restore();ready=true;
-    $("fresh").hidden=!(stored("gs-last")&&newest>seen);
+    $("fresh").hidden=!(stored("gs-last2")&&newest>seen);
     store("gs-newest",newest)})
   .catch(()=>$("view").innerHTML=`<p class="mute">${t.fail}</p>`);
 </script>
