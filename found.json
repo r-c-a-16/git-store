@@ -2824,5 +2824,175 @@
   ],
   "auto": true,
   "added": "2026-12-28T12:03:02Z"
+ },
+ {
+  "repo": "leits/MeetingBar",
+  "name": "MeetingBar",
+  "cat": "إنتاجية",
+  "desc": "🇺🇦 Your meetings at your fingertips in the macOS menu bar ",
+  "platforms": [
+   "mac"
+  ],
+  "auto": true,
+  "added": "2026-12-28T15:27:29Z"
+ },
+ {
+  "repo": "loft-sh/devpod",
+  "name": "devpod",
+  "cat": "برمجة",
+  "desc": "Codespaces but open-source, client-only and unopinionated: Works with any IDE and lets you use any cloud, kubernetes or just localhost docker.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T15:27:30Z"
+ },
+ {
+  "repo": "johnste/finicky",
+  "name": "finicky",
+  "cat": "إنتاجية",
+  "desc": "A macOS app for customizing which browser to start",
+  "platforms": [
+   "mac"
+  ],
+  "auto": true,
+  "added": "2026-12-28T15:27:30Z"
+ },
+ {
+  "repo": "GameGodS3/DropPoint",
+  "name": "DropPoint",
+  "cat": "أدوات",
+  "desc": "Make drag-and-drop easier using DropPoint. Drag content without having to open side-by-side windows",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T15:27:31Z"
+ },
+ {
+  "repo": "OpenShot/openshot-qt",
+  "name": "openshot-qt",
+  "cat": "وسائط",
+  "desc": "OpenShot Video Editor is an award-winning free and open-source video editor for Linux, Mac, and Windows, and is dedicated to delivering high quality video editing and animation solutions to the world.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T15:27:31Z"
+ },
+ {
+  "repo": "WyattBlue/auto-editor",
+  "name": "auto-editor",
+  "cat": "وسائط",
+  "desc": "Effort free video editing!",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T15:27:33Z"
+ },
+ {
+  "repo": "zealdocs/zeal",
+  "name": "zeal",
+  "cat": "برمجة",
+  "desc": "Offline documentation browser. Your personal reference library, searchable in an instant.",
+  "platforms": [
+   "linux",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T15:27:36Z"
+ },
+ {
+  "repo": "zidoro/pomatez",
+  "name": "pomatez",
+  "cat": "إنتاجية",
+  "desc": "Stay Focused. Take a Break.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T15:27:37Z"
+ },
+ {
+  "repo": "ZoneMinder/zoneminder",
+  "name": "zoneminder",
+  "cat": "وسائط",
+  "desc": "ZoneMinder is a free, open source Closed-circuit television software application developed for Linux which supports IP, USB and Analog cameras. ",
+  "platforms": [
+   "linux"
+  ],
+  "auto": true,
+  "added": "2026-12-28T15:27:37Z"
+ },
+ {
+  "repo": "Breakthrough/PySceneDetect",
+  "name": "PySceneDetect",
+  "cat": "وسائط",
+  "desc": ":movie_camera: Python and OpenCV-based scene cut/transition detection program & library.",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T15:27:39Z"
+ },
+ {
+  "repo": "oinkvm/oink",
+  "name": "oink",
+  "cat": "إنتاجية",
+  "desc": "Your computers, working as one. Share keyboard, mouse, trackpad, clipboard, drag and drop and audio across Macs and PCs.",
+  "platforms": [
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T15:27:39Z"
+ },
+ {
+  "repo": "miru-project/miru-app",
+  "name": "miru-app",
+  "cat": "وسائط",
+  "desc": "🎉 A versatile application that is free, open-source, and supports extension sources for videos, comics, and novels, available on Android, Windows, and Web platforms.",
+  "platforms": [
+   "android",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T15:27:40Z"
+ },
+ {
+  "repo": "margrop/wrong-notebook",
+  "name": "wrong-notebook",
+  "cat": "تعليم",
+  "desc": "小马错题本 (PonyNote)：拍照识题、解答、知识点标签、举一反三、组卷打印与掌握度跟踪，可自托管 / AI-powered self-hosted wrong-question notebook",
+  "platforms": [
+   "android",
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T15:27:40Z"
+ },
+ {
+  "repo": "getagentseal/codeburn",
+  "name": "codeburn",
+  "cat": "برمجة",
+  "desc": "Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task. npx codeburn",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T15:27:41Z"
  }
 ]
