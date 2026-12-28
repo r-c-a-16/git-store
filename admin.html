@@ -22,11 +22,13 @@ button{background:#0a0a0a;color:#fff;border-color:#0a0a0a;font-weight:700;cursor
 <h2>لوحة تحكم Git Store</h2>
 <div id="login">
   <input id="repo" value="r-c-a-16/git-store" placeholder="اسم المستودع: user/git-store" dir="ltr">
-  <input id="token" type="password" placeholder="التوكن (لا يُحفظ)" dir="ltr" autocomplete="off">
+  <input id="token" type="password" placeholder="التوكن" dir="ltr" autocomplete="off">
+  <label style="display:flex;gap:8px;align-items:center;margin-top:10px"><input id="keep" type="checkbox" style="width:auto;margin:0"> تذكرني على هذا الجهاز (لا تفعّلها على جهاز غيرك)</label>
   <button id="enter">دخول</button>
 </div>
 <p id="msg"></p>
 <div id="panel" hidden>
+  <button id="out">تسجيل الخروج</button>
   <h3>إضافة تطبيق</h3>
   <input id="new" placeholder="رابط المشروع أو owner/repo" dir="ltr">
   <input id="desc" placeholder="وصف قصير">
@@ -124,12 +126,23 @@ $("enter").onclick=async()=>{
   repo=$("repo").value.trim().replace(/^https?:\/\/github\.com\//,"").replace(/\/+$/,"");
   if(repo&&!repo.includes("/")&&location.hostname.endsWith(".github.io"))repo=location.hostname.split(".")[0]+"/"+repo;
   $("repo").value=repo;token=$("token").value.trim();say("انتظر...");
-  try{await gh("repos/"+repo);await load();$("token").value="";$("login").hidden=true;$("panel").hidden=false;say("")}
-  catch(e){say(e.status===401?"التوكن غير صحيح أو منتهي.":e.status===404?"المستودع غير موجود، أو التوكن لا يصل إليه.":e instanceof TypeError?"تعذر الاتصال بـ GitHub. تأكد من اسم المستودع (user/git-store) ومن الإنترنت، وأعد لصق التوكن.":e.message)}
+  try{await gh("repos/"+repo);await load();$("token").value="";$("login").hidden=true;$("panel").hidden=false;say("");saveSession()}
+  catch(e){if(e.status===401)clearSession();say(e.status===401?"التوكن غير صحيح أو منتهي.":e.status===404?"المستودع غير موجود، أو التوكن لا يصل إليه.":e instanceof TypeError?"تعذر الاتصال بـ GitHub. تأكد من اسم المستودع (user/git-store) ومن الإنترنت، وأعد لصق التوكن.":e.message)}
 };
+// الجلسة: تبقى بعد تحديث الصفحة، وتبقى بعد إغلاقها فقط إذا اختار "تذكرني"
+const KEY="gs-admin";
+function clearSession(){try{sessionStorage.removeItem(KEY);localStorage.removeItem(KEY)}catch(e){}}
+function saveSession(){
+  try{clearSession();($("keep").checked?localStorage:sessionStorage).setItem(KEY,JSON.stringify({repo,token}))}catch(e){}
+}
+$("out").onclick=()=>{clearSession();location.reload()};
 $("q").oninput=draw;
 $("add").onclick=()=>act(add,"تمت الإضافة، ويظهر في الموقع بعد دقائق");
 $("run").onclick=()=>act(()=>gh(`repos/${repo}/actions/workflows/update.yml/dispatches`,"POST",{ref:"main"}),"بدأ التشغيل، تابعه في تبويب Actions");
+try{
+  const kept=localStorage.getItem(KEY),saved=JSON.parse(kept||sessionStorage.getItem(KEY));
+  if(saved){$("repo").value=saved.repo;$("token").value=saved.token;$("keep").checked=!!kept;$("enter").click()}
+}catch(e){}
 </script>
 </body>
 </html>
