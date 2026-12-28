@@ -3285,5 +3285,171 @@
   ],
   "auto": true,
   "added": "2026-12-28T22:23:42Z"
+ },
+ {
+  "repo": "SPlayer-Dev/SPlayer-Next",
+  "name": "SPlayer-Next",
+  "cat": "وسائط",
+  "desc": "🎵 Cross-platform desktop music player with rich lyric support and wide audio format compatibility. 跨平台桌面音乐播放器，支持丰富歌词与多种音频格式",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:34:49Z"
+ },
+ {
+  "repo": "juzzlin/Heimer",
+  "name": "Heimer",
+  "cat": "إنتاجية",
+  "desc": "Heimer is a simple cross-platform mind map, diagram, and note-taking tool written in Qt.",
+  "platforms": [
+   "linux",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:34:50Z"
+ },
+ {
+  "repo": "triplea-game/triplea",
+  "name": "triplea",
+  "cat": "ألعاب",
+  "desc": "TripleA is a turn based strategy game and board game engine, similar to Axis & Allies or Risk.",
+  "platforms": [
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:34:50Z"
+ },
+ {
+  "repo": "kushalpandya/Petrichor",
+  "name": "Petrichor",
+  "cat": "وسائط",
+  "desc": "An offline macOS music player",
+  "platforms": [
+   "mac"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:34:50Z"
+ },
+ {
+  "repo": "angband/angband",
+  "name": "angband",
+  "cat": "ألعاب",
+  "desc": "A free, single-player roguelike dungeon exploration game",
+  "platforms": [
+   "mac"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:34:51Z"
+ },
+ {
+  "repo": "FrigadeHQ/yogurt",
+  "name": "yogurt",
+  "cat": "أمان",
+  "desc": "Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:34:51Z"
+ },
+ {
+  "repo": "quodlibet/quodlibet",
+  "name": "quodlibet",
+  "cat": "وسائط",
+  "desc": "Music player and music library manager for Linux, Windows, and macOS",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:34:52Z"
+ },
+ {
+  "repo": "Tribler/tribler",
+  "name": "tribler",
+  "cat": "أمان",
+  "desc": "Privacy enhanced BitTorrent client with P2P content discovery",
+  "platforms": [
+   "android",
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:34:52Z"
+ },
+ {
+  "repo": "dominostars/playtranslate",
+  "name": "playtranslate",
+  "cat": "ألعاب",
+  "desc": "Real-time translation and language learning Android app for games, visual novels, manga, and any other screen text. 屏幕翻译 游戏翻译",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:34:55Z"
+ },
+ {
+  "repo": "zyrouge/symphony",
+  "name": "symphony",
+  "cat": "وسائط",
+  "desc": "🎵 Lightweight, elegant music player for Android 9+.",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:34:55Z"
+ },
+ {
+  "repo": "donutbrowser/donutbrowser",
+  "name": "donutbrowser",
+  "cat": "أمان",
+  "desc": "The Most Private Anti-Detect Browser 🍩",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:34:55Z"
+ },
+ {
+  "repo": "MuwMx/YumaPlayer",
+  "name": "YumaPlayer",
+  "cat": "وسائط",
+  "desc": "🎵 Hybrid music client for Android: Spotify discovery & UI + YouTube Music library + Hi-Res Lossless (FLAC) streaming with fluid Glassmorphism💫",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:34:56Z"
+ },
+ {
+  "repo": "cosmictaserdev-creator/Convx",
+  "name": "Convx",
+  "cat": "وسائط",
+  "desc": "A free, open-source Android music player for YouTube Music with an iOS-style Liquid Glass interface, synced lyrics, Automix and Listen Together.",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:34:57Z"
+ },
+ {
+  "repo": "MihailRis/voxelcore",
+  "name": "voxelcore",
+  "cat": "ألعاب",
+  "desc": "VoxelCore – voxel game engine in C++",
+  "platforms": [
+   "linux",
+   "mac"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:34:59Z"
  }
 ]

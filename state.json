@@ -1,5 +1,5 @@
 {
- "run": 29,
+ "run": 30,
  "skipped": [
   "affaan-m/ecc",
   "remotion-dev/remotion",
@@ -621,6 +621,32 @@
   "radek-sprta/awesome-game-remakes",
   "opensage/opensage",
   "iamkun/tower_game",
-  "bobohume/gonet"
+  "bobohume/gonet",
+  "codewithnitish01/openultron",
+  "homarr-labs/homarr",
+  "iampawan/flutter-music-player",
+  "ylmbtm/gameproject3",
+  "luanti-org/minetest_game",
+  "ottodix/eole-foobar-theme",
+  "gommzystudio/device-activity-tracker",
+  "alinebastos/dev-practice",
+  "smallruraldog/vue3-music",
+  "libreddit/libreddit",
+  "unknown-horizons/unknown-horizons",
+  "tizonia/tizonia-openmax-il",
+  "clearurls/addon",
+  "openkore/openkore",
+  "nisrulz/app-privacy-policy-generator",
+  "natethegreatt/bitecs",
+  "broguece/broguece",
+  "scallyw4g/bonsai",
+  "a327ex/bytepath",
+  "blindmindstudios/starruler2-source",
+  "travisvroman/kohi",
+  "tigerneil/awesome-deep-rl",
+  "zpl-c/librg",
+  "qq362946/fantasy",
+  "airlegend/aitrack",
+  "drwhut/tabletop-club"
  ]
 }
