@@ -2667,5 +2667,162 @@
   ],
   "auto": true,
   "added": "2026-12-28T12:00:25Z"
+ },
+ {
+  "repo": "alexbatalov/fallout1-ce",
+  "name": "fallout1-ce",
+  "cat": "ألعاب",
+  "desc": "Fallout for modern operating systems",
+  "platforms": [
+   "android",
+   "mac"
+  ],
+  "auto": true,
+  "added": "2026-12-28T12:02:49Z"
+ },
+ {
+  "repo": "wovisen/gitnote",
+  "name": "gitnote",
+  "cat": "إنتاجية",
+  "desc": "A modern note taking app based on GIT that does not require a local GIT environment.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T12:02:50Z"
+ },
+ {
+  "repo": "wood3n/biu",
+  "name": "biu",
+  "cat": "وسائط",
+  "desc": "Bilibili音乐播放器",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T12:02:51Z"
+ },
+ {
+  "repo": "Universal-Debloater-Alliance/universal-android-debloater-next-generation",
+  "name": "universal-android-debloater-next-generation",
+  "cat": "أمان",
+  "desc": "Cross-platform GUI written in Rust using ADB to debloat non-rooted Android devices. Improve your privacy, the security and battery life of your device.",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T12:02:52Z"
+ },
+ {
+  "repo": "team-reflect/reflect-open",
+  "name": "reflect-open",
+  "cat": "إنتاجية",
+  "desc": "Open-source Reflect rewrite: A local-first AI agent-friendly Markdown note-taking app",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T12:02:52Z"
+ },
+ {
+  "repo": "45Drives/cockpit-file-sharing",
+  "name": "cockpit-file-sharing",
+  "cat": "أدوات",
+  "desc": "A Cockpit plugin for managing Samba, NFS, iSCSI, and S3 storage services.",
+  "platforms": [
+   "linux"
+  ],
+  "auto": true,
+  "added": "2026-12-28T12:02:53Z"
+ },
+ {
+  "repo": "wangchenyan/ponymusic",
+  "name": "ponymusic",
+  "cat": "وسائط",
+  "desc": "An Android online music player like NetEase Cloud Music, based on Media3 and ExoPlayer",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-28T12:02:53Z"
+ },
+ {
+  "repo": "harjot-oberai/MusicDNA",
+  "name": "MusicDNA",
+  "cat": "وسائط",
+  "desc": "A Music Player for android that renders beautiful DNA(Visualization) of the currently playing music.",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-28T12:02:55Z"
+ },
+ {
+  "repo": "maqi1520/mdx-notes",
+  "name": "mdx-notes",
+  "cat": "إنتاجية",
+  "desc": "⛷ Cross-platform note-taking software, public layout editor, using MDX ⛷ 跨平台笔记软件，公众号排版编辑器，使用MDX来排版",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T12:02:56Z"
+ },
+ {
+  "repo": "coronalabs/corona",
+  "name": "corona",
+  "cat": "ألعاب",
+  "desc": "Solar2D Game Engine main repository (ex Corona SDK)",
+  "platforms": [
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T12:02:57Z"
+ },
+ {
+  "repo": "teeworlds/teeworlds",
+  "name": "teeworlds",
+  "cat": "ألعاب",
+  "desc": "A retro multiplayer shooter",
+  "platforms": [
+   "mac"
+  ],
+  "auto": true,
+  "added": "2026-12-28T12:03:00Z"
+ },
+ {
+  "repo": "learningequality/kolibri",
+  "name": "kolibri",
+  "cat": "تعليم",
+  "desc": "Kolibri Learning Platform: the offline app for universal education",
+  "platforms": [
+   "android",
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T12:03:01Z"
+ },
+ {
+  "repo": "alexbatalov/fallout2-ce",
+  "name": "fallout2-ce",
+  "cat": "ألعاب",
+  "desc": "Fallout 2 for modern operating systems",
+  "platforms": [
+   "android",
+   "mac"
+  ],
+  "auto": true,
+  "added": "2026-12-28T12:03:02Z"
  }
 ]
