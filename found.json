@@ -3171,5 +3171,146 @@
   ],
   "auto": true,
   "added": "2026-12-28T18:33:47Z"
+ },
+ {
+  "repo": "antonpup/Aurora",
+  "name": "Aurora",
+  "cat": "ألعاب",
+  "desc": "Unified lighting effects across multiple brands and various games.",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:23:28Z"
+ },
+ {
+  "repo": "AmintaCCCP/GithubStarsManager",
+  "name": "GithubStarsManager",
+  "cat": "إنتاجية",
+  "desc": "AI-powered GitHub stars manager with semantic search, auto-categorization, and release tracking",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:23:29Z"
+ },
+ {
+  "repo": "nova-video-player/aos-AVP",
+  "name": "aos-AVP",
+  "cat": "وسائط",
+  "desc": "NOVA opeN sOurce Video plAyer: main repository to build them all",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:23:30Z"
+ },
+ {
+  "repo": "gruntwork-io/terragrunt",
+  "name": "terragrunt",
+  "cat": "برمجة",
+  "desc": "Terragrunt is a flexible orchestration tool that allows Infrastructure as Code written in OpenTofu/Terraform to scale.",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:23:31Z"
+ },
+ {
+  "repo": "DistroAV/DistroAV",
+  "name": "DistroAV",
+  "cat": "وسائط",
+  "desc": "DistroAV (formerly OBS-NDI): NDI integration for OBS Studio",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:23:34Z"
+ },
+ {
+  "repo": "golutra/golutra",
+  "name": "golutra",
+  "cat": "إنتاجية",
+  "desc": "Multi-agent AI orchestration platform for automation, workflows, and developer tools. Golutra transforms Codex, Claude Code, and OpenClaw into a unified agent system with parallel execution, task orchestration, long-running workflows, and AI productivity workspace.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:23:35Z"
+ },
+ {
+  "repo": "rorkai/App-Store-Connect-CLI",
+  "name": "App-Store-Connect-CLI",
+  "cat": "برمجة",
+  "desc": "Fast, scriptable CLI for the App Store Connect API. Automate TestFlight, builds, submissions, signing, analytics, screenshots, subscriptions, and more",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:23:36Z"
+ },
+ {
+  "repo": "alejandrobujan/tendedero",
+  "name": "tendedero",
+  "cat": "إنتاجية",
+  "desc": "Capture it. Copy it. Hang it all out to dry. A tiny native macOS app that hangs every screenshot, and anything you copy, on a line at the top of your screen, and finds any word on it.",
+  "platforms": [
+   "mac"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:23:37Z"
+ },
+ {
+  "repo": "molenzwiebel/Deceive",
+  "name": "Deceive",
+  "cat": "ألعاب",
+  "desc": "🎩 Appear offline for League of Legends, VALORANT, and Legends of Runeterra.",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:23:37Z"
+ },
+ {
+  "repo": "deta/surf",
+  "name": "surf",
+  "cat": "إنتاجية",
+  "desc": "Personal AI Notebooks. Organize files & webpages and generate notes from them. Open source, local & open data, open model choice (incl. local).",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:23:38Z"
+ },
+ {
+  "repo": "bwapi/bwapi",
+  "name": "bwapi",
+  "cat": "ألعاب",
+  "desc": "Brood War API",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:23:40Z"
+ },
+ {
+  "repo": "taisei-project/taisei",
+  "name": "taisei",
+  "cat": "ألعاب",
+  "desc": "A free and open-source Touhou Project fangame",
+  "platforms": [
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:23:42Z"
  }
 ]
