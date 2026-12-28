@@ -1,5 +1,5 @@
 {
- "run": 23,
+ "run": 24,
  "skipped": [
   "affaan-m/ecc",
   "remotion-dev/remotion",
@@ -433,6 +433,22 @@
   "iwe-org/iwe",
   "veliovgroup/meteor-files",
   "angristan/wireguard-install",
-  "utkusen/wholeaked"
+  "utkusen/wholeaked",
+  "mikeroyal/steam-deck-guide",
+  "harmonoid/harmonoid",
+  "dullage/flatnotes",
+  "shisatoyano/autonomousvehiclecontrolbeginnersguide",
+  "projectsend/projectsend",
+  "alam00000/bentopdf",
+  "archivy/archivy",
+  "sync-in/server",
+  "youtransfer/youtransfer",
+  "gotify/server",
+  "dnote/dnote",
+  "psi-4ward/psitransfer",
+  "blackcandy-org/blackcandy",
+  "linagora/twake-legacy",
+  "angristan/openvpn-install",
+  "zk-org/zk"
  ]
 }

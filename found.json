@@ -2432,5 +2432,148 @@
   ],
   "auto": true,
   "added": "2026-12-27T17:40:37Z"
+ },
+ {
+  "repo": "MODSetter/SurfSense",
+  "name": "SurfSense",
+  "cat": "أمان",
+  "desc": "Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https://discord.gg/ejRNvftDp9",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T11:55:53Z"
+ },
+ {
+  "repo": "ihhub/fheroes2",
+  "name": "fheroes2",
+  "cat": "ألعاب",
+  "desc": "fheroes2 is a recreation of Heroes of Might and Magic II game engine",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T11:55:53Z"
+ },
+ {
+  "repo": "Clash-Projects/LastWave-Desktop",
+  "name": "LastWave-Desktop",
+  "cat": "وسائط",
+  "desc": "YouTube Client built with Rust & Tauri - infinite customization via community plugins.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T11:55:54Z"
+ },
+ {
+  "repo": "OxygenCobalt/Auxio",
+  "name": "Auxio",
+  "cat": "وسائط",
+  "desc": "A simple, rational music player for android",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-28T11:55:55Z"
+ },
+ {
+  "repo": "cryptomator/cryptomator",
+  "name": "cryptomator",
+  "cat": "أمان",
+  "desc": "Cryptomator for Windows, macOS, and Linux: Secure client-side encryption for your cloud storage, ensuring privacy and control over your data.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T11:55:55Z"
+ },
+ {
+  "repo": "aardappel/treesheets",
+  "name": "treesheets",
+  "cat": "إنتاجية",
+  "desc": "Hierarchical spreadsheet: a free-form data organizer that replaces outliners, mind maps and spreadsheets.",
+  "platforms": [
+   "android",
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T11:55:55Z"
+ },
+ {
+  "repo": "gokadzev/Musify",
+  "name": "Musify",
+  "cat": "وسائط",
+  "desc": "Unlock the full potential of music: Stream effortlessly with one app!",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-28T11:55:56Z"
+ },
+ {
+  "repo": "organicmaps/organicmaps",
+  "name": "organicmaps",
+  "cat": "أمان",
+  "desc": "🍃 Organic Maps is a free Android & iOS offline maps app for more than 12M travelers, tourists, hikers, and cyclists. It uses crowd-sourced OpenStreetMap data and is developed with love by the community. No ads, no tracking, no data collection, no crapware. Please donate to support the development!",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-28T11:55:57Z"
+ },
+ {
+  "repo": "snownico0722/PaperTodo",
+  "name": "PaperTodo",
+  "cat": "إنتاجية",
+  "desc": "A minimalist Windows desktop sticky note tool. It puts a few quiet, usable, and unobtrusive sheets of paper on your desktop. Native WPF, with support for to-dos and Markdown.——极简 Windows 桌面便签工具。让桌面上有几张安静、可用、不会打扰人的纸。WPF 原生，支持待办与 Markdown。",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T11:55:57Z"
+ },
+ {
+  "repo": "Flow-Tube/Flow",
+  "name": "Flow",
+  "cat": "وسائط",
+  "desc": "A modern, feature-rich YouTube and YouTube  Music client with local recommendation for Android built with Jetpack Compose",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-28T11:55:58Z"
+ },
+ {
+  "repo": "root-gg/plik",
+  "name": "plik",
+  "cat": "أدوات",
+  "desc": "Plik is a temporary file upload system (Wetransfer like) in Go.",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T11:55:58Z"
+ },
+ {
+  "repo": "hoowhoami/EchoMusic",
+  "name": "EchoMusic",
+  "cat": "وسائط",
+  "desc": "🎉 一个简约的第三方酷狗概念版音乐播放器",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T11:55:58Z"
  }
 ]
