@@ -3634,5 +3634,181 @@
   ],
   "auto": true,
   "added": "2026-12-28T22:38:06Z"
+ },
+ {
+  "repo": "endless-sky/endless-sky",
+  "name": "endless-sky",
+  "cat": "ألعاب",
+  "desc": "Space exploration, trading, and combat game.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:43:14Z"
+ },
+ {
+  "repo": "naman14/TimberX",
+  "name": "TimberX",
+  "cat": "وسائط",
+  "desc": "Material theme music player that works across all form factors (phones, wear, auto, cast, assistant) and uses latest tools (Kotlin, Architecture components, Room, Databinding) ",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:43:14Z"
+ },
+ {
+  "repo": "julyx10/lap",
+  "name": "lap",
+  "cat": "أمان",
+  "desc": "An offline-first photo manager for large local libraries",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:43:14Z"
+ },
+ {
+  "repo": "echo-loop/Echo-Loop",
+  "name": "Echo-Loop",
+  "cat": "تعليم",
+  "desc": "Echo Loop 是最专业的英语精听 App，通过精听、跟读、盲听、复述和间隔复习，自动驱动你把每一段音频练懂、练熟、练到会说。",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:43:14Z"
+ },
+ {
+  "repo": "eddyizm/tempus",
+  "name": "tempus",
+  "cat": "وسائط",
+  "desc": "An open source and lightweight music client for Subsonic, designed and built natively for Android.",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:43:15Z"
+ },
+ {
+  "repo": "M66B/FairEmail",
+  "name": "FairEmail",
+  "cat": "أمان",
+  "desc": "Fully featured, open source, privacy friendly email app for Android",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:43:15Z"
+ },
+ {
+  "repo": "AdventDevInc/kudu",
+  "name": "kudu",
+  "cat": "أمان",
+  "desc": "Free Windows, Mac and Linux cleaner, scanner, and more.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:43:16Z"
+ },
+ {
+  "repo": "sayaka-sh/spmp",
+  "name": "spmp",
+  "cat": "وسائط",
+  "desc": "SpMp has been succeeded by Kanon, see README --- A YouTube Music client with a focus on customisation of colours and song metadata. Built with Compose Multiplatform for Android and desktop.",
+  "platforms": [
+   "android",
+   "linux"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:43:16Z"
+ },
+ {
+  "repo": "irbis-sh/zen-desktop",
+  "name": "zen-desktop",
+  "cat": "أمان",
+  "desc": "System-wide ad-blocker and privacy guard for Windows, macOS and Linux.",
+  "platforms": [
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:43:17Z"
+ },
+ {
+  "repo": "leinelissen/fintunes",
+  "name": "fintunes",
+  "cat": "وسائط",
+  "desc": "🎵 A gorgeous Jellyfin audio streaming app for iOS and Android",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:43:17Z"
+ },
+ {
+  "repo": "lovegaoshi/azusa-player-mobile",
+  "name": "azusa-player-mobile",
+  "cat": "وسائط",
+  "desc": "移动端的抽象b站音乐播放器",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:43:18Z"
+ },
+ {
+  "repo": "SimpleMobileTools/Simple-Music-Player",
+  "name": "Simple-Music-Player",
+  "cat": "وسائط",
+  "desc": "A clean music player with a customizable widget, stylish interface and no ads.",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:43:18Z"
+ },
+ {
+  "repo": "PurpleI2P/i2pd",
+  "name": "i2pd",
+  "cat": "أمان",
+  "desc": " 🛡 I2P: End-to-End encrypted and anonymous Internet",
+  "platforms": [
+   "linux",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:43:19Z"
+ },
+ {
+  "repo": "ktv668899/maidong-ktv",
+  "name": "maidong-ktv",
+  "cat": "وسائط",
+  "desc": "麦动KTV（麦动 KTV）· 开源电视 KTV 点歌应用，Android TV / 机顶盒 karaoke app：遥控器点歌 + 手机扫码点歌，自带曲库同步与 IJK 播放内核，免费无广告。 Maidong KTV - open source karaoke player for Android TV.",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:43:20Z"
+ },
+ {
+  "repo": "Sandakan/Nora",
+  "name": "Nora",
+  "cat": "وسائط",
+  "desc": "An elegant music player built using Electron and React. Inspired from Oto Music for Android by Piyush Mamidwar.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-28T22:43:21Z"
  }
 ]
