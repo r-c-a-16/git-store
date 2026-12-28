@@ -30,6 +30,7 @@ A clean, simple app store for software published on GitHub.
 
 ## Also included
 
+- Free open-source alternatives to popular paid software
 - One-tap download that picks the right file for your device when it can
 - SHA-256 checksums and license information for release files
 - New this week section, report button and reviewed badges

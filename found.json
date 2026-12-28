@@ -167,20 +167,6 @@
   "added": "2026-12-27T09:48:03Z"
  },
  {
-  "repo": "AppFlowy-IO/AppFlowy",
-  "name": "AppFlowy",
-  "cat": "إنتاجية",
-  "desc": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
-  "platforms": [
-   "android",
-   "linux",
-   "mac",
-   "windows"
-  ],
-  "auto": true,
-  "added": "2026-12-27T09:48:03Z"
- },
- {
   "repo": "schollz/croc",
   "name": "croc",
   "cat": "أدوات",
@@ -1695,19 +1681,6 @@
   "desc": "The mouse and trackpad utility for Mac.",
   "platforms": [
    "mac"
-  ],
-  "auto": true,
-  "added": "2026-12-27T17:14:53Z"
- },
- {
-  "repo": "usebruno/bruno",
-  "name": "bruno",
-  "cat": "برمجة",
-  "desc": "Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia)",
-  "platforms": [
-   "linux",
-   "mac",
-   "windows"
   ],
   "auto": true,
   "added": "2026-12-27T17:14:53Z"

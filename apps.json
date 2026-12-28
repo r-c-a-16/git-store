@@ -13,7 +13,10 @@
   "en": "Send files between your devices over the local network, no internet",
   "fr": "Envoyez des fichiers entre vos appareils sur le réseau local, sans internet",
   "reviewed": true,
-  "added": "2026-12-27T09:44:00Z"
+  "added": "2026-12-27T09:44:00Z",
+  "alt": [
+   "AirDrop"
+  ]
  },
  {
   "repo": "rustdesk/rustdesk",
@@ -28,7 +31,11 @@
   ],
   "en": "Remote desktop control",
   "fr": "Contrôle à distance d'un appareil",
-  "added": "2026-12-27T09:44:00Z"
+  "added": "2026-12-27T09:44:00Z",
+  "alt": [
+   "TeamViewer",
+   "AnyDesk"
+  ]
  },
  {
   "repo": "microsoft/PowerToys",
@@ -52,7 +59,10 @@
   ],
   "en": "Screen capture and recording",
   "fr": "Capture et enregistrement d'écran",
-  "added": "2026-12-27T09:44:00Z"
+  "added": "2026-12-27T09:44:00Z",
+  "alt": [
+   "Snagit"
+  ]
  },
  {
   "repo": "flameshot-org/flameshot",
@@ -66,7 +76,10 @@
   ],
   "en": "Screenshots with annotation tools",
   "fr": "Captures d'écran avec outils d'annotation",
-  "added": "2026-12-27T09:44:00Z"
+  "added": "2026-12-27T09:44:00Z",
+  "alt": [
+   "Snagit"
+  ]
  },
  {
   "repo": "balena-io/etcher",
@@ -118,7 +131,10 @@
   ],
   "en": "Screen recording and live streaming",
   "fr": "Enregistrement d'écran et diffusion en direct",
-  "added": "2026-12-27T09:44:00Z"
+  "added": "2026-12-27T09:44:00Z",
+  "alt": [
+   "Camtasia"
+  ]
  },
  {
   "repo": "audacity/audacity",
@@ -132,7 +148,10 @@
   ],
   "en": "Audio recording and editing",
   "fr": "Enregistrement et montage audio",
-  "added": "2026-12-27T09:44:00Z"
+  "added": "2026-12-27T09:44:00Z",
+  "alt": [
+   "Adobe Audition"
+  ]
  },
  {
   "repo": "HandBrake/HandBrake",
@@ -200,7 +219,11 @@
   ],
   "en": "Offline password manager",
   "fr": "Gestionnaire de mots de passe hors ligne",
-  "added": "2026-12-27T09:44:00Z"
+  "added": "2026-12-27T09:44:00Z",
+  "alt": [
+   "1Password",
+   "LastPass"
+  ]
  },
  {
   "repo": "laurent22/joplin",
@@ -214,7 +237,11 @@
   ],
   "en": "Notes and to-dos with sync",
   "fr": "Notes et tâches synchronisées",
-  "added": "2026-12-27T09:44:00Z"
+  "added": "2026-12-27T09:44:00Z",
+  "alt": [
+   "Evernote",
+   "OneNote"
+  ]
  },
  {
   "repo": "logseq/logseq",
@@ -280,5 +307,247 @@
   "en": "Free rhythm game",
   "fr": "Jeu de rythme gratuit",
   "added": "2026-12-27T09:44:00Z"
+ },
+ {
+  "repo": "PintaProject/Pinta",
+  "name": "Pinta",
+  "cat": "وسائط",
+  "desc": "رسم وتعديل بسيط للصور",
+  "en": "Simple drawing and image editing",
+  "fr": "Dessin et retouche simple",
+  "platforms": [
+   "windows",
+   "mac",
+   "linux"
+  ],
+  "added": "2026-12-28T15:03:05Z",
+  "alt": [
+   "Photoshop"
+  ]
+ },
+ {
+  "repo": "darktable-org/darktable",
+  "name": "darktable",
+  "cat": "وسائط",
+  "desc": "معالجة صور الكاميرا وتنظيمها",
+  "en": "Photo workflow and RAW editing",
+  "fr": "Développement et gestion de photos",
+  "platforms": [
+   "windows",
+   "mac",
+   "linux"
+  ],
+  "added": "2026-12-28T15:03:05Z",
+  "alt": [
+   "Lightroom"
+  ]
+ },
+ {
+  "repo": "mltframework/shotcut",
+  "name": "Shotcut",
+  "cat": "وسائط",
+  "desc": "تحرير الفيديو",
+  "en": "Video editor",
+  "fr": "Montage vidéo",
+  "platforms": [
+   "windows",
+   "mac",
+   "linux"
+  ],
+  "added": "2026-12-28T15:03:05Z",
+  "alt": [
+   "Premiere Pro"
+  ]
+ },
+ {
+  "repo": "OpenShot/openshot-qt",
+  "name": "OpenShot",
+  "cat": "وسائط",
+  "desc": "تحرير فيديو سهل للمبتدئين",
+  "en": "Easy video editor",
+  "fr": "Montage vidéo facile",
+  "platforms": [
+   "windows",
+   "mac",
+   "linux"
+  ],
+  "added": "2026-12-28T15:03:05Z",
+  "alt": [
+   "Premiere Pro"
+  ]
+ },
+ {
+  "repo": "ONLYOFFICE/DesktopEditors",
+  "name": "ONLYOFFICE",
+  "cat": "إنتاجية",
+  "desc": "تحرير المستندات والجداول والعروض",
+  "en": "Documents, sheets and slides",
+  "fr": "Documents, tableurs et présentations",
+  "platforms": [
+   "windows",
+   "mac",
+   "linux"
+  ],
+  "added": "2026-12-28T15:03:05Z",
+  "alt": [
+   "Microsoft Office",
+   "Word",
+   "Excel"
+  ]
+ },
+ {
+  "repo": "jgraph/drawio-desktop",
+  "name": "draw.io",
+  "cat": "إنتاجية",
+  "desc": "رسم المخططات",
+  "en": "Diagram editor",
+  "fr": "Éditeur de diagrammes",
+  "platforms": [
+   "windows",
+   "mac",
+   "linux"
+  ],
+  "added": "2026-12-28T15:03:05Z",
+  "alt": [
+   "Visio"
+  ]
+ },
+ {
+  "repo": "AppFlowy-IO/AppFlowy",
+  "name": "AppFlowy",
+  "cat": "إنتاجية",
+  "desc": "مساحة عمل للملاحظات والمشاريع",
+  "en": "Workspace for notes and projects",
+  "fr": "Espace de notes et projets",
+  "platforms": [
+   "windows",
+   "mac",
+   "linux",
+   "android"
+  ],
+  "added": "2026-12-28T15:03:05Z",
+  "alt": [
+   "Notion"
+  ]
+ },
+ {
+  "repo": "toeverything/AFFiNE",
+  "name": "AFFiNE",
+  "cat": "إنتاجية",
+  "desc": "مستندات ولوحات في مكان واحد",
+  "en": "Docs and whiteboards in one",
+  "fr": "Documents et tableaux blancs",
+  "platforms": [
+   "windows",
+   "mac",
+   "linux"
+  ],
+  "added": "2026-12-28T15:03:05Z",
+  "alt": [
+   "Notion",
+   "Miro"
+  ]
+ },
+ {
+  "repo": "torakiki/pdfsam",
+  "name": "PDFsam Basic",
+  "cat": "أدوات",
+  "desc": "دمج ملفات PDF وتقسيمها",
+  "en": "Merge and split PDF files",
+  "fr": "Fusionner et diviser des PDF",
+  "platforms": [
+   "windows",
+   "mac",
+   "linux"
+  ],
+  "added": "2026-12-28T15:03:05Z",
+  "alt": [
+   "Adobe Acrobat"
+  ]
+ },
+ {
+  "repo": "ip7z/7zip",
+  "name": "7-Zip",
+  "cat": "أدوات",
+  "desc": "ضغط الملفات وفكها",
+  "en": "File archiver",
+  "fr": "Archiveur de fichiers",
+  "platforms": [
+   "windows",
+   "linux"
+  ],
+  "added": "2026-12-28T15:03:05Z",
+  "alt": [
+   "WinRAR"
+  ]
+ },
+ {
+  "repo": "amir1376/ab-download-manager",
+  "name": "AB Download Manager",
+  "cat": "أدوات",
+  "desc": "تسريع التحميل وتنظيمه",
+  "en": "Download manager",
+  "fr": "Gestionnaire de téléchargements",
+  "platforms": [
+   "windows",
+   "mac",
+   "linux",
+   "android"
+  ],
+  "added": "2026-12-28T15:03:05Z",
+  "alt": [
+   "Internet Download Manager"
+  ]
+ },
+ {
+  "repo": "usebruno/bruno",
+  "name": "Bruno",
+  "cat": "برمجة",
+  "desc": "اختبار واجهات API",
+  "en": "API client",
+  "fr": "Client d'API",
+  "platforms": [
+   "windows",
+   "mac",
+   "linux"
+  ],
+  "added": "2026-12-28T15:03:05Z",
+  "alt": [
+   "Postman"
+  ]
+ },
+ {
+  "repo": "mattermost/desktop",
+  "name": "Mattermost",
+  "cat": "إنتاجية",
+  "desc": "محادثات للفرق (يحتاج خادماً)",
+  "en": "Team chat (needs a server)",
+  "fr": "Messagerie d'équipe (serveur requis)",
+  "platforms": [
+   "windows",
+   "mac",
+   "linux"
+  ],
+  "added": "2026-12-28T15:03:05Z",
+  "alt": [
+   "Slack"
+  ]
+ },
+ {
+  "repo": "jitsi/jitsi-meet-electron",
+  "name": "Jitsi Meet",
+  "cat": "إنتاجية",
+  "desc": "اجتماعات مرئية",
+  "en": "Video meetings",
+  "fr": "Visioconférence",
+  "platforms": [
+   "windows",
+   "mac",
+   "linux"
+  ],
+  "added": "2026-12-28T15:03:05Z",
+  "alt": [
+   "Zoom"
+  ]
  }
 ]
