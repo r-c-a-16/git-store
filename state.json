@@ -1,5 +1,5 @@
 {
- "run": 33,
+ "run": 34,
  "skipped": [
   "affaan-m/ecc",
   "remotion-dev/remotion",
@@ -725,6 +725,25 @@
   "zce/caz",
   "monid-ai/monid",
   "staxrip/staxrip",
-  "schmich/marinara"
+  "schmich/marinara",
+  "linkstackorg/linkstack",
+  "ahmadhassan-bted/darkument",
+  "mebtte/cicada",
+  "kurolabs/stegcloak",
+  "turkyden/lizhi",
+  "efforg/privacybadger",
+  "piwigo/piwigo",
+  "p1kaj1uu/chattyplay-agent",
+  "atalayalabs/oxicloud",
+  "losnoco/cog",
+  "google/fully-homomorphic-encryption",
+  "tt-reborn/georgia-reborn",
+  "charlespikachu/musicsquare",
+  "builtbybel/privatezilla",
+  "yokoffing/filterlists",
+  "awesome-scripts/awesome-userscripts",
+  "meshbird/meshbird",
+  "google/differential-privacy",
+  "yokoffing/nextdns-config"
  ]
 }

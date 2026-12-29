@@ -3980,5 +3980,164 @@
   ],
   "auto": true,
   "added": "2026-12-29T07:00:27Z"
+ },
+ {
+  "repo": "playwora/wora",
+  "name": "wora",
+  "cat": "وسائط",
+  "desc": "🎧 A beautiful player for audiophiles.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-29T14:11:57Z"
+ },
+ {
+  "repo": "Yigder/Prism",
+  "name": "Prism",
+  "cat": "وسائط",
+  "desc": "Prism Music, a free, open-source YouTube Music client for Android: word-by-word lyrics, on-device mixes, karaoke, a DJ mode, Replay and Android Auto. No ads, no tracking.",
+  "platforms": [
+   "android",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-29T14:11:57Z"
+ },
+ {
+  "repo": "Linsxyx/KugouMusic.NET",
+  "name": "KugouMusic.NET",
+  "cat": "وسائط",
+  "desc": "基于 .NET 10 与 Avalonia 打造的轻量级跨平台酷狗音乐客户端。",
+  "platforms": [
+   "android",
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-29T14:11:59Z"
+ },
+ {
+  "repo": "ricochet-im/ricochet",
+  "name": "ricochet",
+  "cat": "أمان",
+  "desc": "Anonymous peer-to-peer instant messaging",
+  "platforms": [
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-29T14:11:59Z"
+ },
+ {
+  "repo": "EragonJ/Kaku",
+  "name": "Kaku",
+  "cat": "وسائط",
+  "desc": "🎧 Kaku is a highly integrated music player supports different online platform like YouTube, SoundCloud, Vimeo and more. Available on Mac, Windows and Linux.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-29T14:12:00Z"
+ },
+ {
+  "repo": "biolend83/tubehaus",
+  "name": "tubehaus",
+  "cat": "أمان",
+  "desc": "A private YouTube client. Try it now at tube.haus, or self-host it (one docker compose); native apps for Android, Windows, macOS, Linux and iPad/iPhone. No Google account, no tracking. Not affiliated with YouTube or Google.",
+  "platforms": [
+   "android",
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-29T14:12:01Z"
+ },
+ {
+  "repo": "rootscripts/riff",
+  "name": "riff",
+  "cat": "وسائط",
+  "desc": "Riff is the best, free music player with YouTube Music & SoundCloud library and WebGL shader visuals. No backend or telemetry. No paid tiers.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-29T14:12:02Z"
+ },
+ {
+  "repo": "FossifyOrg/Music-Player",
+  "name": "Music-Player",
+  "cat": "وسائط",
+  "desc": "A clean music player with a customizable widget, stylish interface and no ads.",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-29T14:12:03Z"
+ },
+ {
+  "repo": "futo-org/android-keyboard",
+  "name": "android-keyboard",
+  "cat": "أمان",
+  "desc": "Official FUTO Keyboard Issue Tracker and Source Mirror of https://gitlab.futo.org/keyboard/latinime",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-29T14:12:03Z"
+ },
+ {
+  "repo": "ybblab/Jiumi",
+  "name": "Jiumi",
+  "cat": "أمان",
+  "desc": "揪咪 Jiumi：开源安卓应用行为监测与管理 App，查看权限访问和网络活动。Android app activity & privacy monitor. No root required.",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-29T14:12:03Z"
+ },
+ {
+  "repo": "0xCUB3/wBlock",
+  "name": "wBlock",
+  "cat": "أمان",
+  "desc": "Free, open-source Safari ad blocker for macOS, iOS, iPadOS and visionOS. Up to 750,000 rules, custom filter lists, userscripts and userstyles. No subscription.",
+  "platforms": [
+   "mac"
+  ],
+  "auto": true,
+  "added": "2026-12-29T14:12:04Z"
+ },
+ {
+  "repo": "adryfish/fingerprint-chromium",
+  "name": "fingerprint-chromium",
+  "cat": "أمان",
+  "desc": "An open source fingerprint browser based on Ungoogled Chromium. 指纹浏览器 隐私浏览器",
+  "platforms": [
+   "linux",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-29T14:12:04Z"
+ },
+ {
+  "repo": "freenet/freenet-core",
+  "name": "freenet-core",
+  "cat": "أمان",
+  "desc": "Declare your digital independence",
+  "platforms": [
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-29T14:12:05Z"
  }
 ]
