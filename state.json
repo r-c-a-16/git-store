@@ -1,5 +1,5 @@
 {
- "run": 35,
+ "run": 36,
  "skipped": [
   "affaan-m/ecc",
   "remotion-dev/remotion",
@@ -777,6 +777,18 @@
   "bayramannakov/claude-reflect",
   "nyldn/claude-octopus",
   "droidninja/android-filepicker",
-  "danijar/handout"
+  "danijar/handout",
+  "4jean/lav_sms",
+  "psyhackological/aaa",
+  "nesaorg/nesa",
+  "milesmcc/shynet",
+  "heywillow/willow",
+  "snapotter-hq/snapotter",
+  "motiful/cc-gateway",
+  "onetimesecret/onetimesecret",
+  "altcha-org/altcha",
+  "openrecall/openrecall",
+  "x0rz/tweets_analyzer",
+  "lissy93/portainer-templates"
  ]
 }

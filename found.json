@@ -4319,5 +4319,104 @@
   ],
   "auto": true,
   "added": "2026-12-29T15:12:00Z"
+ },
+ {
+  "repo": "simonoppowa/OpenNutriTracker",
+  "name": "OpenNutriTracker",
+  "cat": "أمان",
+  "desc": "🍴 OpenNutriTracker is a free and open source calorie tracker with a focus on simplicity and privacy.",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-29T16:30:42Z"
+ },
+ {
+  "repo": "VadimBoev/FlappyBird",
+  "name": "FlappyBird",
+  "cat": "ألعاب",
+  "desc": "Less than 100 Kilobytes. Works for Android 5.0 and above",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-29T16:30:42Z"
+ },
+ {
+  "repo": "blokadaorg/blokada",
+  "name": "blokada",
+  "cat": "أمان",
+  "desc": "The official repo for Blokada apps.",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-29T16:30:43Z"
+ },
+ {
+  "repo": "PimpinPumpkin/Vela",
+  "name": "Vela",
+  "cat": "أمان",
+  "desc": "Maps and turn-by-turn navigation for Android without Google Play Services: the best of open map data, with Google lookups by choice. Runs on degoogled phones and can avoid Flock cameras",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-29T16:30:43Z"
+ },
+ {
+  "repo": "flick9000/winscript",
+  "name": "winscript",
+  "cat": "أمان",
+  "desc": "Open-source tool to build your Windows script from scratch. It includes debloat, privacy, performance & app installing scripts.",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-29T16:30:44Z"
+ },
+ {
+  "repo": "pass-with-high-score/blockads-android",
+  "name": "blockads-android",
+  "cat": "أمان",
+  "desc": "Block ads system-wide on Android using local VPN-based DNS filtering. No root needed. No data collection.",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-29T16:30:44Z"
+ },
+ {
+  "repo": "kylecorry31/Trail-Sense",
+  "name": "Trail-Sense",
+  "cat": "أمان",
+  "desc": "An offline multi-tool Android app for hiking, backpacking, camping, wilderness survival, foraging, and hunting.",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-29T16:30:45Z"
+ },
+ {
+  "repo": "bitfireAT/davx5-ose",
+  "name": "davx5-ose",
+  "cat": "أمان",
+  "desc": "DAVx⁵ is an open-source CalDAV/CardDAV suite and sync app for Android. You can also access your online files (WebDAV) with it.",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-29T16:30:46Z"
+ },
+ {
+  "repo": "mahlernim/google-timeline-visualizer",
+  "name": "google-timeline-visualizer",
+  "cat": "أمان",
+  "desc": "Visualize your year in travel using your Google Location History (Timeline) data",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-29T16:30:47Z"
  }
 ]
