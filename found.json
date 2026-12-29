@@ -4139,5 +4139,185 @@
   ],
   "auto": true,
   "added": "2026-12-29T14:12:05Z"
+ },
+ {
+  "repo": "devspace-sh/devspace",
+  "name": "devspace",
+  "cat": "برمجة",
+  "desc": "DevSpace - The Fastest Developer Tool for Kubernetes ⚡ Automate your deployment workflow with DevSpace and develop software directly inside Kubernetes.",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-29T15:11:48Z"
+ },
+ {
+  "repo": "szTheory/exifcleaner",
+  "name": "exifcleaner",
+  "cat": "وسائط",
+  "desc": "Cross-platform desktop GUI app to clean image metadata",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-29T15:11:49Z"
+ },
+ {
+  "repo": "mhss1/MyBrain",
+  "name": "MyBrain",
+  "cat": "إنتاجية",
+  "desc": "All-in-one productivity app and AI assistant with Tasks, Notes, Calendar, Diary and Bookmarks.",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-29T15:11:49Z"
+ },
+ {
+  "repo": "productdevbook/port-killer",
+  "name": "port-killer",
+  "cat": "برمجة",
+  "desc": "A powerful cross-platform port management tool for developers. Monitor ports, manage Kubernetes port forwards, integrate Cloudflare Tunnels, and kill processes with one click.",
+  "platforms": [
+   "linux",
+   "mac"
+  ],
+  "auto": true,
+  "added": "2026-12-29T15:11:50Z"
+ },
+ {
+  "repo": "manuelernestog/weektodo",
+  "name": "weektodo",
+  "cat": "إنتاجية",
+  "desc": "WeekToDo is a Free and Open Source Minimalist Weekly Planner and To Do list App focused on privacy.  Available for Windows, Mac, Linux or online.",
+  "platforms": [
+   "android",
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-29T15:11:51Z"
+ },
+ {
+  "repo": "moneytoo/Player",
+  "name": "Player",
+  "cat": "وسائط",
+  "desc": "▶ Simple and lightweight, yet polished and powerful Android video player based on ExoPlayer",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-29T15:11:52Z"
+ },
+ {
+  "repo": "OpenTodoApp/OpenTodo",
+  "name": "OpenTodo",
+  "cat": "إنتاجية",
+  "desc": "Your tasks, your server. An open-source, local-first task manager you can host yourself. Everything you expect from a commercial task app, without the subscription or the lock-in.",
+  "platforms": [
+   "android",
+   "linux",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-29T15:11:53Z"
+ },
+ {
+  "repo": "cassidoo/todometer",
+  "name": "todometer",
+  "cat": "إنتاجية",
+  "desc": "A simple task app with a progress bar",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-29T15:11:53Z"
+ },
+ {
+  "repo": "nguyenphutrong/quotio",
+  "name": "quotio",
+  "cat": "برمجة",
+  "desc": "Stop juggling AI accounts. Quotio is a beautiful native macOS menu bar app that unifies your Claude, Gemini, OpenAI, Qwen, and Antigravity subscriptions – with real-time quota tracking and smart auto-failover for AI coding tools like Claude Code, OpenCode, and Droid.",
+  "platforms": [
+   "mac"
+  ],
+  "auto": true,
+  "added": "2026-12-29T15:11:54Z"
+ },
+ {
+  "repo": "ntsc-rs/ntsc-rs",
+  "name": "ntsc-rs",
+  "cat": "وسائط",
+  "desc": "Free, open-source VHS effect. Standalone application + plugin (After Effects, Premiere, and OpenFX).",
+  "platforms": [
+   "mac"
+  ],
+  "auto": true,
+  "added": "2026-12-29T15:11:55Z"
+ },
+ {
+  "repo": "chocoford/ExcalidrawZ",
+  "name": "ExcalidrawZ",
+  "cat": "إنتاجية",
+  "desc": "【Unofficial】Excalidraw app for macOS, iPadOS, iOS, and Windows. Powered by SwiftUI and WinUI 3.",
+  "platforms": [
+   "mac"
+  ],
+  "auto": true,
+  "added": "2026-12-29T15:11:56Z"
+ },
+ {
+  "repo": "carapace-sh/carapace-bin",
+  "name": "carapace-bin",
+  "cat": "إنتاجية",
+  "desc": "A multi-shell completion binary.",
+  "platforms": [
+   "android",
+   "linux"
+  ],
+  "auto": true,
+  "added": "2026-12-29T15:11:57Z"
+ },
+ {
+  "repo": "crafter-station/petdex",
+  "name": "petdex",
+  "cat": "برمجة",
+  "desc": "A public gallery of animated pets for Codex, Claude Code, DeepSeek Harness, Hermes, OpenCode, Gemini CLI, and more.",
+  "platforms": [
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-29T15:11:59Z"
+ },
+ {
+  "repo": "UniversalMediaServer/UniversalMediaServer",
+  "name": "UniversalMediaServer",
+  "cat": "وسائط",
+  "desc": "A DLNA, UPnP and HTTP(S) Media Server.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-29T15:11:59Z"
+ },
+ {
+  "repo": "Sathvik-Rao/ClipCascade",
+  "name": "ClipCascade",
+  "cat": "إنتاجية",
+  "desc": "ClipCascade is a lightweight utility that automatically syncs the clipboard across devices, no key press required.",
+  "platforms": [
+   "android",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-29T15:12:00Z"
  }
 ]
