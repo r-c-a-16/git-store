@@ -4418,5 +4418,184 @@
   ],
   "auto": true,
   "added": "2026-12-29T16:30:47Z"
+ },
+ {
+  "repo": "OlaProeis/Ferrite",
+  "name": "Ferrite",
+  "cat": "إنتاجية",
+  "desc": "A fast, lightweight text editor for Markdown, JSON, YAML, and TOML files. Built with Rust and egui for a native, responsive experience.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-29T23:31:55Z"
+ },
+ {
+  "repo": "txn2/kubefwd",
+  "name": "kubefwd",
+  "cat": "برمجة",
+  "desc": "Bulk port forwarding Kubernetes services for local development.",
+  "platforms": [
+   "android",
+   "linux"
+  ],
+  "auto": true,
+  "added": "2026-12-29T23:31:58Z"
+ },
+ {
+  "repo": "stepmania/stepmania",
+  "name": "stepmania",
+  "cat": "ألعاب",
+  "desc": "Advanced rhythm game for Windows, Linux and OS X. Designed for both home and arcade use.",
+  "platforms": [
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-29T23:31:58Z"
+ },
+ {
+  "repo": "iterative/cml",
+  "name": "cml",
+  "cat": "برمجة",
+  "desc": "♾️ CML - Continuous Machine Learning | CI/CD for ML",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-29T23:31:59Z"
+ },
+ {
+  "repo": "flizzywine/dsh-tavern",
+  "name": "dsh-tavern",
+  "cat": "ألعاب",
+  "desc": "基于DSH的Agent酒馆。兼容SillyTavern生态，人物卡直接导入就能玩。更快、更稳、更鲜活。所有模型都能用。手机也能玩。 | An Agent-powered Tavern built on DSH. SillyTavern-compatible — import character cards and play. Faster, more stable, more alive. Any model, desktop & mobile.",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-29T23:32:00Z"
+ },
+ {
+  "repo": "kubewall/kubewall",
+  "name": "kubewall",
+  "cat": "إنتاجية",
+  "desc": "kubewall - Kubernetes Dashboard for Multi-Cluster Management Real-Time, Self-Hosted, Single Binary, AI-powered. Manage, monitor & debug K8s clusters in your browser, no cloud, no agents.",
+  "platforms": [
+   "linux"
+  ],
+  "auto": true,
+  "added": "2026-12-29T23:32:00Z"
+ },
+ {
+  "repo": "mytv-android/myDV",
+  "name": "myDV",
+  "cat": "وسائط",
+  "desc": "保持深呼吸！",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-29T23:32:01Z"
+ },
+ {
+  "repo": "sdlpal/sdlpal",
+  "name": "sdlpal",
+  "cat": "ألعاب",
+  "desc": "SDL-based reimplementation of the classic Chinese-language RPG known as PAL.",
+  "platforms": [
+   "android",
+   "linux",
+   "mac"
+  ],
+  "auto": true,
+  "added": "2026-12-29T23:32:02Z"
+ },
+ {
+  "repo": "bostrot/wslmanager",
+  "name": "wslmanager",
+  "cat": "برمجة",
+  "desc": "GUI for the Windows Subsystem for Linux — and native Linux/macOS VMs on Mac. Install, back up, move and configure distros without CLI flags; AI assistant with tools, MCP server for agents, remote WSL over SSH.",
+  "platforms": [
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-29T23:32:03Z"
+ },
+ {
+  "repo": "harlanc/xiu",
+  "name": "xiu",
+  "cat": "وسائط",
+  "desc": "A simple,high performance and secure live media server in pure Rust(Media-Over-Quic/SRT/RTMP[cluster]/RTSP/WebRTC[whip/whep]/HTTP-FLV/[LL-]HLS).🦀",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-29T23:32:03Z"
+ },
+ {
+  "repo": "OpenLoco/OpenLoco",
+  "name": "OpenLoco",
+  "cat": "ألعاب",
+  "desc": "An open source re-implementation of Chris Sawyer's Locomotion",
+  "platforms": [
+   "linux"
+  ],
+  "auto": true,
+  "added": "2026-12-29T23:32:04Z"
+ },
+ {
+  "repo": "matt1398/claude-devtools",
+  "name": "claude-devtools",
+  "cat": "برمجة",
+  "desc": "The missing DevTools for Claude Code — inspect session logs, tool calls, token usage, subagents, and context window in a visual UI. Free, open source.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-29T23:32:04Z"
+ },
+ {
+  "repo": "wm94i/Work-Review",
+  "name": "Work-Review",
+  "cat": "إنتاجية",
+  "desc": " Automatically tracks which apps you used, which websites you visited, and how much time you spent in each app throughout the day.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-29T23:32:05Z"
+ },
+ {
+  "repo": "httpie/desktop",
+  "name": "desktop",
+  "cat": "برمجة",
+  "desc": "🚀 HTTPie Desktop — cross-platform API testing client for humans. Painlessly test REST, GraphQL, and HTTP APIs.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-29T23:32:06Z"
+ },
+ {
+  "repo": "muammar/mkchromecast",
+  "name": "mkchromecast",
+  "cat": "وسائط",
+  "desc": "Cast macOS and Linux Audio/Video to your Google Cast and Sonos Devices",
+  "platforms": [
+   "linux",
+   "mac"
+  ],
+  "auto": true,
+  "added": "2026-12-29T23:32:06Z"
  }
 ]
