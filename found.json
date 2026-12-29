@@ -3810,5 +3810,175 @@
   ],
   "auto": true,
   "added": "2026-12-28T22:43:21Z"
+ },
+ {
+  "repo": "Marginal/QuickLookVideo",
+  "name": "QuickLookVideo",
+  "cat": "وسائط",
+  "desc": "Thumbnails in Finder, Quick Look previews, and metadata in Spotlight and Finder's Get Info window for most types of audio and video files.",
+  "platforms": [
+   "mac"
+  ],
+  "auto": true,
+  "added": "2026-12-29T07:00:15Z"
+ },
+ {
+  "repo": "Q00/ouroboros",
+  "name": "ouroboros",
+  "cat": "برمجة",
+  "desc": "Agent OS: the agent gets smarter on its own. We just hold the line: Interview-gated, staged evaluation, budgeted evolution loop. MCP server, 14 runtimes: Claude Code, Codex CLI, Gemini CLI, OpenCode, Copilot, Kiro and more.",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-29T07:00:15Z"
+ },
+ {
+  "repo": "RMvdesi/obsidian-prism",
+  "name": "obsidian-prism",
+  "cat": "برمجة",
+  "desc": "Modular optical UI, Borealis theme DLC gallery, 31 on-demand channels, 11 locales, 512K vial & Codex workflow suite for Antigravity (GPL-3.0)",
+  "platforms": [
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-29T07:00:17Z"
+ },
+ {
+  "repo": "Anze/KeyCluCask",
+  "name": "KeyCluCask",
+  "cat": "إنتاجية",
+  "desc": "A simple and handy overview of application shortcuts",
+  "platforms": [
+   "mac"
+  ],
+  "auto": true,
+  "added": "2026-12-29T07:00:17Z"
+ },
+ {
+  "repo": "dongdongbh/Mindwtr",
+  "name": "Mindwtr",
+  "cat": "إنتاجية",
+  "desc": "Get tasks and ideas out of your head. A free GTD to-do app for desktop and mobile. Works offline, no account needed",
+  "platforms": [
+   "android",
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-29T07:00:18Z"
+ },
+ {
+  "repo": "LingCore/WinShun",
+  "name": "WinShun",
+  "cat": "إنتاجية",
+  "desc": "Win顺：免费开源的 Windows 快速搜索启动器。双击 Ctrl，拼音秒搜文件、全文搜索 Word/Excel/PDF、剪贴板历史（代替 Win+V）、对话框搜索、任务栏搜索、插件、AI 助手 MCP。Free Windows search launcher: pinyin file search, full-text search, clipboard history, MCP server. Everything/Listary alternative.",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-29T07:00:19Z"
+ },
+ {
+  "repo": "ViscousPot/GitSync",
+  "name": "GitSync",
+  "cat": "إنتاجية",
+  "desc": "Mobile Git client for syncing a repository between remote and a local directory",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-29T07:00:20Z"
+ },
+ {
+  "repo": "aserbao/AndroidCamera",
+  "name": "AndroidCamera",
+  "cat": "وسائط",
+  "desc": "🔥🔥🔥自定义Android相机(仿抖音 TikTok)，其中功能包括视频人脸识别贴纸，美颜，分段录制，视频裁剪，视频帧处理，获取视频关键帧，视频旋转，添加滤镜，添加水印，合成Gif到视频，文字转视频，图片转视频，音视频合成，音频变声处理，SoundTouch，Fmod音频处理。 Android camera(imitation Tik Tok), which includes video editor,audio editor,video face recognition stickers, segment recording,video cropping, video frame processing, get the first video frame, key frame, video rotation, add filter Mirror ,add watermark ,add gif to video, add text to video, picture to video, audio and video synthesis, audio change processing, SoundTouch, Fmod audio processing.",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-29T07:00:20Z"
+ },
+ {
+  "repo": "yuan278501381/Tools3000",
+  "name": "Tools3000",
+  "cat": "إنتاجية",
+  "desc": "Pure-native C++20/Rust all-in-one Windows suite (GPUI/Slint, 0 Electron/WebView2): instant NTFS & full-text search (+ MCP), clipboard, 50-lang offline OCR & translate, capture/pins/Studio, QuickLook, To Do, Workflows/Lua, SnapZones & <2 MB viewer.",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-29T07:00:21Z"
+ },
+ {
+  "repo": "Michael-A-Kuykendall/shimmy",
+  "name": "shimmy",
+  "cat": "برمجة",
+  "desc": "⚡ Pure-Rust WebGPU inference engine — OpenAI-API compatible, GGUF native, runs on any GPU. No Python. No llama.cpp. Single binary.",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-29T07:00:21Z"
+ },
+ {
+  "repo": "easymodo/qimgv",
+  "name": "qimgv",
+  "cat": "وسائط",
+  "desc": "Image viewer. Fast, easy to use. Optional video support.",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-29T07:00:23Z"
+ },
+ {
+  "repo": "Rover1218/PixelPerch",
+  "name": "PixelPerch",
+  "cat": "إنتاجية",
+  "desc": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11 and Windows 10, on x64 and ARM64: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-29T07:00:23Z"
+ },
+ {
+  "repo": "fallow-rs/fallow",
+  "name": "fallow",
+  "cat": "برمجة",
+  "desc": "Keep TypeScript and JavaScript codebases clean without reading every line. Catches dead code, duplication, architecture rule violations, import cycles, complexity hotspots, styling drift, and weak tests. Gates PRs and guides coding agents.",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-29T07:00:25Z"
+ },
+ {
+  "repo": "ZyqGitHub1/h-player-v2",
+  "name": "h-player-v2",
+  "cat": "وسائط",
+  "desc": "资源采集站在线播放",
+  "platforms": [
+   "linux",
+   "mac"
+  ],
+  "auto": true,
+  "added": "2026-12-29T07:00:26Z"
+ },
+ {
+  "repo": "vitali87/code-graph-rag",
+  "name": "code-graph-rag",
+  "cat": "برمجة",
+  "desc": "The ultimate RAG for your monorepo. Query, understand, and edit multi-language codebases with the power of AI and knowledge graphs",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-29T07:00:27Z"
  }
 ]
