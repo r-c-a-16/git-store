@@ -4711,5 +4711,187 @@
   ],
   "auto": true,
   "added": "2026-12-30T06:13:44Z"
+ },
+ {
+  "repo": "Lertaro/Lertaro",
+  "name": "Lertaro",
+  "cat": "إنتاجية",
+  "desc": "A modern, high-performance local file search and productivity tool for Windows. A sleek, customizable alternative to Everything and Listary built with C# WPF and NT Services, featuring instant NTFS MFT parsing, real-time USN monitoring, and plugin support.",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-30T12:08:51Z"
+ },
+ {
+  "repo": "rs/curlie",
+  "name": "curlie",
+  "cat": "برمجة",
+  "desc": "The power of curl, the ease of use of httpie.",
+  "platforms": [
+   "linux"
+  ],
+  "auto": true,
+  "added": "2026-12-30T12:08:51Z"
+ },
+ {
+  "repo": "nimbra-mail/desktop",
+  "name": "desktop",
+  "cat": "إنتاجية",
+  "desc": "A calm, fast email client for macOS, Windows and Linux. Native, keyboard-first and private by default. Works with Gmail, Microsoft, IMAP and JMAP. Built in Rust.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-30T12:08:52Z"
+ },
+ {
+  "repo": "vzhd1701/gridplayer",
+  "name": "gridplayer",
+  "cat": "وسائط",
+  "desc": "Play videos side-by-side",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-30T12:08:52Z"
+ },
+ {
+  "repo": "liliu-z/stashbase",
+  "name": "stashbase",
+  "cat": "إنتاجية",
+  "desc": "Open-source local-first desktop AI workspace. Let Claude Code, Codex, Antigravity, and other agents search and work with your local PDFs, Office docs, and Markdown.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-30T12:08:54Z"
+ },
+ {
+  "repo": "yuzeguitarist/Deck",
+  "name": "Deck",
+  "cat": "إنتاجية",
+  "desc": "Deck is a modern, native, privacy-first clipboard manager for macOS.",
+  "platforms": [
+   "mac"
+  ],
+  "auto": true,
+  "added": "2026-12-30T12:08:54Z"
+ },
+ {
+  "repo": "hanliang97/MatrixMedia",
+  "name": "MatrixMedia",
+  "cat": "وسائط",
+  "desc": "视频矩阵工具 vue electorn puppeteer 批量发布 视频到各个视频平台 自媒体 矩阵 抖音 小红书 头条 视频号 快手等 ai 自动化 cli",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-30T12:08:55Z"
+ },
+ {
+  "repo": "stencil-hq/tern",
+  "name": "tern",
+  "cat": "برمجة",
+  "desc": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
+  "platforms": [
+   "android",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-30T12:08:55Z"
+ },
+ {
+  "repo": "okteto/okteto",
+  "name": "okteto",
+  "cat": "برمجة",
+  "desc": "Develop your applications directly in your Kubernetes Cluster",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-30T12:08:56Z"
+ },
+ {
+  "repo": "InlitX/streak",
+  "name": "streak",
+  "cat": "إنتاجية",
+  "desc": "Minimal, private, ad-free habit tracker built with Flutter — track habits, build streaks, all offline.",
+  "platforms": [
+   "android",
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-30T12:08:57Z"
+ },
+ {
+  "repo": "kunkka19xx/look",
+  "name": "look",
+  "cat": "إنتاجية",
+  "desc": "An open-source, cross OS, community-driven launcher. A lightweight alternative to Spotlight and Raycast. Made with ❤️ from Viet Nam 🇻🇳",
+  "platforms": [
+   "linux",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-30T12:08:58Z"
+ },
+ {
+  "repo": "astrofox-io/astrofox",
+  "name": "astrofox",
+  "cat": "وسائط",
+  "desc": "Astrofox is a motion graphics program that lets you turn audio into stunning visuals.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-30T12:08:58Z"
+ },
+ {
+  "repo": "flyl1u/fly-island",
+  "name": "fly-island",
+  "cat": "إنتاجية",
+  "desc": "A lightweight Dynamic Island for Windows. Track AI agent sessions and quotas, handle approvals, and see WeChat, QQ and email alerts. Includes synced lyrics, a file shelf, clipboard history, quick translation and to-dos. | Windows 轻量灵动岛。查看 AI Agent 会话和额度、处理审批、接收微信、QQ 和邮件提醒。支持同步歌词、文件中转、剪贴板历史、快捷翻译和待办。",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-30T12:08:58Z"
+ },
+ {
+  "repo": "QwenAudio/qwen-audio-agent",
+  "name": "qwen-audio-agent",
+  "cat": "برمجة",
+  "desc": "A realtime voice runtime that keeps Agents talking, working, and present.  Real-time Voice Runtime for AI Agents",
+  "platforms": [
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-30T12:08:59Z"
+ },
+ {
+  "repo": "poetaman/arttime",
+  "name": "arttime",
+  "cat": "إنتاجية",
+  "desc": "arttime is a CLI application that blends beauty of ASCII / text art with functionality of clock / timer / pattern-based time manager in terminal ⏰",
+  "platforms": [
+   "linux"
+  ],
+  "auto": true,
+  "added": "2026-12-30T12:09:00Z"
  }
 ]
