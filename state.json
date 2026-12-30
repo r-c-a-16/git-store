@@ -1,5 +1,5 @@
 {
- "run": 39,
+ "run": 40,
  "skipped": [
   "affaan-m/ecc",
   "remotion-dev/remotion",
@@ -886,6 +886,18 @@
   "rust-av/av1an",
   "gioxx/marvelloussuspender",
   "vibheksoni/stealth-browser-mcp",
-  "cdima/aerial"
+  "cdima/aerial",
+  "peergos/peergos",
+  "alangrainger/immich-public-proxy",
+  "isair/jarvis",
+  "namada-net/namada",
+  "mcaptcha/mcaptcha",
+  "vuvuzela/vuvuzela",
+  "hitsz-ids/synthetic-data-generator",
+  "htrgouvea/nipe",
+  "grapheneos/vanadium",
+  "jeremyckahn/chitchatter",
+  "digitalblossom/alternative-frontends",
+  "dvassallo/userbase"
  ]
 }

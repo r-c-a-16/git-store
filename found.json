@@ -4893,5 +4893,96 @@
   ],
   "auto": true,
   "added": "2026-12-30T12:09:00Z"
+ },
+ {
+  "repo": "vpnhood/VpnHood",
+  "name": "VpnHood",
+  "cat": "أمان",
+  "desc": "An open-source VPN, from the engine to the apps and the server, written in C# on .NET. It resists deep packet inspection: it looks like ordinary browsing, for more privacy.",
+  "platforms": [
+   "android",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-30T14:17:08Z"
+ },
+ {
+  "repo": "KartikLabhshetwar/better-shot",
+  "name": "better-shot",
+  "cat": "أمان",
+  "desc": "Screenshot, screen recording, and video editor for macOS. Native SwiftUI app with capture deck, 75+ customizable shortcuts, URL scheme automation, and self-hosted cloud sharing. Open-source alternative to CleanShot X and Loom.",
+  "platforms": [
+   "mac"
+  ],
+  "auto": true,
+  "added": "2026-12-30T14:17:10Z"
+ },
+ {
+  "repo": "HuskerMinion/techo5",
+  "name": "techo5",
+  "cat": "أمان",
+  "desc": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-30T14:17:10Z"
+ },
+ {
+  "repo": "kitsumed/ShizuCallRecorder",
+  "name": "ShizuCallRecorder",
+  "cat": "أمان",
+  "desc": "ShizuCallRecorder empowers ADB through Shizuku to record phone calls on non-rooted device! Free, no ads or telemetry.",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-30T14:17:11Z"
+ },
+ {
+  "repo": "humblemuzzu/dumbtv",
+  "name": "dumbtv",
+  "cat": "أمان",
+  "desc": "Take the ads, tracking and clutter out of your Fire TV over ADB, no root. Every step can be undone. Comes with its own open-source home screen.",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-30T14:17:12Z"
+ },
+ {
+  "repo": "accrescent/accrescent",
+  "name": "accrescent",
+  "cat": "أمان",
+  "desc": "A novel Android app store focused on security, privacy, and usability",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-30T14:17:13Z"
+ },
+ {
+  "repo": "iliyami/MacSai",
+  "name": "MacSai",
+  "cat": "أمان",
+  "desc": "Mac Sai: the open-source Mac cleaner, optimizer, and malware scanner. A free, Apple-notarized alternative to CleanMyMac, built with Swift 6 and SwiftUI.",
+  "platforms": [
+   "mac"
+  ],
+  "auto": true,
+  "added": "2026-12-30T14:17:14Z"
+ },
+ {
+  "repo": "yjid/kensaku",
+  "name": "kensaku",
+  "cat": "أمان",
+  "desc": "Search inside documents, code, and even screenshots - instantly and locally. A free, open-source file launcher with OCR, semantic search, and MCP agent access.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-30T14:17:15Z"
  }
 ]
