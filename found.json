@@ -4597,5 +4597,119 @@
   ],
   "auto": true,
   "added": "2026-12-29T23:32:06Z"
+ },
+ {
+  "repo": "man15h/tellyscope",
+  "name": "tellyscope",
+  "cat": "أمان",
+  "desc": "The ultimate Google TV, Android TV and Fire TV companion app. Debloat, cast, sideload apps, transfer files, swap launchers, open a shell. Under 5MB, No root, no PC.",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-30T06:13:38Z"
+ },
+ {
+  "repo": "TrackerControl/tracker-control-android",
+  "name": "tracker-control-android",
+  "cat": "أمان",
+  "desc": "TrackerControl Android: monitor and control trackers and ads.",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-30T06:13:40Z"
+ },
+ {
+  "repo": "Bearer/bearer",
+  "name": "bearer",
+  "cat": "أمان",
+  "desc": "Code security scanning tool (SAST) to discover, filter and prioritize security and privacy risks.",
+  "platforms": [
+   "linux"
+  ],
+  "auto": true,
+  "added": "2026-12-30T06:13:41Z"
+ },
+ {
+  "repo": "CrossPaste/crosspaste-desktop",
+  "name": "crosspaste-desktop",
+  "cat": "أمان",
+  "desc": "Cross-device clipboard sync for macOS, Windows & Linux — end-to-end encrypted, LAN-only, no cloud. OCR, CLI and MCP server built in.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-30T06:13:41Z"
+ },
+ {
+  "repo": "TastSong/CrazyCar",
+  "name": "CrazyCar",
+  "cat": "ألعاب",
+  "desc": "网络联机游戏解决方案---Unity制作的联机赛车游戏，服务端为SpringBoot + Mybatis Plus；后台为Vue + Element；游戏端采用QFramework框架，Addressable+HybridCLR实现热更新，支持KCP和WebSocket网络。",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-30T06:13:41Z"
+ },
+ {
+  "repo": "InlitX/GymMane",
+  "name": "GymMane",
+  "cat": "أمان",
+  "desc": " Offline gym log for Android. No account, no ads, no internet.",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-30T06:13:41Z"
+ },
+ {
+  "repo": "cogwheel0/conduit",
+  "name": "conduit",
+  "cat": "أمان",
+  "desc": "Native iOS and Android client for Open WebUI, LibreChat, direct OpenAI-compatible and Ollama endpoints, and Hermes agents, with a desktop app for macOS, Windows and Linux.",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-30T06:13:43Z"
+ },
+ {
+  "repo": "yjeanrenaud/yj_nearbyglasses",
+  "name": "yj_nearbyglasses",
+  "cat": "أمان",
+  "desc": "attempting to detect smart glasses nearby and warn you",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-30T06:13:43Z"
+ },
+ {
+  "repo": "TryQuiet/quiet",
+  "name": "quiet",
+  "cat": "أمان",
+  "desc": "A private, p2p alternative to Slack and Discord built on Tor & IPFS",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-30T06:13:43Z"
+ },
+ {
+  "repo": "WalletWasabi/WalletWasabi",
+  "name": "WalletWasabi",
+  "cat": "أمان",
+  "desc": "Open-source, non-custodial, privacy preserving Bitcoin wallet for Windows, Linux, and Mac.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-30T06:13:44Z"
  }
 ]

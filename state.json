@@ -1,5 +1,5 @@
 {
- "run": 37,
+ "run": 38,
  "skipped": [
   "affaan-m/ecc",
   "remotion-dev/remotion",
@@ -830,6 +830,23 @@
   "gimanh/taskview-community",
   "jetbrains/go-modern-guidelines",
   "yuezhiai/jonex",
-  "summitech/gitexplorer"
+  "summitech/gitexplorer",
+  "fishfolk/jumpy",
+  "goniszewski/grimoire",
+  "freezingmoon/ancientbeast",
+  "pyllyukko/user.js",
+  "ares-emulator/ares",
+  "martinvigo/email2phonenumber",
+  "icexin/gocraft",
+  "energizedprotection/block",
+  "feichao93/battle-city",
+  "kmonkeyhead/mort",
+  "otland/forgottenserver",
+  "davyxu/tabtoy",
+  "narasimha1997/fake-sms",
+  "onionbrowser/onionbrowser",
+  "markqvist/nomadnet",
+  "open-web-analytics/open-web-analytics",
+  "aforensics/hiddenvm"
  ]
 }
