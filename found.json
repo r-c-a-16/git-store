@@ -4984,5 +4984,113 @@
   ],
   "auto": true,
   "added": "2026-12-30T14:17:15Z"
+ },
+ {
+  "repo": "notinferred/keypaste",
+  "name": "keypaste",
+  "cat": "أمان",
+  "desc": "Open-source local secrets manager on a KeePass (KDBX) file: run apps without .env files, and AI agents get a secret only when you approve it or a rule you set allows it.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-30T23:52:12Z"
+ },
+ {
+  "repo": "gelenmedya/rustyfiles",
+  "name": "rustyfiles",
+  "cat": "إنتاجية",
+  "desc": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-30T23:52:12Z"
+ },
+ {
+  "repo": "open-ani/animeko",
+  "name": "animeko",
+  "cat": "وسائط",
+  "desc": "集找番、追番、看番的一站式弹幕追番平台，云收藏同步 (Bangumi)，离线缓存，BitTorrent，弹幕云过滤。100% Kotlin/Compose Multiplatform",
+  "platforms": [
+   "android",
+   "linux",
+   "mac"
+  ],
+  "auto": true,
+  "added": "2026-12-30T23:52:13Z"
+ },
+ {
+  "repo": "cloudflare/gokey",
+  "name": "gokey",
+  "cat": "أمان",
+  "desc": "A simple vaultless password manager in Go",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-30T23:52:13Z"
+ },
+ {
+  "repo": "ActivityWatch/activitywatch",
+  "name": "activitywatch",
+  "cat": "إنتاجية",
+  "desc": "The best free and open-source automated time tracker. Cross-platform, extensible, privacy-focused.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-30T23:52:15Z"
+ },
+ {
+  "repo": "keepassium/KeePassium",
+  "name": "KeePassium",
+  "cat": "أمان",
+  "desc": "KeePass-compatible password manager for iOS and macOS",
+  "platforms": [
+   "mac"
+  ],
+  "auto": true,
+  "added": "2026-12-30T23:52:16Z"
+ },
+ {
+  "repo": "wulkano/Kap",
+  "name": "Kap",
+  "cat": "إنتاجية",
+  "desc": "An open-source screen recorder built with web technology",
+  "platforms": [
+   "mac"
+  ],
+  "auto": true,
+  "added": "2026-12-30T23:52:17Z"
+ },
+ {
+  "repo": "charmbracelet/vhs",
+  "name": "vhs",
+  "cat": "وسائط",
+  "desc": "Your CLI home video recorder 📼",
+  "platforms": [
+   "android",
+   "linux"
+  ],
+  "auto": true,
+  "added": "2026-12-30T23:52:17Z"
+ },
+ {
+  "repo": "Archeb/opentrace",
+  "name": "opentrace",
+  "cat": "أدوات",
+  "desc": "Open Source Visualized Route Tracing Tool for macOS, Windows, and Linux.",
+  "platforms": [
+   "mac"
+  ],
+  "auto": true,
+  "added": "2026-12-30T23:52:18Z"
  }
 ]

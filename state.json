@@ -1,5 +1,5 @@
 {
- "run": 40,
+ "run": 41,
  "skipped": [
   "affaan-m/ecc",
   "remotion-dev/remotion",
@@ -898,6 +898,22 @@
   "grapheneos/vanadium",
   "jeremyckahn/chitchatter",
   "digitalblossom/alternative-frontends",
-  "dvassallo/userbase"
+  "dvassallo/userbase",
+  "millsp/ts-toolbelt",
+  "githubdaily/githubdaily",
+  "iv-org/invidious",
+  "newmarcel/keepingyouawake",
+  "streamlit/streamlit",
+  "danielmiessler/lifeos",
+  "basscss/basscss",
+  "wshobson/agents",
+  "livekit/livekit",
+  "nilsteampassnet/teampass",
+  "vercel/ms",
+  "agno-agi/agno",
+  "bloc97/anime4k",
+  "remeda/remeda",
+  "mprimi/portable-secret",
+  "laochiangx/common.utility"
  ]
 }
