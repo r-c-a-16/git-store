@@ -1,5 +1,5 @@
 {
- "run": 42,
+ "run": 43,
  "skipped": [
   "affaan-m/ecc",
   "remotion-dev/remotion",
@@ -927,6 +927,22 @@
   "openssh/openssh-portable",
   "chinchang/web-maker",
   "imputnet/helium",
-  "antonmedv/codejar"
+  "antonmedv/codejar",
+  "leandromoreira/digital_video_introduction",
+  "composiohq/composio",
+  "livekit/agents",
+  "mrkai77/loop",
+  "trailofbits/graphtage",
+  "alirezarezvani/claude-skills",
+  "chocobozzz/peertube",
+  "qwenlm/qwen-code",
+  "zulko/moviepy",
+  "liriliri/licia",
+  "googlechrome/lighthouse",
+  "nadeesha/ts-prune",
+  "yamadashy/repomix",
+  "tidwall/jj",
+  "lucksiege/pictureselector",
+  "ctjhoa/rust-learning"
  ]
 }

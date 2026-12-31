@@ -5276,5 +5276,119 @@
   ],
   "auto": true,
   "added": "2026-12-31T02:38:14Z"
+ },
+ {
+  "repo": "lingyired/status-trio",
+  "name": "status-trio",
+  "cat": "أدوات",
+  "desc": "Status Trio — a native macOS app that combines Wi-Fi, battery, and volume into one compact, configurable status icon for the menu bar, the Dock, or both, inspired by the iPhone Duo combined status bar.",
+  "platforms": [
+   "mac"
+  ],
+  "auto": true,
+  "added": "2026-12-31T12:16:35Z"
+ },
+ {
+  "repo": "DevToys-app/DevToys",
+  "name": "DevToys",
+  "cat": "برمجة",
+  "desc": "A Swiss Army knife for developers.",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-31T12:16:35Z"
+ },
+ {
+  "repo": "Tianyu199509/DeskBox",
+  "name": "DeskBox",
+  "cat": "إنتاجية",
+  "desc": "A free, open-source Windows desktop organizer with native-feeling WinUI 3 widgets.",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-31T12:16:36Z"
+ },
+ {
+  "repo": "snoopwpf/snoopwpf",
+  "name": "snoopwpf",
+  "cat": "أدوات",
+  "desc": "Snoop - The WPF Spy Utility",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-31T12:16:36Z"
+ },
+ {
+  "repo": "abue-ammar/tinycast",
+  "name": "tinycast",
+  "cat": "إنتاجية",
+  "desc": "A native macOS launcher built for productivity. Fast, lightweight, and open source.",
+  "platforms": [
+   "mac"
+  ],
+  "auto": true,
+  "added": "2026-12-31T12:16:38Z"
+ },
+ {
+  "repo": "wzh4869/AppPorts",
+  "name": "AppPorts",
+  "cat": "أدوات",
+  "desc": "📦 A macOS utility to seamlessly migrate applications to external storage and reclaim local disk space.【一款 macOS 工具，无缝迁移应用到外部存储并自动建立链接，释放宝贵的本地空间】",
+  "platforms": [
+   "mac"
+  ],
+  "auto": true,
+  "added": "2026-12-31T12:16:38Z"
+ },
+ {
+  "repo": "atlas-engineer/nyxt",
+  "name": "nyxt",
+  "cat": "إنتاجية",
+  "desc": "Nyxt - the hacker's browser.",
+  "platforms": [
+   "linux"
+  ],
+  "auto": true,
+  "added": "2026-12-31T12:16:38Z"
+ },
+ {
+  "repo": "Hunlongyu/ZY-Player",
+  "name": "ZY-Player",
+  "cat": "وسائط",
+  "desc": "▶️ 跨平台桌面端视频资源播放器.简洁无广告.免费高颜值. 🎞",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-31T12:16:39Z"
+ },
+ {
+  "repo": "vicinaehq/vicinae",
+  "name": "vicinae",
+  "cat": "إنتاجية",
+  "desc": "A focused launcher for your desktop - native, fast, extensible",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-31T12:16:39Z"
+ },
+ {
+  "repo": "stashapp/stash",
+  "name": "stash",
+  "cat": "وسائط",
+  "desc": "An organizer for your porn, written in Go.  Documentation:  https://docs.stashapp.cc",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-31T12:16:40Z"
  }
 ]
