@@ -1,5 +1,5 @@
 {
- "run": 41,
+ "run": 42,
  "skipped": [
   "affaan-m/ecc",
   "remotion-dev/remotion",
@@ -914,6 +914,19 @@
   "bloc97/anime4k",
   "remeda/remeda",
   "mprimi/portable-secret",
-  "laochiangx/common.utility"
+  "laochiangx/common.utility",
+  "hagezi/dns-blocklists",
+  "taniarascia/takenote",
+  "hbons/sparkleshare",
+  "listen1/listen1_chrome_extension",
+  "hwdsl2/setup-ipsec-vpn",
+  "silverbulletmd/silverbullet",
+  "openziti/zrok",
+  "apache/netbeans",
+  "ungoogled-software/ungoogled-chromium",
+  "openssh/openssh-portable",
+  "chinchang/web-maker",
+  "imputnet/helium",
+  "antonmedv/codejar"
  ]
 }

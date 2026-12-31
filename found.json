@@ -5092,5 +5092,189 @@
   ],
   "auto": true,
   "added": "2026-12-30T23:52:18Z"
+ },
+ {
+  "repo": "zheznanohana/nekodrop",
+  "name": "nekodrop",
+  "cat": "أدوات",
+  "desc": "One radio, two worlds, never offline — native AirDrop on Windows over the Wi-Fi card already inside your laptop. ｜ 一块网卡，两个世界，永不掉线 — 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop，Wi-Fi 照常上网，无需外接网卡、虚拟机或 Mac。",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-31T02:38:07Z"
+ },
+ {
+  "repo": "athasdev/athas",
+  "name": "athas",
+  "cat": "برمجة",
+  "desc": "A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-31T02:38:07Z"
+ },
+ {
+  "repo": "realidkroo/Mochy-Music",
+  "name": "Mochy-Music",
+  "cat": "وسائط",
+  "desc": "A modern, cool, sleek music player. made with <3",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-31T02:38:07Z"
+ },
+ {
+  "repo": "Sidenai/sidex",
+  "name": "sidex",
+  "cat": "برمجة",
+  "desc": "VS Code rebuilt on Tauri. Same architecture, 96% smaller. Made by Kendall Booker",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-31T02:38:09Z"
+ },
+ {
+  "repo": "listen1/listen1_desktop",
+  "name": "listen1_desktop",
+  "cat": "وسائط",
+  "desc": "one for all free music in china (Windows, Mac, Linux desktop)",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-31T02:38:10Z"
+ },
+ {
+  "repo": "mbrlabs/Lorien",
+  "name": "Lorien",
+  "cat": "إنتاجية",
+  "desc": "Infinite canvas drawing/whiteboarding app for Windows, Linux and macOS. Made with Godot.",
+  "platforms": [
+   "mac"
+  ],
+  "auto": true,
+  "added": "2026-12-31T02:38:11Z"
+ },
+ {
+  "repo": "jeffvli/feishin",
+  "name": "feishin",
+  "cat": "وسائط",
+  "desc": "A modern self-hosted music player.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-31T02:38:11Z"
+ },
+ {
+  "repo": "komi-store/komi-store",
+  "name": "komi-store",
+  "cat": "أمان",
+  "desc": "🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store.",
+  "platforms": [
+   "android",
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-31T02:38:12Z"
+ },
+ {
+  "repo": "syncthing/syncthing-macos",
+  "name": "syncthing-macos",
+  "cat": "أدوات",
+  "desc": "Official frugal and native macOS Syncthing application bundle",
+  "platforms": [
+   "mac"
+  ],
+  "auto": true,
+  "added": "2026-12-31T02:38:12Z"
+ },
+ {
+  "repo": "Xed-Editor/Xed-Editor",
+  "name": "Xed-Editor",
+  "cat": "برمجة",
+  "desc": "Advanced Text Editor for Android ",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-31T02:38:12Z"
+ },
+ {
+  "repo": "rukamori/ArchiveTune",
+  "name": "ArchiveTune",
+  "cat": "وسائط",
+  "desc": "🌸 The Cutest Music Player With Support Local File and Youtube Music for Android!",
+  "platforms": [
+   "android"
+  ],
+  "auto": true,
+  "added": "2026-12-31T02:38:12Z"
+ },
+ {
+  "repo": "AprilNEA/OpenLogi",
+  "name": "OpenLogi",
+  "cat": "أمان",
+  "desc": "⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID++. No account, no telemetry.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-31T02:38:13Z"
+ },
+ {
+  "repo": "cpeditor/cpeditor",
+  "name": "cpeditor",
+  "cat": "برمجة",
+  "desc": "The IDE for competitive programming :tada: | Fetch, Code, Compile, Run, Check, Submit :rocket:",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-31T02:38:13Z"
+ },
+ {
+  "repo": "maotoumao/MusicFreeDesktop",
+  "name": "MusicFreeDesktop",
+  "cat": "وسائط",
+  "desc": "插件化、定制化、无广告的免费音乐播放器",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2026-12-31T02:38:13Z"
+ },
+ {
+  "repo": "guohuiyuan/go-music-dl",
+  "name": "go-music-dl",
+  "cat": "وسائط",
+  "desc": "一个基于 Go 语言的全网音乐搜索与下载工具。支持 CLI 命令行与 Web 服务双模式，内置网易云、QQ、酷狗、Bilibili、汽水音乐等 10+ 个主流平台，支持多源并发搜索与无损音质解析。music-dl交流群：1125708443",
+  "platforms": [
+   "android",
+   "linux",
+   "mac"
+  ],
+  "auto": true,
+  "added": "2026-12-31T02:38:14Z"
  }
 ]
