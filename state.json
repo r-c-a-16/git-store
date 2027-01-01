@@ -1,5 +1,5 @@
 {
- "run": 46,
+ "run": 47,
  "skipped": [
   "affaan-m/ecc",
   "remotion-dev/remotion",
@@ -946,6 +946,10 @@
   "ctjhoa/rust-learning",
   "memexgarden/memex",
   "noblenacabin/creamapi",
-  "reflex-dev/reflex"
+  "reflex-dev/reflex",
+  "psychepenguin/mfg-unlocker",
+  "trailhq/trail-code",
+  "dash-industry-forum/dash.js",
+  "nbrangerf/china-textbook-new"
  ]
 }

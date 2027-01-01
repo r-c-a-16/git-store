@@ -5390,5 +5390,29 @@
   ],
   "auto": true,
   "added": "2026-12-31T12:16:40Z"
+ },
+ {
+  "repo": "meetfranz/franz",
+  "name": "franz",
+  "cat": "إنتاجية",
+  "desc": "Franz is a free messaging app for services like WhatsApp, Slack, Messenger and many more.",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "auto": true,
+  "added": "2027-01-01T18:11:23Z"
+ },
+ {
+  "repo": "132465798a/zx-study",
+  "name": "zx-study",
+  "cat": "تعليم",
+  "desc": "🎓 正贤学习平台｜小学 1-6 年级语文 · 数学 · 英语｜✏️ 离线练习 · 📝 模拟考试 · 📕 错题本 · 📊 学习统计 · 🈶 汉字笔顺 · 🎧 英语听力 · 🖨️ 线下组卷与 PDF 打印｜Electron + Vue 3 + SQLite",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2027-01-01T18:11:23Z"
  }
 ]
