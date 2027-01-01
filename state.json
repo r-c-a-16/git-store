@@ -1,5 +1,5 @@
 {
- "run": 47,
+ "run": 48,
  "skipped": [
   "affaan-m/ecc",
   "remotion-dev/remotion",
@@ -950,6 +950,7 @@
   "psychepenguin/mfg-unlocker",
   "trailhq/trail-code",
   "dash-industry-forum/dash.js",
-  "nbrangerf/china-textbook-new"
+  "nbrangerf/china-textbook-new",
+  "openstyles/stylus"
  ]
 }
