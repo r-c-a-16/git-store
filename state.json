@@ -1,5 +1,5 @@
 {
- "run": 50,
+ "run": 51,
  "skipped": [
   "affaan-m/ecc",
   "remotion-dev/remotion",
@@ -951,6 +951,15 @@
   "trailhq/trail-code",
   "dash-industry-forum/dash.js",
   "nbrangerf/china-textbook-new",
-  "openstyles/stylus"
+  "openstyles/stylus",
+  "requestly/requestly",
+  "alisa0808/vox-director",
+  "kucherenko/jscpd",
+  "spite/ccapture.js",
+  "builderz-labs/mission-control",
+  "starrtc/starrtc-android-demo",
+  "julep-ai/julep",
+  "abhitronix/vidgear",
+  "vidstack/player"
  ]
 }
