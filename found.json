@@ -5414,5 +5414,16 @@
   ],
   "auto": true,
   "added": "2027-01-01T18:11:23Z"
+ },
+ {
+  "repo": "lingxuanqjc-alt/note-bridge-desktop",
+  "name": "note-bridge-desktop",
+  "cat": "إنتاجية",
+  "desc": "Windows 笔记导出与迁移工具：七平台适配、四格式导出、离线阅读，明确验证范围与失败状态。",
+  "platforms": [
+   "windows"
+  ],
+  "auto": true,
+  "added": "2027-01-02T13:36:55Z"
  }
 ]
